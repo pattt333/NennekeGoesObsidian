@@ -46,7 +46,7 @@ Proben werden nach folgendem Grundprinzip abgelegt:
 1. Addiere den Probenwert (PW, siehe unten) sowie mögliche Erschwernisse oder Erleichterungen. Das Ergebnis ist der Erfolgswert (EW).
 1. Ist der Erfolgswert höher als oder gleich hoch wie die Schwierigkeit, gelingt die Probe.
 
-> Bedächtig hebt Valeria ihren Kelch an ihre Lippen und nimmt den Geruch des Weißweins in sich auf, als die Spielleiterin eine Wachsamkeits-Probe mit einer Schwierigkeit von 20 verlangt. Valerias Spielerin Christiane würfelt 14, 3, 14. Also gilt die 14 und ergibt gemeinsam mit Valerias Probenwert von 11 einen Erfolgswert von 25 (14+11). Das liegt deutlich über der geforderten Schwierigkeit. Ein metallischer Geruch durchströmt Valerias Nase – Gift!
+> Bedächtig hebt Valeria ihren Kelch an ihre Lippen und nimmt den Geruch des Weins in sich auf, als die Spielleiterin eine Wachsamkeits-Probe mit einer Schwierigkeit von 20 verlangt. Valerias Spielerin Christiane würfelt 14, 3, 14. Also gilt die 14 und ergibt gemeinsam mit Valerias Probenwert von 11 einen Erfolgswert von 25 (14+11). Das liegt deutlich über der geforderten Schwierigkeit. Ein metallischer Geruch durchströmt Valerias Nase – Gift!
 
 Der Probenwert beträgt bei Eigenschaftsproben das Doppelte der Eigenschaft, bei Fertigkeitsproben die Summe aus Basiswert und Fertigkeitswert. Blutige Anfänger besitzen einen Probenwert von 2, legendäre Helden einen von 22, und die meisten Charaktere bewegen sich irgendwo dazwischen.
 
