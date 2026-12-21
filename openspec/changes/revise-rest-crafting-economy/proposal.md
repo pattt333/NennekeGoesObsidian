@@ -24,4 +24,4 @@ Regelnotizen für Rast, Gesundheit, Vorteile und Ausrüstung im Vault; PDF und N
 
 ## Validation Impact
 
-Links, Metadaten, Erreichbarkeit, Regelbuch-Build und Beispiele prüfen.
+Links, Metadaten und Erreichbarkeit prüfen. Der PDF-Build erfolgt beim Merge auf main.

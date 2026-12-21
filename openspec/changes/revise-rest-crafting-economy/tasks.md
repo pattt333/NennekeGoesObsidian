@@ -8,5 +8,4 @@
 ## 2. Prüfung
 
 - [ ] 2.1 Links, Metadaten, Erreichbarkeit und Regelbuch-Selbsttest prüfen.
-- [ ] 2.2 PDF-Build und representative Beispiele prüfen.
-- [ ] 2.3 Diff prüfen und aufgabenspezifische Änderungen automatisch committen.
+- [ ] 2.2 Diff prüfen und aufgabenspezifische Änderungen automatisch committen. Der PDF-Build erfolgt beim Merge auf main.

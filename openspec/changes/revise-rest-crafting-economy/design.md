@@ -20,4 +20,4 @@ Bestehende Dateien und Anker erhalten, neu benötigte Notizen in Navigation und 
 
 ## Validation Strategy
 
-Links, Metadaten, Erreichbarkeit, Selbsttest und PDF-Build ausführen; Beispiele und Diff prüfen.
+Links, Metadaten, Erreichbarkeit und Selbsttest ausführen; Diff prüfen. Der PDF-Build erfolgt beim Merge auf main.

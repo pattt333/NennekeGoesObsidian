@@ -102,7 +102,7 @@ Im Umkreis von 2 Schritt werden unsichtbare Wesen oder unsichtbar gemachte Human
 
 **Hohe Qualität:** Der Radius verdoppelt sich.
 
-**Probenschwierigkeit:** 24
+**Probenschwierigkeit:** 16
 
 **Werkstattstufe:** 1
 
@@ -114,7 +114,7 @@ Der Trinkende verfällt in einen Kampfrausch. Er erhält die [Vorteile Kalte Wut
 
 **Hohe Qualität:** Der Trinkende erhält +1 AT.
 
-**Probenschwierigkeit:** 20
+**Probenschwierigkeit:** 16
 
 **Werkstattstufe:** 1
 
@@ -138,7 +138,7 @@ Vertreibt Parasiten und Insekten für 1 Tag. Verhindert potentiell Krankheiten.
 
 **Hohe Qualität:** Vertreibt Parasiten für jeweils +1 Tag.
 
-**Probenschwierigkeit:** 12 (profane Alchemika)
+**Probenschwierigkeit:** 16
 
 **Werkstattstufe:** 1
 
@@ -150,7 +150,7 @@ Der Trinkende regeneriert 2W6-2 LeP. Bei mehr als einer Einnahme pro Tag droht d
 
 **Hohe Qualität:** Die Chance auf Einbeerensucht sinkt auf 1-8/1-6/1-4/1-2/1 auf dem W20.
 
-**Probenschwierigkeit:** 12
+**Probenschwierigkeit:** 16
 
 **Werkstattstufe:** 0; keine Werkstatt und keine werkstattbedingte Erschwernis
 
@@ -198,7 +198,7 @@ Die Tinte wird erst durch Hitzeeinwirkung oder eine bestimmte Flüssigkeit sicht
 
 **Hohe Qualität:** Erhöht die Probenschwierigkeit obiger Analyse-Probe um +4 Punkte.
 
-**Probenschwierigkeit:** 12
+**Probenschwierigkeit:** 16
 
 **Werkstattstufe:** 2
 
@@ -248,7 +248,7 @@ Die ölige Flüssigkeit entzündet sich, wenn ihr Behältnis zerbricht und ist n
 
 **Hohe Qualität:** Das Feuer versagt nur bei 1–10/1–5/1.
 
-**Probenschwierigkeit:** 20
+**Probenschwierigkeit:** 16
 
 **Modifikationen:** Magisches Brandöl (–4, verursacht magischen Schaden und verbrennt somit z.B. auch Dämonenarchen)
 
@@ -274,7 +274,7 @@ Im Trinkenden entbrennt Leidenschaft für die erste Person, die er erblickt. Auf
 
 **Hohe Qualität:** Die Einstellung steigt um eine weitere Stufe.
 
-**Probenschwierigkeit:** 20
+**Probenschwierigkeit:** 16
 
 **Werkstattstufe:** 2
 
@@ -284,7 +284,7 @@ Im Trinkenden entbrennt Leidenschaft für die erste Person, die er erblickt. Auf
 
 Der Trinkende kann 1 Stunde lang unter Wasser atmen und hält dem Wasserdruck stand.
 
-**Probenschwierigkeit:** 20
+**Probenschwierigkeit:** 16
 
 **Werkstattstufe:** 1
 
@@ -308,7 +308,7 @@ Die Waffe gilt für 1 Tag als magisch.
 
 **Hohe Qualität:** Der Waffenschaden steigt um +1.
 
-**Probenschwierigkeit:** 20
+**Probenschwierigkeit:** 16
 
 **Werkstattstufe:** 2
 
@@ -320,7 +320,7 @@ Erhöht die MR für 1 Stunde um +4.
 
 **Hohe Qualität:** Erhöht den Bonus um +2.
 
-**Probenschwierigkeit:** 20
+**Probenschwierigkeit:** 16
 
 **Werkstattstufe:** 3
 
@@ -332,7 +332,7 @@ Der Trinkende wird für 1 Stunde unsichtbar, Kleidung und andere Gegenstände si
 
 **Hohe Qualität:** -
 
-**Probenschwierigkeit:** 24
+**Probenschwierigkeit:** 16
 
 **Werkstattstufe:** 3
 
@@ -356,7 +356,7 @@ Der Trinkende verwandelt sich für 1 Stunde in ein Kleintier (abhängig von der 
 
 **Hohe Qualität:** Das Tier ist ein überdurchschnittlicher/ außergewöhnlicher/herausragender/einzigartiger Vertreter seiner Art, was seine Werte nach Spielleiterentscheid erhöht.
 
-**Probenschwierigkeit:** 20
+**Probenschwierigkeit:** 16
 
 **Werkstattstufe:** 2
 
@@ -368,7 +368,7 @@ Regeneriert sofort 2W6 Energie.
 
 **Hohe Qualität:** Regeneriert weitere 4 Eng.
 
-**Probenschwierigkeit:** 20
+**Probenschwierigkeit:** 16
 
 **Werkstattstufe:** 2
 
