@@ -9,6 +9,8 @@ tags:
 
 ## Handwerk
 
+**Überarbeitung:** Die [neuen Herstellungs- und Fälschungsregeln](crafting-geldsystem-entwurf.md) ersetzen die abweichenden Angaben zu Fertigungszeiten, Materialien und Imitaten in diesem älteren Abschnitt.
+
 In diesem Abschnitt findest du die Regeln, um Schwerter und Rüstungen zu schmieden, Bögen und Armbrüste herzustellen und Tränke zu brauen. Darüber hinaus kannst du diese Regeln aber auch abwandeln, um viele andere Tätigkeiten darzustellen, wie zum Beispiel den Bau einer brandneuen Schivone oder die Ausbildung eines Pferdes zu einem Streitross.
 
 ### Fertigung

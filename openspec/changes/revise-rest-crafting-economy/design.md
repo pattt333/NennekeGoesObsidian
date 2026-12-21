@@ -1,0 +1,23 @@
+## Context
+
+Der frühere Entwurf wird durch die später abgestimmten Entscheidungen ergänzt und ersetzt, wo sie voneinander abweichen.
+
+## Goals / Non-Goals
+
+Abgestimmte Regeln unmittelbar im Vault verankern. Keine unbeschlossenen Eigenschaften dauerhafter Ausrüstung oder eigenmächtige Neubewertung von Rezepten erfinden.
+
+## Decisions
+
+Waffen verwenden K, dauerhafte Gegenstände und Verbrauchsgüter GQ; Materialpakete sind nach Art und MQ austauschbar. Rast und Abenteuerszenen sind getrennt. Bestehende Navigation und Anker möglichst beibehalten.
+
+## Risks / Trade-offs
+
+Alte Einzelrezepte und Waffenprofile können unbestimmte Qualitätswerte besitzen; ungelöste Zuordnungen sind zu markieren und dürfen nicht erfunden werden.
+
+## Content and Link Impact
+
+Bestehende Dateien und Anker erhalten, neu benötigte Notizen in Navigation und PDF-Baum einbinden.
+
+## Validation Strategy
+
+Links, Metadaten, Erreichbarkeit, Selbsttest und PDF-Build ausführen; Beispiele und Diff prüfen.

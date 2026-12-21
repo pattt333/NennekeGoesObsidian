@@ -9,6 +9,8 @@ tags:
 
 ## Holzbearbeitung
 
+**Überarbeitung:** Für Waffen und Rüstungen gelten die neuen [Herstellungsregeln](crafting-geldsystem-entwurf.md). Die nachstehenden Waffen- und Rüstungswerte sowie ihre alten HQ- und persönlichen Modifikationen sind noch nicht auf das neue System übertragen.
+
 Holzbearbeitung kannst du nicht nur bei Reparaturen – wie bei einer Kutsche oder auf einem Schiff – einsetzen, sondern auch zur Fertigung zahlreicher nützlicher Gegenstände aus billigen Materialien. Die Werkzeuge sind vergleichsweise leicht zu transportieren.
 
 Folgende Gegenstände kannst du unter anderem mittels Handwerk(Holz) herstellen:

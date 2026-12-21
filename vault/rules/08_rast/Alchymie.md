@@ -31,7 +31,9 @@ Gifte und Krankheiten können gesondert angemischt bzw. modifiziert werden. Zur 
 - Vor Ende der Wirkungsdauer lassen sich Gifte und Krankheiten nur durch den Einsatz von Tinkturen (+Heilkunde (Gifte/Krankheiten)), Kräutern (+Heilkunde (Gifte/Krankheiten)), Tränken, Zaubern/Liturigen oder Vorteilen entfernen.
 
 
-Du kannst das Talent Alchymie verwenden, um Gifte oder Krankheiten zu modifizieren. Dafür sind eine Probe auf Arkane Künste(Alchymie) (16) sowie Materialien (Giftzutaten) oder Materialien (Krankheitszutaten) notwendig, um ein einfaches Gift mit Stufe 20, Dauer 1W20 KR Dauer und einer Wirkungsart herzustellen. Ob es sich um ein E,K oder W Gift/Krankheit handelt kannst du bei der Herstellung frei entscheiden. Darüber hinaus wählst du zwischen den Talenten Willenskraft oder Zähigkeit eines aus, mit dem die Gegen- und Widerstandsprobe gewürfelt werden soll.
+Du kannst mit einer Probe auf Arkane Künste (Alchymie) gegen 16 ein Gift oder eine Krankheit direkt auf der gewünschten Gegenstandsqualität (GQ) von 0 bis 5 herstellen. Du benötigst ein passendes Paket Gift- oder Krankheitszutaten mindestens gleicher Materialqualität (MQ). Pro GQ ist eine Hohe Qualität anzusagen; der Materialmodifikator der tatsächlich verwendeten MQ kommt hinzu. Eine erfolgreiche Probe ergibt eine Anwendung.
+
+Ein einfaches Gift auf GQ0 besitzt Stufe 20, eine Dauer von 1W20 KR und eine konkrete Wirkungsart. Bei der Herstellung wählst du die Art der Übertragung sowie Willenskraft oder Zähigkeit für die Gegen- und Widerstandsprobe. Jede weitere GQ erlaubt eine der folgenden Modifikationen. GQ0 und GQ1 benötigen W1, GQ2 und GQ3 W2, GQ4 und GQ5 W3.
 
 Pro Hohe Qualität kann jeweils eine der folgenden Modifikationen angewandt werden:
 - Giftstufe um +4 erhöhen
@@ -50,7 +52,18 @@ Pro Hohe Qualität kann jeweils eine der folgenden Modifikationen angewandt werd
 - übernatürliche Proben -2, bei Verstärkung pro Hohe Qualität übernatürliche Proben -1
 
 
-Im Folgenden sind Beispiele für Gifte und Krankheiten aufgeführt mit den jeweiligen benötigten Stufen Hohe Qualität, um das Gift herzustellen.
+Die folgenden Beispiele zeigen aufeinander aufbauende Varianten eines Gifts mit einem Stack Gift pro Intervall als Grundwirkung:
+
+| GQ | Beispielhafte Modifikationen |
+| --- | --- |
+| 0 | Grundwirkung: ein Stack Gift pro Intervall |
+| 1 | Zusätzlich Giftstufe +4 |
+| 2 | Wie GQ1, zusätzlich Wirkungsdauer verdoppelt |
+| 3 | Wie GQ2, zusätzlich einmalig 2W6 Trefferpunkte |
+| 4 | Wie GQ3, diese Einmalwirkung um 1W6 verstärkt |
+| 5 | Wie GQ4, zusätzlich ein Dauereffekt: körperliche Proben −2 |
+
+Die folgende ältere Beispieltabelle dient zur Beschreibung vorhandener Gifte und Krankheiten. Einträge mit mehr als fünf HQ sind nicht als Standardrezept nach dem GQ0–5-Baukasten herstellbar und müssen noch einzeln überprüft werden.
 
 | **Gift/Krankheit** | **Stufe** | **Wirkung** | **Dauer** | **benötigte HQ** |
 | --- | --- | --- | --- | --- |
@@ -69,7 +82,7 @@ Im Folgenden sind Beispiele für Gifte und Krankheiten aufgeführt mit den jewei
 
 ### Tränke und Tinkturen
 
-Folgende Gegenstände kannst du mit dem Talent Alchymie herstellen. Die Gegenstände brauchen entweder Material (Heilungszutaten), Material (Stärkungszutaten) oder Material (Schwächungszutaten)
+Folgende Gegenstände kannst du mit dem Talent Alchymie herstellen. Die Gegenstände brauchen entweder Material (Heilungszutaten), Material (Stärkungszutaten) oder Material (Schwächungszutaten). Eine erfolgreiche Herstellungsprobe ergibt immer eine Anwendung. Das Verbrauchsgut wird direkt auf der gewünschten GQ hergestellt; pro GQ ist eine HQ anzusagen und mindestens dieselbe MQ einzusetzen. Die jeweils im Rezept angegebene HQ-Wirkung wird pro GQ einmal angewendet. Hat ein Rezept keine HQ-Wirkung, bleibt es zunächst auf GQ0. Es gilt die Werkstattstufe des jeweiligen Rezepts.
 
 ### Antidot
 
@@ -139,9 +152,9 @@ Der Trinkende regeneriert 2W6-2 LeP. Bei mehr als einer Einnahme pro Tag droht d
 
 **Probenschwierigkeit:** 12
 
-**Werkstattstufe:** 1
+**Werkstattstufe:** 0; keine Werkstatt und keine werkstattbedingte Erschwernis
 
-**Material:** Heilung für 5 Tränke
+**Material:** Heilung für eine Anwendung
 
 ### Elixiere der Tugenden
 
@@ -217,9 +230,9 @@ Entfernt einen Stack Furcht.
 
 ### Heiltrank
 
-Kampfunfähigkeit und Blutungen werden geheilt. Außerdem erhält das Ziel 2W6+4 LeP.
+Kampfunfähigkeit wird beendet, 1 Stack Blutung entfernt und das Ziel erhält 2W6+4 LeP.
 
-**Hohe Qualität:** Erhöht die geheilten LeP um +4.
+**Hohe Qualität:** Erhöht die geheilten LeP um +4 und entfernt einen weiteren Stack Blutung, bis maximal 5 Stacks Blutung entfernt werden.
 
 **Probenschwierigkeit:** 16
 

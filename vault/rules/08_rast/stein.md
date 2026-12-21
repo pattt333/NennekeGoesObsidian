@@ -9,6 +9,8 @@ tags:
 
 ## Steinbearbeitung
 
+**Überarbeitung:** Die alte Waffenherstellung unten ist noch nicht auf die neuen [Herstellungsregeln](crafting-geldsystem-entwurf.md) übertragen.
+
 Mit Steinbearbeitung lassen sich wunderschöne Statuen oder archaisch wirkende Waffen herstellen. Die Werkzeuge eines Steinmetz sind meist mobil.
 
 Folgende Gegenstände kannst du unter anderem mittels Handwerk(Stein) herstellen:

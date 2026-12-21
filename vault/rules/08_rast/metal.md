@@ -9,6 +9,8 @@ tags:
 
 ## Metallbearbeitung
 
+**Überarbeitung:** Für Waffen und Rüstungen gelten die neuen [Herstellungsregeln](crafting-geldsystem-entwurf.md). Die nachstehenden Waffen- und Rüstungswerte sowie ihre alten HQ- und persönlichen Modifikationen sind noch nicht auf das neue System übertragen.
+
 Nur wenigen Charakteren ist es vergönnt, eine legendäre Waffe aus den Händen Thorn Eisingers oder eines zwergischen Meisterschmieds in Händen zu halten – oder gar selbst ein echtes Meisterstück zu schmieden.
 
 Folgende Gegenstände kannst du unter anderem mittels Handwerk(Metall) herstellen:

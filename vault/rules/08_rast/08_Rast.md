@@ -41,7 +41,7 @@ Materialien sollen Crafting mit Erkundung, Beute und Belohnungen verbinden.
 
 Gewöhnliche Materialien dürfen abstrahiert werden.
 
-Besondere oder hochwertige Materialien sollen dagegen als relevante Belohnungen dienen und besondere Herstellungsergebnisse ermöglichen.
+Hochwertige Materialien sollen als relevante Belohnungen dienen und hochwertige Herstellungsergebnisse ermöglichen. Die Materialart selbst verleiht keine besonderen Eigenschaften.
 
 ### Rezepte
 
@@ -61,6 +61,8 @@ Im Folgenden werden konkrete Beispiele für die meistgenutzten Rast-Talente gebr
 Grundsätzlich kannst du jedes Talent als Rast-Talent ausführen. Wenn ein Talent hier nicht genauer beschrieben wird, hängt die Auswirkung von deinen Argumenten und deinem Meister ab. Kleine Boni oder Boni in bestimmten Situationen sollten aber meist gewährt werden, vorallem wenn das Talent kreativ eingestzt wird. Zum Beispiel könnte man mit einem guten Lager vielleicht argumentieren, dass die Gruppe ein wenig mehr heilt. Wenn Talente häufig als Rast-Talent zum Einsatz kommen, sollten sie zukünftig auch eine Sektion in diesem Kapitel erhalten.
 
 - [talente-zur-herstellung](talente-zur-herstellung.md)
+
+- [Abgestimmter Entwurf: Rast, Handwerk und Geld](crafting-geldsystem-entwurf.md)
 
 - [Alchymie](Alchymie.md)
 

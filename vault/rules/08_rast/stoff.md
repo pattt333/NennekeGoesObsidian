@@ -9,6 +9,8 @@ tags:
 
 ## Stoffbearbeitung
 
+**Überarbeitung:** Für Rüstungen gelten die neuen [Herstellungsregeln](crafting-geldsystem-entwurf.md). Die nachstehenden Rüstungswerte und persönlichen Modifikationen sind noch nicht auf das neue System übertragen. Eigenschaften anderer Ausrüstung bleiben offen.
+
 Die verwendeten Werkzeuge eines Schneiders sind allesamt größtenteils leicht und mobil, nur für sehr komplizierte Gegenstände benötigt man einen Schneidertisch.
 
 Folgende Gegenstände kannst du unter anderem mittels Handwerk(Stoff) herstellen:

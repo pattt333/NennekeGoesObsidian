@@ -9,6 +9,8 @@ tags:
 
 ## Mechanik
 
+**Überarbeitung:** Für Waffen gelten die neuen [Herstellungsregeln](crafting-geldsystem-entwurf.md). Die alten HQ- und persönlichen Waffenmodifikationen unten sind noch nicht auf das neue System übertragen. Eigenschaften anderer Ausrüstung bleiben offen.
+
 Als geübter Mechaniker kannst du Fallen, Schlösser und viele andere nützliche Gegenstände herstellen und reparieren. Die Materialien sind in der Mechanik weniger wichtig, es kommt eher auf das Werkzeug und die Kunstfertigkeit des Bastlers an.
 
 Folgende Gegenstände kannst du unter anderem mittels Handwerk(Mechanik) herstellen:
