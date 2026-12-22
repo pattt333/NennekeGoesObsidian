@@ -12,7 +12,7 @@ Waffen verwenden K, dauerhafte Gegenstände und Verbrauchsgüter GQ; Materialpak
 
 Waffenprofile einschließlich K-Wert stammen aus der Tabelle „Spell and Sing in Excel.ods“. Blasrohr und Kriegsbogen verwenden K13, der Langbogen K11; der halbe Wert für Unbewaffnet wird ignoriert. Gleichnamige Varianten sind anhand ihrer Kategorie zu unterscheiden.
 
-Die Tabelle nennt beim Khunchomer „Schmerzend(2)“; diese Eigenschaft ist im aktuellen Waffeneigenschaftskapitel nicht definiert und benötigt noch eine Regelklärung.
+Der Khunchomer behält abweichend von der Tabelle sein bisheriges Regelwerksprofil; sein K-Wert ist für dieses Profil noch zu bestimmen.
 
 ## Risks / Trade-offs
 
