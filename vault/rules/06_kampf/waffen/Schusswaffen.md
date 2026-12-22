@@ -14,13 +14,13 @@ tags:
 | **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- |
 | **Blasrohre** |  |  |  |  |  |
-| **Blasrohr** | 1W6 | 16 | 0 | 3 | [Leicht(8)](Waffeneigenschaften.md#wf-leicht), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Waffengifte: Giftstufe +4, Dauer +1 Intervall, Pfeil |
+| **Blasrohr (K13)** | 1W6 | 16 | 0 | 2 | [Leicht(6)](Waffeneigenschaften.md#wf-leicht), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Waffengifte: Giftstufe +4, Dauer +1 Intervall, Pfeil |
 | **Bögen** |  |  |  |  |  |
 | **Elfenbogen** | 2W6+3 | 64 | 0 | 3 | [Leicht(1)](Waffeneigenschaften.md#wf-leicht), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Pfeil |
 | **Kompositbogen** | 2W6+2 | 32 | 0 | 3 | [Leicht(2)](Waffeneigenschaften.md#wf-leicht), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Pfeil |
-| **Kriegsbogen** | 3W6 | 32 | 0 | 3 | [Leicht(3)](Waffeneigenschaften.md#wf-leicht), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Nicht für Reiter, Pfeil |
+| **Kriegsbogen (K13)** | 3W6 | 32 | 0 | 3 | [Leicht(3)](Waffeneigenschaften.md#wf-leicht), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Nicht für Reiter, Pfeil |
 | **Kurzbogen** | 2W6+1 | 16 | 0 | 3 | [Leicht(1)](Waffeneigenschaften.md#wf-leicht), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Pfeil |
-| **Langbogen** | 2W6+3 | 64 | 0 | 3 | [Leicht(2)](Waffeneigenschaften.md#wf-leicht), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), Nicht für Reiter, [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Pfeil |
+| **Langbogen (K11)** | 2W6+3 | 64 | 0 | 3 | [Leicht(2)](Waffeneigenschaften.md#wf-leicht), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), Nicht für Reiter, [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Pfeil |
 | **Orkischer Reiterbogen** | 2W6+3 | 16 | 0 | 4 | [Leicht(1)](Waffeneigenschaften.md#wf-leicht), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Pfeil |
 | **Armbrüste** |  |  |  |  |  |
 | **Arbalette** | 3W6+2 | 32 | 4 | 5 | [Ladezeit](Waffeneigenschaften.md#wf-ladezeit), [Niederwerfen(-4)](../kampfmanover/Nahkmapfspezialmanover.md#subsubsec-niederwerfen), [Schwer(8)](Waffeneigenschaften.md#wf-schwer), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Kugel |

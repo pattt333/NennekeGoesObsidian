@@ -10,6 +10,8 @@ Abgestimmte Regeln unmittelbar im Vault verankern. Keine unbeschlossenen Eigensc
 
 Waffen verwenden K, dauerhafte Gegenstände und Verbrauchsgüter GQ; Materialpakete sind nach Art und MQ austauschbar. Rast und Abenteuerszenen sind getrennt. Bestehende Navigation und Anker möglichst beibehalten.
 
+Waffenprofile einschließlich K-Wert stammen aus der Tabelle „Spell and Sing in Excel.ods“. Blasrohr und Kriegsbogen verwenden K13, der Langbogen K11; der halbe Wert für Unbewaffnet wird ignoriert. Gleichnamige Varianten sind anhand ihrer Kategorie zu unterscheiden.
+
 ## Risks / Trade-offs
 
 Alte Einzelrezepte und Waffenprofile können unbestimmte Qualitätswerte besitzen; ungelöste Zuordnungen sind zu markieren und dürfen nicht erfunden werden.
