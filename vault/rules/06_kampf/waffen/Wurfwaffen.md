@@ -26,7 +26,7 @@ tags:
 | **Kettenkugel (K10)** | 2W6+1 | 4 | 0 | 7 | [Niederwerfen](../kampfmanover/Nahkmapfspezialmanover.md#subsubsec-niederwerfen) |
 | **Lasso (K3)** | - | 4 | 0 | 2 | [Leicht(4)](Waffeneigenschaften.md#wf-leicht), [Umklammern -2, 12](../kampfmanover/Basismanover.md#subsubsec-umklammern) |
 | **Peitsche (K10)** | 1W6+1 | 4 | 0 | 4 | [Leicht(4)](Waffeneigenschaften.md#wf-leicht), [Umklammern -4, 12](../kampfmanover/Basismanover.md#subsubsec-umklammern) |
-| **Schneidzahn** | 2W6+2 | 8 | 0 | 8 | [Messerstecherei](Waffeneigenschaften.md#wf-messerstecherei) |
+| **Schneidzahn (K12)** | 2W6+2 | 8 | 0 | 8 | [Messerstecherei](Waffeneigenschaften.md#wf-messerstecherei) |
 | **Wurfbeil (K10)** | 2W6 | 8 | 0 | 8 | [Messerstecherei](Waffeneigenschaften.md#wf-messerstecherei) |
 | **Wurfdolch, -scheibe (K10)** | 1W6+2 | 4 | 0 | 10 | [Messerstecherei](Waffeneigenschaften.md#wf-messerstecherei), [Leicht(2)](Waffeneigenschaften.md#wf-leicht) |
 | **Wurfkeule (K10)** | 1W6+4 | 8 | 0 | 7 | [Leicht(2)](Waffeneigenschaften.md#wf-leicht), [Stumpf](Waffeneigenschaften.md#wf-stumpf) |

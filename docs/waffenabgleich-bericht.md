@@ -5,8 +5,8 @@ Verglichen wird der Vault-Stand auf diesem Branch mit `origin/main`. K-Werte und
 ## Noch nicht eindeutig zugeordnet
 
 - **Khunchomer:** bestehendes Profil auf ausdrücklichen Wunsch beibehalten; K-Wert für dieses Profil offen.
-- **Basiliskenzunge:** Die Tabelle führt einen Basiliskendolch mit gleichen Grundwerten; die Gleichsetzung der Namen ist nicht bestätigt.
-- **Messer, großer Holzschild und Schneidzahn:** kein eindeutig entsprechendes Tabellenprofil gefunden; Werte bleiben vorerst unverändert.
+- **Basiliskenzunge und Schneidzahn:** auf Wunsch den Tabellenprofilen Basiliskendolch (K8) beziehungsweise Schneidezahn (K12) zugeordnet.
+- **Messer und großer Holzschild:** auf Wunsch aus der Waffenliste entfernt.
 - **Fäuste:** unbewaffnet bleibt auf ausdrücklichen Wunsch außerhalb der Übertragung.
 - **Tierprofile:** nicht auf herstellbare Waffen übertragen. Das Kriegspferd besitzt in der Tabelle K18 und überschreitet damit die für Waffen vereinbarte Grenze K15; der Umgang mit Tierprofilen bleibt offen.
 
