@@ -85,6 +85,10 @@ Die Waffe verursacht auch bei einer 2 einen Patzer.
 
 **Schwer:** Diese Waffe verringert deine INI um -X, wenn du sie für einen Angriff verwendest.
 
+<a id="wf-stationar"></a>
+
+**Stationär:** Die Waffe muss vor der Benutzung aufgebaut werden und kann nicht ohne Weiteres bewegt werden.
+
 <a id="wf-stumpf"></a>
 
 **Stumpf:** Die Eigenschaft ermöglicht das Manöver [Stumpfer Schlag](../kampfmanover/Basismanover.md#subsubsec-stumpferschlag)

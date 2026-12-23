@@ -23,7 +23,7 @@ tags:
 | **Morgenstern (K10)** | 3W6 | 1 | 0/-1 | 9 | [Kopflastig](Waffeneigenschaften.md#wf-kopflastig), [Unberechenbar](Waffeneigenschaften.md#wf-unberechenbar), [Schwer(2)](Waffeneigenschaften.md#wf-schwer) |
 | **Ochsenherde (K13)** | 5W6 | 1 | -2/-2 | 8 | [Kopflastig](Waffeneigenschaften.md#wf-kopflastig), [Unberechenbar](Waffeneigenschaften.md#wf-unberechenbar), [Schwer(8)](Waffeneigenschaften.md#wf-schwer), [Einschüchternd(2)](Waffeneigenschaften.md#wf-einschuchternd) |
 | **Ogerschelle (K10)** | 3W6+1 | 1 | 0/-1 | 8 | [Kopflastig](Waffeneigenschaften.md#wf-kopflastig), [Unberechenbar](Waffeneigenschaften.md#wf-unberechenbar), [Schwer(4)](Waffeneigenschaften.md#wf-schwer) |
-| **Palmviper** | 2W6 | 4 | 0/0 | 10 | [Unberechenbar](Waffeneigenschaften.md#wf-unberechenbar), [Fernkampfoption(Palmviper(Kurze Wurfwaffen))](Waffeneigenschaften.md#wf-fernkampfoption),[Umklammern -4](../kampfmanover/Basismanover.md#subsubsec-umklammern),[Phalanx](Waffeneigenschaften.md#wf-phalanx) |
+| **Palmviper (K12)** | 2W6 | 4 | 0/0 | 10 | [Unberechenbar](Waffeneigenschaften.md#wf-unberechenbar), [Fernkampfoption(Palmviper(Kurze Wurfwaffen))](Waffeneigenschaften.md#wf-fernkampfoption),[Umklammern -4](../kampfmanover/Basismanover.md#subsubsec-umklammern),[Phalanx](Waffeneigenschaften.md#wf-phalanx) |
 | **Rabenschnabel (K12)** | 2W6+3 | 1 | 0/0 | 9 | [Rüstungsbrechend](Waffeneigenschaften.md#wf-rustungsbrechend) |
 | **Skraja (K10)** | 2W6+1 | 0 | 0/0 | 10 | [Rüstungsbrechend](Waffeneigenschaften.md#wf-rustungsbrechend) |
 | **Sonnenzepter (K10)** | 2W6 | 1 | 0/0 | 10 | [Kopflastig](Waffeneigenschaften.md#wf-kopflastig) |
