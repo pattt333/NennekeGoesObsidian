@@ -1512,6 +1512,54 @@
       "name": "Hasenfuß",
       "sourceId": "rule.vorteile.allgemeine-vorteile.av-hasenfuss",
       "section": "subsec-av-hasenfuss"
+    },
+    {
+      "type": "Regel",
+      "name": "Doppelangriff",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-doppelangriff"
+    },
+    {
+      "type": "Regel",
+      "name": "Sturmangriff",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-sturmangriff"
+    },
+    {
+      "type": "Regel",
+      "name": "Überrennen",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-uberrennen"
+    },
+    {
+      "type": "Regel",
+      "name": "Frontalangriff",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-frontalangriff"
+    },
+    {
+      "type": "Regel",
+      "name": "Hinterhältiger Stoß",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-hinterhaltigerstoss"
+    },
+    {
+      "type": "Regel",
+      "name": "Schildwurf",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-schildwurf"
+    },
+    {
+      "type": "Regel",
+      "name": "Eisenhagel",
+      "sourceId": "rule.kampf.kampfmanover.fernkampf-spezialmanover",
+      "section": "subsubsec-eisenhagel"
+    },
+    {
+      "type": "Regel",
+      "name": "Schlaghagel",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-schlaghagel"
     }
   ]
 }

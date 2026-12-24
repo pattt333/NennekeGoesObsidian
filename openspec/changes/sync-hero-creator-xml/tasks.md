@@ -3,7 +3,7 @@
 - [x] 1.1 Bereitgestellte, bereits funktionierende XML unverändert an den vorgesehenen Repository-Pfad übernehmen; die für gezielte Regeländerungen nötige XML-Struktur erfassen.
 - [x] 1.2 Kategorien, relevante Felder und Umfang der Datenbank gegen den Vault inventarisieren; XML-exklusive Inhalte und bestehende Abweichungen dokumentieren.
 - [ ] 1.3 Versionierte Zuordnungen für Vorteile, Fertigkeiten, Talente, Waffen, übernatürliche Talente und Manöver einführen; Mehrdeutigkeiten und nicht unterstützte Fälle ausweisen. Eindeutige Namenskandidaten und erste explizite Zuordnungen sind vorhanden; weitere Fälle bleiben offen.
-- [ ] 1.4 Wo erforderlich stabile Abschnittskennungen in den vorhandenen Regeldateien ergänzen, ohne Anker, Navigation oder Buchstruktur zu beschädigen. 246 vorhandene eindeutige Anker sind hinterlegt; Tabellenzeilen und zusammengefasste Stufen benötigen gegebenenfalls weitere Kennungen.
+- [ ] 1.4 Wo erforderlich stabile Abschnittskennungen in den vorhandenen Regeldateien ergänzen, ohne Anker, Navigation oder Buchstruktur zu beschädigen. 254 vorhandene eindeutige Anker sind hinterlegt; Tabellenzeilen und zusammengefasste Stufen benötigen gegebenenfalls weitere Kennungen.
 
 ## 2. Abgleich und Vorschläge
 

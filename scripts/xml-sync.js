@@ -17,6 +17,32 @@ const supported = new Set(['Vorteil', 'Fertigkeit', 'Talent', 'Waffe', 'Übernat
 const oneLine = text => String(text ?? '').replace(/[\r\n]+/g, ' ').replace(/\|/g, '\\|').trim();
 const keyOf = x => `${x.type}\u0000${x.name}`;
 
+function nameDistance(left, right) {
+  const normalize = value => String(value).normalize('NFKD').replace(/\p{M}/gu, '').toLocaleLowerCase('de-DE').replace(/[^\p{L}\p{N}]/gu, '');
+  const a = normalize(left), b = normalize(right);
+  if (a.length < 5 || b.length < 5 || Math.abs(a.length - b.length) > 2) return Infinity;
+  let prev = Array.from({length:b.length + 1}, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const current = [i];
+    for (let j = 1; j <= b.length; j++) current[j] = Math.min(current[j - 1] + 1, prev[j] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    prev = current;
+  }
+  return prev[b.length] <= 2 && prev[b.length] <= Math.max(a.length, b.length) * 0.2 ? prev[b.length] : Infinity;
+}
+
+function suggestMatches(xmlEntries, sources) {
+  const hints = [];
+  for (const entry of xmlEntries) {
+    const candidates = sources.filter(source => source.type === entry.type)
+      .map(source => ({source, distance:nameDistance(entry.name, source.name)}))
+      .filter(x => Number.isFinite(x.distance))
+      .sort((a, b) => a.distance - b.distance || a.source.name.localeCompare(b.source.name, 'de'));
+    if (candidates.length && (candidates.length === 1 || candidates[0].distance < candidates[1].distance))
+      hints.push({entry, ...candidates[0]});
+  }
+  return hints;
+}
+
 function reviewCacheKey(input, model) {
   const {id, ...content} = input;
   return crypto.createHash('sha256').update(JSON.stringify({version:PROMPT_VERSION, model, content})).digest('hex');
@@ -238,6 +264,11 @@ async function main() {
   report.push('', '## Mehrdeutige Zuordnungen', '');
   for (const item of found.ambiguous) report.push(`- ${oneLine(item.entry.type)}: ${oneLine(item.entry.name)} — ${item.candidates.map(c => `${oneLine(c.source)}:${c.line}`).join(', ') || 'kein bestätigtes Ziel'}`);
   if (!found.ambiguous.length) report.push('Keine.');
+  const possible = suggestMatches(found.missing, found.sourceOnly);
+  report.push('', '## Mögliche ähnliche Namen zur manuellen Prüfung', '',
+    'Diese Ähnlichkeiten sind Hinweise und ändern keine Zuordnung oder XML.', '',
+    ...possible.map(item => `- **${oneLine(item.entry.type)}:** XML „${oneLine(item.entry.name)}“ ↔ Regelwerk „${oneLine(item.source.name)}“ (${oneLine(item.source.source)}:${item.source.line}).`));
+  if (!possible.length) report.push('Keine eindeutigen Vorschläge.');
   report.push('', '## Bewusst ausgenommene Einträge', '', ...found.ignoredXml.map(e => `- XML ${oneLine(e.type)}: ${oneLine(e.name)} — ${oneLine(e.reason)}`), ...found.ignoredRules.map(e => `- Regel ${oneLine(e.type)}: ${oneLine(e.name)} — ${oneLine(e.reason)}`), '',
     '## XML-Einträge ohne Zuordnung', '', ...found.missing.map(e => `- ${oneLine(e.type)}: ${oneLine(e.name)}`), '', '## Regelkandidaten ohne XML-Zuordnung', '', ...found.sourceOnly.map(e => `- ${oneLine(e.type)}: ${oneLine(e.name)} — ${oneLine(e.source)}:${e.line}`), '',
     `Prüfstatus: ${countChanged} XML-Feldvorschläge, ${pending} offene Einzelpunkte, ${notReviewed + limited.length} nicht geprüfte Texte, ${uncheckedFields} Einträge mit nicht geprüften Feldern.`,
@@ -257,4 +288,4 @@ if (require.main === module) main().then(code => { process.exitCode = code; }).c
   console.error(error.message); process.exitCode = 2;
 });
 
-module.exports = { identify, weaponChanges, ruleFieldChanges, reviewCacheKey, loadReviewCache };
+module.exports = { identify, weaponChanges, ruleFieldChanges, reviewCacheKey, loadReviewCache, nameDistance, suggestMatches };

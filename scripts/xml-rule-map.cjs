@@ -96,7 +96,7 @@ function extractSkills(doc) {
 }
 
 function expandRomanName(name) {
-  const match = /^(.*?)\s+((?:I|II|III|IV|V)(?:\/(?:I|II|III|IV|V))+)$/.exec(name);
+  const match = /^(.*?)\s+((?:VI|IV|III|II|V|I)(?:\/(?:VI|IV|III|II|V|I))+)(?:\s+\([^()]+\))?$/u.exec(name);
   return match ? match[2].split('/').map(n => `${match[1]} ${n}`) : [name];
 }
 
@@ -150,8 +150,8 @@ function extractWeapons(doc) {
 function extractManeuvers(doc) {
   return sections(doc, 4).map(section => {
     const name = markdownText(section.heading)
-      .replace(/\s*\((?:AT|VT|PA|FK)[^)]*\)\s*$/iu, '')
-      .replace(/\s+(?:AT|VT|PA|FK)\s*[-+–].*$/iu, '').trim();
+      .replace(/\s*\((?:(?:\d+\s*x\s*)?(?:AT|VT|PA|FK|Verbergen)\s*[-+–]\s*[^)]*|AT|VT|PA|Bewegung\s+und\s+(?:AT|VT|PA|FK)(?:\s*[-+–]\s*[^)]*)?)\)\s*$/iu, '')
+      .replace(/\s+(?:AT|VT|PA|FK)(?:\s*[-+–].*)?$/iu, '').trim();
     return entry(doc, 'Regel', name, section.anchor, section.line, cleanSection(section.lines));
   });
 }

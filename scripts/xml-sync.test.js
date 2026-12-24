@@ -6,7 +6,7 @@ const path = require('node:path');
 const os = require('node:os');
 const { spawnSync } = require('node:child_process');
 const { validateResponse, reviewRules } = require('./xml-deepseek');
-const { identify, weaponChanges, reviewCacheKey } = require('./xml-sync');
+const { identify, weaponChanges, reviewCacheKey, suggestMatches } = require('./xml-sync');
 const { addStableAnchors } = require('./xml-anchor-inventory');
 
 test('typgleiche Namen bleiben getrennt und Mehrdeutigkeit bleibt offen', () => {
@@ -26,6 +26,16 @@ test('Umbenennung und gruppierte Stufen bleiben getrennt sichtbar', () => {
   assert.deepEqual(found.missing.map(x => x.name), ['Alter Name']);
   assert.deepEqual(found.sourceOnly.map(x => x.name), ['Neuer Name']);
   assert.deepEqual(found.matched.map(x => x.entry.name), ['Stufe I', 'Stufe II']);
+});
+
+test('ähnliche Namen sind nur eindeutige typspezifische Hinweise und keine Zuordnung', () => {
+  const entries = [{type:'Vorteil', name:'Scharfsinig'}, {type:'Regel', name:'Scharfsinig'}];
+  const rules = [{type:'Vorteil', name:'Scharfsinnig'}, {type:'Vorteil', name:'Scharfsining'}];
+  assert.equal(suggestMatches(entries, rules).length, 0);
+  const hints = suggestMatches(entries, rules.slice(0, 1));
+  assert.equal(hints.length, 1);
+  assert.equal(hints[0].source.name, 'Scharfsinnig');
+  assert.equal(hints[0].entry.type, 'Vorteil');
 });
 
 test('bestehender eindeutiger Abschnittsanker meldet Umbenennung statt den XML-Namen zu ändern', () => {

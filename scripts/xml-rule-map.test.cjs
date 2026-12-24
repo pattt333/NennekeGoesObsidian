@@ -24,6 +24,18 @@ test('one multi-level advantage resolves to separate candidates without inventin
   assert.equal(first.section, 'subsec-av-einkommen');
 });
 
+test('zusammengefasste Stufen bis VI und optionale Parameter bleiben als gemeinsame Regel erkennbar', () => {
+  assert.equal(one('Vorteil', 'Glück I').text, one('Vorteil', 'Glück VI').text);
+  assert.equal(one('Vorteil', 'Kulturkunde I').text, one('Vorteil', 'Kulturkunde III').text);
+  assert.equal(one('Vorteil', 'Länderkunde I').text, one('Vorteil', 'Länderkunde III').text);
+});
+
+test('Manöverproben in Überschriften bleiben vom Kandidatennamen getrennt', () => {
+  for (const name of ['Doppelangriff', 'Frontalangriff', 'Eisenhagel', 'Schlaghagel', 'Hinterhältiger Stoß', 'Überrennen', 'Sturmangriff', 'Schildwurf']) {
+    assert.equal(one('Regel', name).name, name);
+  }
+});
+
 test('table benefits and skill talents retain context', () => {
   const shield = one('Vorteil', 'Schildkampf II');
   assert.equal(shield.fields.kosten, 40);
