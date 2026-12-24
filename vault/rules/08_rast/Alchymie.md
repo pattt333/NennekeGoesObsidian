@@ -294,7 +294,7 @@ Der Trinkende kann 1 Stunde lang unter Wasser atmen und hält dem Wasserdruck st
 
 Der Inhalt des Beutels erfüllt das Gebiet im Radius von 1 Schritt mit dichtem Rauch, der sich nach einigen Minuten wieder verzieht. Mit einer gelungenen Fingerfertigkeits-Probe (16) lässt sich der Inhalt in eine bestimmte Richtung sprühen.
 
-**Hohe Qualität:** Der Radius steigt auf 2/4/6/8 Schritt.
+**Hohe Qualität:** Der Radius steigt auf 2/4/6/8/10 Schritt bei GQ1/2/3/4/5.
 
 **Probenschwierigkeit:** 16
 
