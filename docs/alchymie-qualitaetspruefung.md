@@ -15,7 +15,7 @@ W0 erhält keinen zusätzlichen Malus für eine fehlende Werkstatt. Die Tabelle 
 
 ## Noch zu klärende Rezeptwirkungen
 
-- **Eulentränen:** Die HQ-Angabe nennt nur 2/3 ignorierte Dunkelheitsstufen; Zuordnung und Wirkung höherer GQ sind nicht vollständig festgelegt.
+- **Eulentränen:** Festgelegt: GQ0 ignoriert eine Dunkelheitsstufe, GQ1 zwei, ab GQ2 drei. Der Grundmalus bei grellem Licht beträgt −6 und sinkt auf GQ3/4/5 auf −4/−2/0. Absolute Dunkelheit bleibt eine Grenze.
 - **Hylailer Feuer:** Die HQ-Angabe nennt drei Versagensbereiche (1–10/1–5/1); eine Wirkung für weitere HQ ist nicht festgelegt.
 - **Schwadenbeutel:** Für HQ werden 2/4/6/8 Schritt genannt, aber keine fünfte Wirkung für GQ5.
 - **Verwandlungselixier:** Vier Qualitätsbeschreibungen stehen fünf möglichen HQ gegenüber; die fünfte Wirkung ist offen.

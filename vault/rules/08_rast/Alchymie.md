@@ -182,9 +182,9 @@ Heilen sofort 2 Stacks Erschöpfungs.
 
 ### Eulentränen
 
-Der Trinkende ignoriert für 4 Stunden eine Stufe Dunkelheit, aber grelles Licht erschwert alle Proben um –2. Bei absoluter Dunkelheit ist der Trank wirkungslos.
+Der Trinkende ignoriert für 4 Stunden eine Stufe Dunkelheit, aber grelles Licht erschwert alle Proben um −6. Bei absoluter Dunkelheit ist der Trank wirkungslos.
 
-**Hohe Qualität:** Der Trinkende ignoriert 2/3 Stufen Dunkelheit.
+**Hohe Qualität:** Bei GQ1 ignoriert der Trinkende zwei Stufen Dunkelheit, ab GQ2 drei Stufen. GQ3, GQ4 und GQ5 verringern den Malus durch grelles Licht jeweils um 2: auf −4, −2 beziehungsweise 0.
 
 **Probenschwierigkeit:** 16
 
