@@ -1,5 +1,7 @@
 ![[../../rules/08_rast/08_Rast.md]]
+![[../../rules/08_rast/Handwerk.md]]
 ![[../../rules/08_rast/talente-zur-herstellung.md]]
+![[../../rules/08_rast/crafting-geldsystem-entwurf.md]]
 ![[../../rules/08_rast/Alchymie.md]]
 ![[../../rules/08_rast/holz.md]]
 ![[../../rules/08_rast/metal.md]]

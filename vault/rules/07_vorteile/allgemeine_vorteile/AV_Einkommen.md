@@ -11,9 +11,9 @@ tags:
 
 ### Einkommen I/II/III/IV
 
-**Regel:** Deine Familie, Organisation oder ein persönlicher Mäzen stellt dir ein monatliches Einkommen von 4/16/64/256 Dukaten zur Verfügung, die du beispielsweise über eine Filiale der Nordlandbank oder ein Ordenshaus beziehen kannst.
+**Regel:** Deine Familie, Organisation oder ein persönlicher Mäzen deckt deine Kost, Logis und gewöhnlichen Nebenausgaben. Dazu gehören auch Trinkgelder und Bestechungen. Mit jeder höheren Stufe kannst du entsprechend höhere laufende Ausgaben und Bestechungen abdecken. Die Spielleitung entscheidet, ob eine Zahlung noch von deinem Einkommen gedeckt ist.
 
-Fern der Zivilisation kannst du nicht auf dein Einkommen zugreifen. Das Einkommen reicht aus, um die Lebenserhaltungskosten eines Angehörigen der Unterschicht/ Mittelschicht/Oberschicht/Elite zu decken.
+Das Einkommen entspricht dem Lebensstandard der Unterschicht, Mittelschicht, Oberschicht oder Elite. Anschaffungen bezahlst du aus deinem persönlichen Geld. Das gilt auch für Bestechungen, die dein Einkommen nicht mehr abdeckt. Fern der Zivilisation kannst du nicht auf dein Einkommen zugreifen.
 
 **Voraussetzungen:** keine/Einkommen I/Einkommen II/Einkommen III
 

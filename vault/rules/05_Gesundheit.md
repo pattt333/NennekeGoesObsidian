@@ -165,6 +165,8 @@ Blutungen drohen dem Charakter, wenn er sein Wundfreisegment und 2 weitere Segme
 
 ## Rüstungen
 
+Die Herstellung und Aufwertung von Rüstungen folgt dem [Rüstungssystem](08_rast/crafting-geldsystem-entwurf.md). Die nachfolgenden Regeln für Trefferzonen und Flächenrüstungsschutz gelten weiterhin.
+
 Rüstungsschutz (RS) verringert den Schaden entscheidend, wodurch ein Charakter seltener Wundschmerzeffekte erleidet und weniger LeP verliert. Dafür schränken Rüstungen die Beweglichkeit ein, was durch die Belastung (BE) dargestellt wird.
 
 Jeder Held kann an jeder Trefferzone ein Rüstungsteil tragen. Rüstungen verfügen über unterschiedliche Eigenschaften, RS und BE-Werte. In der Regel haben Rüstungen mit höheren RS eine höhere BE. Meist folgt das Verhältnis von RS zu BE 2:1, man hat also meist doppelt so viel RS wie BE.

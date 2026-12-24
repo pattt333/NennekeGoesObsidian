@@ -9,23 +9,11 @@ tags:
 
 ## Mechanik
 
-Als geübter Mechaniker kannst du Fallen, Schlösser und viele andere nützliche Gegenstände herstellen und reparieren. Die Materialien sind in der Mechanik weniger wichtig, es kommt eher auf das Werkzeug und die Kunstfertigkeit des Bastlers an.
+Für Waffen gelten die [Herstellungsregeln](crafting-geldsystem-entwurf.md). Eigenschaften anderer dauerhafter Ausrüstung werden noch ausgearbeitet.
+
+Als geübter Mechaniker kannst du Fallen, Schlösser und viele andere nützliche Gegenstände herstellen und reparieren. Für die Herstellung benötigst du passende Materialien und eine geeignete Werkstatt.
 
 Folgende Gegenstände kannst du unter anderem mittels Handwerk(Mechanik) herstellen:
-
-### Armbrust
-
-Du stellst eine Armbrust oder Torsionswaffe her.
-
-**Hohe Qualität:** Waffenschaden +1.
-
-**Probenschwierigkeit:** 16
-
-**Modifikationen:** Persönliche Waffe (-8; WM +1)
-
-**Werkstattstufe:** 2
-
-**Material:** Mechanik
 
 ### Bärenfalle
 
@@ -48,18 +36,6 @@ Die Orientierungshilfe weist den Weg nach Süden. Bei 1–2 auf dem 1W20 versagt
 **Probenschwierigkeit:** 20
 
 **Werkstattstufe:** 2
-
-**Material:** Mechanik
-
-### Rotze
-
-Das Belagerungsgeschütz benötigt fünf Personen zum Einsatz und richtet 6W6+8 TP an.
-
-**Hohe Qualität:** Erhöht die TP um +1W6.
-
-**Probenschwierigkeit:** 20
-
-**Werkstattstufe:** 3
 
 **Material:** Mechanik
 
