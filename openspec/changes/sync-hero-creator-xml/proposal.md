@@ -23,7 +23,7 @@ Keine.
 
 ## Impact
 
-Neue XML und Zuordnungsdaten im Repository; Vergleichs- und Prüfskripte in `scripts/`; GitHub Actions für Prüfung, PR und Nextcloud; Dokumentation in `docs/`. Zielsoftware sind die aktuelle Desktopversion von Sephrasto und die Web-App unter https://sephrasto.de; deren tatsächliche Unterstützung der vorliegenden XML und Plugins ist bei der Umsetzung zu prüfen. Bei Bedarf erhalten betroffene Vorteile, Fertigkeiten, Talente, Waffen, übernatürliche Talente und Manöver im Vault stabile Kennungen oder Strukturmerkmale; bestehende Navigation und PDF-Einbindung bleiben erhalten.
+Neue XML und Zuordnungsdaten im Repository; Vergleichs- und Prüfskripte in `scripts/`; GitHub Actions für Prüfung, PR und Nextcloud; Dokumentation in `docs/`. Die bestehende XML funktioniert mit Sephrasto und wird als funktionierende Ausgangsbasis übernommen. Bei Bedarf erhalten betroffene Vorteile, Fertigkeiten, Talente, Waffen, übernatürliche Talente und Manöver im Vault stabile Kennungen oder Strukturmerkmale; bestehende Navigation und PDF-Einbindung bleiben erhalten.
 
 ## Validation Impact
 
