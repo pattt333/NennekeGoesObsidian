@@ -122,9 +122,9 @@ Der Trinkende verfällt für 12 Kampfrunden in einen Kampfrausch. Er erhält die
 
 ### Brandsalbe
 
-Heilt einen Stack Verbrennen und 2 LeP.
+Entfernt einen Stack Brennen und heilt 2 LeP.
 
-**Hohe Qualität:** Heilt einen weiteren Stack Verbrennen und 2 LeP
+**Hohe Qualität:** Entfernt einen weiteren Stack Brennen und heilt 2 weitere LeP pro Stufe. Insgesamt können höchstens 5 Stacks Brennen entfernt werden.
 
 **Probenschwierigkeit:** 16
 
