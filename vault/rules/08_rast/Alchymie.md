@@ -182,9 +182,9 @@ Heilen sofort 2 Stacks Erschöpfungs.
 
 ### Eulentränen
 
-Der Trinkende ignoriert für 4 Stunden eine Stufe Dunkelheit, aber grelles Licht erschwert alle Proben um −6. Bei absoluter Dunkelheit ist der Trank wirkungslos.
+Der Trinkende erhält für 4 Stunden in der Umgebung Dunkelheit einen Bonus von +1 auf seine Proben. Der Bonus wirkt entsprechend dem Vorteil [Angepasst (Dunkelheit)](../07_vorteile/allgemeine_vorteile/AV_Angepasst.md#subsec-av-angepasst): In Vergleichsproben und Kämpfen gilt er als Bonus; in anderen Situationen gleicht er nur bereits in der Probenschwierigkeit enthaltene Nachteile aus. Grelle Lichtverhältnisse erschweren währenddessen alle Proben um −2. Bei absoluter Dunkelheit ist der Trank wirkungslos.
 
-**Hohe Qualität:** Bei GQ1 ignoriert der Trinkende zwei Stufen Dunkelheit, ab GQ2 drei Stufen. GQ3, GQ4 und GQ5 verringern den Malus durch grelles Licht jeweils um 2: auf −4, −2 beziehungsweise 0.
+**Hohe Qualität:** Der Bonus in der Umgebung Dunkelheit steigt pro Stufe um +1. Der Malus bei grellem Licht bleibt unverändert.
 
 **Probenschwierigkeit:** 16
 
