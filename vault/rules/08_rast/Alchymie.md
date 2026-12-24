@@ -342,7 +342,7 @@ Der Trinkende wird für 1 Stunde unsichtbar, Kleidung und andere Gegenstände si
 
 Der RS steigt für 1 Stunde um +1.
 
-**Hohe Qualität:** Für je zwei Stufen steigt der RS um +1.
+**Hohe Qualität:** Der RS steigt pro Stufe um +1.
 
 **Probenschwierigkeit:** 16
 
