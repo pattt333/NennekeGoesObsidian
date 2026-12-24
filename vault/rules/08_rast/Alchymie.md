@@ -244,7 +244,7 @@ Kampfunfähigkeit wird beendet, 1 Stack Blutung entfernt und das Ziel erhält 2W
 
 ### Hylailer Feuer
 
-Die ölige Flüssigkeit entzündet sich, wenn ihr Behältnis zerbricht und ist nicht mit Wasser zu löschen. Bei 1–15 auf dem 1W20 versagt das Hylailer Feuer.
+Die ölige Flüssigkeit entzündet sich, wenn ihr Behältnis zerbricht und ist nicht mit Wasser zu löschen. Bei erfolgreichem Einsatz verursacht sie 5 Stacks Brennen. Bei 1–15 auf dem 1W20 versagt das Hylailer Feuer.
 
 **Hohe Qualität:** Die Versagenschance auf dem W20 sinkt mit jeder Qualitätsstufe: Bei GQ1 versagt das Feuer bei 1–12, bei GQ2 bei 1–9, bei GQ3 bei 1–6, bei GQ4 bei 1–3 und bei GQ5 nur noch bei einer 1.
 

@@ -21,7 +21,7 @@ W0 erhält keinen zusätzlichen Malus für eine fehlende Werkstatt. Die Tabelle 
 - **Kaltes Licht:** Verringert Dunkelheitsabzüge im Radius von 4 Schritt um 1 und pro HQ um einen weiteren Punkt, höchstens bis auf 0.
 - **Liebestrunk:** Die Einstellungsskala enthält zusätzlich „faszinierend“ zwischen „begehrenswert“ und „unwiderstehlich“. Die Wirkung ist auf „unwiderstehlich“ begrenzt.
 - **Eulentränen:** Festgelegt: GQ0 gibt +1 in der Umgebung Dunkelheit, jede weitere GQ erhöht den Bonus um +1. Bei grellem Licht gilt −2; absolute Dunkelheit bleibt eine Grenze. Der Bonus wird entsprechend Angepasst (Dunkelheit) angewendet.
-- **Hylailer Feuer:** Festgelegt: Die Versagensbereiche auf dem W20 betragen bei GQ0 bis GQ5 1–15, 1–12, 1–9, 1–6, 1–3 und 1.
+- **Hylailer Feuer:** Verursacht bei erfolgreichem Einsatz 5 Stacks Brennen. Die Versagensbereiche auf dem W20 betragen bei GQ0 bis GQ5 1–15, 1–12, 1–9, 1–6, 1–3 und 1.
 - **Schwadenbeutel:** Festgelegt: Der Radius beträgt bei GQ0 bis GQ5 1/2/4/6/8/10 Schritt.
 - **Verwandlungselixier:** Festgelegt: Auf GQ1/2/3/4/5 ist die Tiergestalt ein überdurchschnittlicher/außergewöhnlicher/herausragender/einzigartiger/legendärer Vertreter ihrer Art. Konkrete Werte bleiben bis zu einer gesonderten Regelung Spielleiterentscheid.
 - **Unverwundbarkeitselixier:** Festgelegt: Der RS-Bonus beträgt +1 auf GQ0 und steigt pro weiterer GQ um +1, bis +6 auf GQ5.
