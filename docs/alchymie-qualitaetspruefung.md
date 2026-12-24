@@ -18,7 +18,7 @@ W0 erhält keinen zusätzlichen Malus für eine fehlende Werkstatt. Die Tabelle 
 - **Eulentränen:** Festgelegt: GQ0 gibt +1 in der Umgebung Dunkelheit, jede weitere GQ erhöht den Bonus um +1. Bei grellem Licht gilt −2; absolute Dunkelheit bleibt eine Grenze. Der Bonus wird entsprechend Angepasst (Dunkelheit) angewendet.
 - **Hylailer Feuer:** Festgelegt: Die Versagensbereiche auf dem W20 betragen bei GQ0 bis GQ5 1–15, 1–12, 1–9, 1–6, 1–3 und 1.
 - **Schwadenbeutel:** Festgelegt: Der Radius beträgt bei GQ0 bis GQ5 1/2/4/6/8/10 Schritt.
-- **Verwandlungselixier:** Vier Qualitätsbeschreibungen stehen fünf möglichen HQ gegenüber; die fünfte Wirkung ist offen.
+- **Verwandlungselixier:** Festgelegt: Auf GQ1/2/3/4/5 ist die Tiergestalt ein überdurchschnittlicher/außergewöhnlicher/herausragender/einzigartiger/legendärer Vertreter ihrer Art. Konkrete Werte bleiben bis zu einer gesonderten Regelung Spielleiterentscheid.
 - **Unverwundbarkeitselixier:** Eine Verbesserung pro zwei HQ ist vorhanden, aber die Bedeutung einer einzelnen beziehungsweise ungeraden HQ sollte ausdrücklich formuliert werden.
 - **Purpurwasser und Unsichtbarkeitselixier:** Keine HQ-Wirkung vorhanden; nach der vereinbarten Regel zunächst nur GQ0.
 - **Gifte und Krankheiten:** Die älteren Beispiele Gonede, Kukris und Schlachtfeldfieber verlangen mehr als fünf HQ und sind daher keine Standardrezepte des GQ0–5-Baukastens. Ihre Neubewertung ist offen; weitere Beispiele müssen auf Grundwirkung und HQ-Zählung geprüft werden.

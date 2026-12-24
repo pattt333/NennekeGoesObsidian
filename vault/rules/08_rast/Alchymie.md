@@ -354,7 +354,7 @@ Der RS steigt für 1 Stunde um +1.
 
 Der Trinkende verwandelt sich für 1 Stunde in ein Kleintier (abhängig von der Herstellung).
 
-**Hohe Qualität:** Das Tier ist ein überdurchschnittlicher/ außergewöhnlicher/herausragender/einzigartiger Vertreter seiner Art, was seine Werte nach Spielleiterentscheid erhöht.
+**Hohe Qualität:** Das Tier ist auf GQ1 ein überdurchschnittlicher, auf GQ2 ein außergewöhnlicher, auf GQ3 ein herausragender, auf GQ4 ein einzigartiger und auf GQ5 ein legendärer Vertreter seiner Art. Seine Werte erhöhen sich nach Spielleiterentscheid.
 
 **Probenschwierigkeit:** 16
 
