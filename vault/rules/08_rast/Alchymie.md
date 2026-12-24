@@ -284,6 +284,8 @@ Im Trinkenden entbrennt Leidenschaft für die erste Person, die er erblickt. Auf
 
 Der Trinkende kann 1 Stunde lang unter Wasser atmen und hält dem Wasserdruck stand.
 
+**Hohe Qualität:** Die Wirkungsdauer verdoppelt sich pro Stufe, bis auf 32 Stunden bei GQ5.
+
 **Probenschwierigkeit:** 16
 
 **Werkstattstufe:** 1
