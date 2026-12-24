@@ -1,6 +1,6 @@
 ## Context
 
-Die gelieferte XML enthält unter anderem Vorteile, Fertigkeiten, Talente, Waffen, Regeln, übernatürliche Fertigkeiten, Einstellungen, Plugins, Löschanweisungen und Skripte. Beispielsweise fasst Markdown Einkommen I–IV zusammen, während XML einzelne Vorteile enthält. Gleichnamige Vorteile und Manöver sind verschiedene XML-Typen. Der bestehende Workflow veröffentlicht das PDF bei Push auf `main`.
+Die gelieferte XML enthält unter anderem Vorteile, Fertigkeiten, Talente, Waffen, Regeln, übernatürliche Fertigkeiten, Einstellungen, Plugins, Löschanweisungen und Skripte. Beispielsweise fasst Markdown Einkommen I–IV zusammen, während XML einzelne Vorteile enthält. Gleichnamige Vorteile und Manöver sind verschiedene XML-Typen. Ziel sind die aktuelle Desktopversion von [Sephrasto](https://github.com/Aeolitus/Sephrasto) sowie die Web-App [sephrasto.de](https://sephrasto.de), zu der die Gruppe wechselt. Der bestehende Workflow veröffentlicht das PDF bei Push auf `main`.
 
 ## Goals / Non-Goals
 
@@ -16,7 +16,7 @@ Die gelieferte XML enthält unter anderem Vorteile, Fertigkeiten, Talente, Waffe
 4. **Prüfung und DeepSeek:** Strukturierte Felder werden soweit zuverlässig aus den Quellen extrahierbar deterministisch verglichen. DeepSeek bewertet freie Texte und schlägt feldbezogene Änderungen mit Begründung und Quellenstellen vor. Es erhält nur relevante Ausschnitte; Antworten müssen einem Schema entsprechen. Ungültige Antworten, Ausfälle, fehlende Geheimnisse, Mehrdeutigkeiten und nicht unterstützte Strukturen werden als offene Prüfung gemeldet, niemals als Gleichstand. Die Kosten und die Datenübermittlung werden dokumentiert.
 5. **Änderungsvorschlag:** Ein eigener Branch und Prüf-PR enthalten ein maschinell validiertes, möglichst kleines XML-Diff und einen Bericht mit Quellen, Feldwerten, Unsicherheiten und manuellen Prüfschritten. Unsichere Löschungen, Umbenennungen oder Skriptänderungen werden nur gemeldet. Keine eigenmächtige Neuinterpretation von EP, Voraussetzungen oder Software-Skripten. Existierende offene Prüf-PRs werden bei neuem `main`-Stand aktualisiert, ohne menschliche Änderungen zu überschreiben; andernfalls wird ein neuer PR mit Konflikthinweis erstellt. Kein leerer PR und kein Prüf-PR durch den eigenen PR-Merge in einer Endlosschleife.
 6. **XML-Treue:** Parser und Serialisierung müssen die vorhandene XML-Deklaration, interne Entity `nbsp`, DOCTYPE, UTF-8, strukturierte Attribute, Einstellungen, `Remove`-Einträge, eingebettete Skripte und nicht betroffene Einträge erhalten. Keine externen Entities oder Netzwerkzugriffe beim Parsen. Referenzen und Voraussetzungen prüfen, soweit die vorhandenen Informationen das erlauben; Änderungen an Namen und Referenzen sind nur bei bestätigter Zuordnung vorzuschlagen. Validierung der Wohlgeformtheit ersetzt keinen Importtest in der Zielsoftware.
-7. **GitHub und Nextcloud:** Ein eigenständiger Job prüft Pushes auf `main` und unterstützt manuellen Start. Der XML-Upload läuft bei tatsächlicher XML-Änderung auf `main`, einschließlich des Merges des Prüf-PR, und lädt genau diese Datei unter ihrem stabilen Namen in den bestehenden per WebDAV konfigurierten Ordner. Der PDF-Release-Job bleibt unabhängig. Fehler beim Abgleich oder Upload werden sichtbar; erneute Ausführung ist dokumentiert. Secrets werden nicht protokolliert. Die PR-Erstellung benötigt passende Repository-Einstellungen und einen dafür geeigneten Bot-Token; Aktionen, die untrusted PR-Code mit Secrets ausführen, sind ausgeschlossen.
+7. **GitHub und Nextcloud:** Ein eigenständiger Job prüft Pushes auf `main` und unterstützt manuellen Start. Der XML-Upload läuft bei tatsächlicher XML-Änderung auf `main`, einschließlich des Merges des Prüf-PR, und lädt genau diese Datei als `nenneke_regeln.xml` in denselben per WebDAV konfigurierten Ordner wie das PDF. Der PDF-Release-Job bleibt unabhängig. Fehler beim Abgleich oder Upload werden sichtbar; erneute Ausführung ist dokumentiert. Secrets werden nicht protokolliert. Die PR-Erstellung benötigt passende Repository-Einstellungen und einen dafür geeigneten Bot-Token; Aktionen, die untrusted PR-Code mit Secrets ausführen, sind ausgeschlossen.
 
 ## Risks / Trade-offs
 
@@ -28,7 +28,7 @@ Die gelieferte XML enthält unter anderem Vorteile, Fertigkeiten, Talente, Waffe
 
 ## Migration Plan
 
-XML zuerst versionieren und unveränderte Struktur prüfen; Kategorien und Zuordnungen erfassen; Grundbericht erstellen; gezielte Zuordnungen und Abgleiche ergänzen; Workflow und Secrets konfigurieren; erst nach Prüfung XML-Vorschläge übernehmen. Ein Rollback erfolgt über Git und durch erneute Veröffentlichung einer geprüften XML-Version. Kein automatischer Massenabgleich ohne nachvollziehbaren Prüf-PR.
+XML zuerst versionieren und unveränderte Struktur prüfen; aktuelle Desktopversion sowie Import, Format und Plugin-Unterstützung der Web-App prüfen und dokumentieren; Kategorien und Zuordnungen erfassen; Grundbericht erstellen; gezielte Zuordnungen und Abgleiche ergänzen; Workflow und Secrets konfigurieren; erst nach Prüfung XML-Vorschläge übernehmen. Ein Rollback erfolgt über Git und durch erneute Veröffentlichung einer geprüften XML-Version. Kein automatischer Massenabgleich ohne nachvollziehbaren Prüf-PR.
 
 ## Content and Link Impact
 
@@ -40,5 +40,5 @@ Repräsentative XML-Fixtures und die echte XML auf Rundlauf und Erhaltung wichti
 
 ## Open Questions
 
-- Welche konkrete Heldensoftware und welche Version samt Basisdatenbank und Plugin-Version ist verbindlich? Dies bestimmt, welche Referenzen und XML-Felder automatisiert validiert werden können.
-- Falls der vorhandene Nextcloud-Ordner nicht Ziel der XML sein soll: Welcher Ordner und Dateiname sollen stattdessen verwendet werden? Bis zur Klärung wird der vorhandene WebDAV-Ordner und `nenneke_regeln.xml` vorgeschlagen.
+- Welche Basisdatenbank und Plugin-Versionen verwendet die Gruppe konkret? Die vorliegende XML nennt `WaffenPlus`.
+- Unterstützt die Web-App dieselbe XML einschließlich `WaffenPlus`, Skripten und Referenzen vollständig? Das muss anhand verfügbarer Dokumentation und eines Imports geprüft werden; Kompatibilität wird nicht vorausgesetzt.
