@@ -9,7 +9,7 @@ tags:
 
 ## Holzbearbeitung
 
-**Überarbeitung:** Für Waffen und Rüstungen gelten die neuen [Herstellungsregeln](crafting-geldsystem-entwurf.md). Die nachstehenden Waffen- und Rüstungswerte sowie ihre alten HQ- und persönlichen Modifikationen sind noch nicht auf das neue System übertragen.
+Für Waffen und Rüstungen gelten die [Herstellungsregeln](crafting-geldsystem-entwurf.md). Eigenschaften anderer dauerhafter Ausrüstung werden noch ausgearbeitet.
 
 Holzbearbeitung kannst du nicht nur bei Reparaturen – wie bei einer Kutsche oder auf einem Schiff – einsetzen, sondern auch zur Fertigung zahlreicher nützlicher Gegenstände aus billigen Materialien. Die Werkzeuge sind vergleichsweise leicht zu transportieren.
 
@@ -17,45 +17,15 @@ Folgende Gegenstände kannst du unter anderem mittels Handwerk(Holz) herstellen:
 
 ### Bogen
 
-Du stellst einen beliebigen Bogen her.
-
-**Hohe Qualität:** Waffenschaden +1.
-
-**Probenschwierigkeit:** 16
-
-**Modifikationen:** Persönliche Waffe (-8; WM +1)
-
-**Werkstattstufe:** 2
-
-**Material:** Holz
+Du stellst ein Bogen-Grundprofil aus der Waffenliste nach den Regeln für [Waffenherstellung und -aufwertung](crafting-geldsystem-entwurf.md) her. Die primäre Materialart ist Holz; benötigte MQ und Werkstatt richten sich nach dem K-Wert.
 
 ### Hölzerne Wurf oder Nahkampfwaffe
 
-Du fertigst eine Nahkampfwaffe ohne geschmiedete Anteile, wie eine (Wurf-)Keule, einen Holzspeer oder Kampfstab.
-
-**Hohe Qualität:** Waffenschaden +1 und Härte +2.
-
-**Probenschwierigkeit:** 16
-
-**Modifikationen:** Persönliche Waffe (-8; WM +1/+1)
-
-**Werkstattstufe:** 2
-
-**Material:** Holz
+Du fertigst ein passendes Grundprofil, etwa eine (Wurf-)Keule, einen Holzspeer oder Kampfstab, nach den [Waffenregeln](crafting-geldsystem-entwurf.md). Die primäre Materialart ist Holz.
 
 ### Schild
 
-Hiermit kannst du Groß-, Holz-, oder Lederschilde anfertigen.
-
-**Hohe Qualität:** Waffenschaden +1 und Härte +2.
-
-**Probenschwierigkeit:** 16
-
-**Modifikationen:** Persönliche Waffe (-8; WM +1/+1)
-
-**Werkstattstufe:** 2
-
-**Material:** Holz
+Schilde mit der primären Materialart Holz werden nach den [Waffenregeln](crafting-geldsystem-entwurf.md) hergestellt und aufgewertet.
 
 ### Improvisiertes Floß
 
@@ -71,15 +41,7 @@ Sieht nicht schön aus, aber schwimmt und trägt bis zu 4 Personen.
 
 ### Hartholzharnisch
 
-Ein Hartholzharnisch hat einen RS von 4 und BE von 2.
-
-**Modifikationen:** Persönliche Rüstung (-8; BE-1)
-
-**Probenschwierigkeit:** 20
-
-**Werkstattstufe:** 3
-
-**Material:** Holz
+Ein Hartholzharnisch wird mit der primären Materialart Holz nach den [Rüstungsregeln](crafting-geldsystem-entwurf.md) zusammengestellt und hergestellt.
 
 ---
 

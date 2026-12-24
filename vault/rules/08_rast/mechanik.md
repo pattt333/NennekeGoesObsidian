@@ -9,25 +9,15 @@ tags:
 
 ## Mechanik
 
-**Überarbeitung:** Für Waffen gelten die neuen [Herstellungsregeln](crafting-geldsystem-entwurf.md). Die alten HQ- und persönlichen Waffenmodifikationen unten sind noch nicht auf das neue System übertragen. Eigenschaften anderer Ausrüstung bleiben offen.
+Für Waffen gelten die [Herstellungsregeln](crafting-geldsystem-entwurf.md). Eigenschaften anderer dauerhafter Ausrüstung werden noch ausgearbeitet.
 
-Als geübter Mechaniker kannst du Fallen, Schlösser und viele andere nützliche Gegenstände herstellen und reparieren. Die Materialien sind in der Mechanik weniger wichtig, es kommt eher auf das Werkzeug und die Kunstfertigkeit des Bastlers an.
+Als geübter Mechaniker kannst du Fallen, Schlösser und viele andere nützliche Gegenstände herstellen und reparieren. Für die Herstellung benötigst du passende Materialien und eine geeignete Werkstatt.
 
 Folgende Gegenstände kannst du unter anderem mittels Handwerk(Mechanik) herstellen:
 
 ### Armbrust
 
-Du stellst eine Armbrust oder Torsionswaffe her.
-
-**Hohe Qualität:** Waffenschaden +1.
-
-**Probenschwierigkeit:** 16
-
-**Modifikationen:** Persönliche Waffe (-8; WM +1)
-
-**Werkstattstufe:** 2
-
-**Material:** Mechanik
+Du stellst ein passendes Armbrust- oder Torsionswaffen-Grundprofil mit der primären Materialart Mechanik nach den [Waffenregeln](crafting-geldsystem-entwurf.md) her. Benötigte MQ und Werkstatt richten sich nach dem K-Wert.
 
 ### Bärenfalle
 

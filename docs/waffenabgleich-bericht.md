@@ -2,13 +2,30 @@
 
 Verglichen wird der Vault-Stand auf diesem Branch mit `origin/main`. K-Werte und Profile stammen aus der Tabelle „Spell and Sing in Excel.ods“, soweit sie zugeordnet werden konnten. Fernkampfoptionen und ihre Verweise bleiben erhalten.
 
-## Noch nicht eindeutig zugeordnet
+## Bestätigte Sonderfälle
 
-- **Khunchomer:** bestehendes Profil auf ausdrücklichen Wunsch beibehalten; K-Wert für dieses Profil offen.
+- **Khunchomer:** bestehendes Profil auf ausdrücklichen Wunsch beibehalten. Ausgehend vom Tabellenwert K10 wird Schmerzend(2) (1 Punkt) entfernt und durch +1 AT (1 Punkt) sowie Kopflastig (2 Punkte) ersetzt; daraus ergibt sich K12.
 - **Basiliskenzunge und Schneidzahn:** auf Wunsch den Tabellenprofilen Basiliskendolch (K8) beziehungsweise Schneidezahn (K12) zugeordnet.
 - **Messer und großer Holzschild:** auf Wunsch aus der Waffenliste entfernt.
 - **Fäuste:** unbewaffnet bleibt auf ausdrücklichen Wunsch außerhalb der Übertragung.
-- **Tierprofile:** nicht auf herstellbare Waffen übertragen. Das Kriegspferd besitzt in der Tabelle K18 und überschreitet damit die für Waffen vereinbarte Grenze K15; der Umgang mit Tierprofilen bleibt offen.
+- **Kriegspferd:** K18 ist laut Entscheidung ein Sonderfall und wird beim Waffenabgleich ignoriert. Tierprofile wurden nicht als herstellbare Waffen übertragen.
+
+## Noch zu prüfende Zusatzangaben
+
+Die folgenden Angaben stehen im Vault, aber nicht in der Eigenschaftsspalte des jeweils zugeordneten Tabellenprofils. Das ist nicht automatisch ein Fehler: Automatische Manöver und sonstige Anmerkungen können an anderer Stelle in der Tabelle stehen. Fernkampfoptionen mit ihren Waffenverweisen bleiben ausdrücklich erhalten.
+
+- **Improvisierte Feuerwaffe, improvisierter Dolch, improvisierter Schild, improvisierte Wurfwaffe und improvisierter Diskus:** jeweils zusätzlich „Improvisiert“.
+- **Ungeübte Crew, erfahrene Crew, schwere Seesöldner und abgehärtete Piraten:** jeweils „Zerbrechlich“ in beiden aufgeführten Einsatzvarianten.
+- **Schiffsmagier offensiv und defensiv:** jeweils „Zerbrechlich“.
+- **Palmviper:** Umklammern −4 und Phalanx zusätzlich zur erhaltenen Fernkampfoption.
+- **Efferdbart als Stangenwaffe und als Wurfspeer sowie Kriegslanze:** jeweils Niederwerfen.
+- **Fledermaus und Lasso:** Leicht(4) und Umklammern.
+- **Peitsche, Wurfnetz und schweres Wurfnetz:** jeweils Umklammern.
+- **Kettenkugel:** Niederwerfen.
+- **Granatapfel:** Verweis auf Hylailer Feuer.
+- **Doppelläufer, Feuerlanze als Feuerwaffe, improvisierte Feuerwaffe, Musketon, Musketonflinte, Kriegsbogen, Langbogen, Arbalone, Speerschleuder und Stabschleuder:** Zusatz „Nicht für Reiter“.
+- **Drachenzunge:** Hylailer Feuer; **Mengbilar und Blasrohr:** Einzelheiten zu Waffengiften; **Turmschild:** volle Deckung.
+- **Efferdbart als Stangenwaffe:** „Geweiht“; **Eisenwalder und Doppelläufer:** zusätzliche Magazinangaben. Diese Angaben müssen nicht aus der Eigenschaftsspalte stammen.
 
 ## Änderungen gegenüber main
 

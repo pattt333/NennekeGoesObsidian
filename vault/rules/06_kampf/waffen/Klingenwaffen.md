@@ -20,7 +20,7 @@ tags:
 | **Degen (K12)** | 2W6 | 1 | +2/0 | 6 | [Wendig](Waffeneigenschaften.md#wf-wendig), [Leicht(1)](Waffeneigenschaften.md#wf-leicht) |
 | **Entermesser (K10)** | 2W6 | 1 | 0/0 | 10 | [Leicht(2)](Waffeneigenschaften.md#wf-leicht) |
 | **Improvisierte Einhandklingenwaffe (K0)** | 2W6+1 | 1 | -3/-4 | 10 | [Zerbrechlich](Waffeneigenschaften.md#wf-zerbrechlich) |
-| **Khunchomer** | 2W6+1 | 1 | 1/0 | 9 | [Kopflastig](Waffeneigenschaften.md#wf-kopflastig) |
+| **Khunchomer (K12)** | 2W6+1 | 1 | 1/0 | 9 | [Kopflastig](Waffeneigenschaften.md#wf-kopflastig) |
 | **Kurzschwert (K10)** | 1W6+3 | 0 | 0/0 | 10 | [Wendig](Waffeneigenschaften.md#wf-wendig), [Messerstecherei](Waffeneigenschaften.md#wf-messerstecherei) |
 | **Nachtwind (K12)** | 2W6+2 | 1 | 1/0 | 8 | [Wendig](Waffeneigenschaften.md#wf-wendig) |
 | **Panzerstecher (K12)** | 2W6+3 | 1 | 0/0 | 11 | [Rüstungsbrechend](Waffeneigenschaften.md#wf-rustungsbrechend) |

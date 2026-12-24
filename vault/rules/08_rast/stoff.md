@@ -9,7 +9,7 @@ tags:
 
 ## Stoffbearbeitung
 
-**Überarbeitung:** Für Rüstungen gelten die neuen [Herstellungsregeln](crafting-geldsystem-entwurf.md). Die nachstehenden Rüstungswerte und persönlichen Modifikationen sind noch nicht auf das neue System übertragen. Eigenschaften anderer Ausrüstung bleiben offen.
+Für Rüstungen gelten die [Herstellungsregeln](crafting-geldsystem-entwurf.md). Eigenschaften anderer dauerhafter Ausrüstung werden noch ausgearbeitet.
 
 Die verwendeten Werkzeuge eines Schneiders sind allesamt größtenteils leicht und mobil, nur für sehr komplizierte Gegenstände benötigt man einen Schneidertisch.
 
@@ -25,27 +25,11 @@ Folgende Gegenstände kannst du unter anderem mittels Handwerk(Stoff) herstellen
 
 ### Stoffrüstung
 
-Stoffrüstungen haben einen RS von 2.
-
-**Modifikationen:** Persönliche Rüstung (-8, BE-1)
-
-**Probenschwierigkeit:** 20
-
-**Werkstattstufe:** 2
-
-**Material:** Stoff
+Eine Stoffrüstung wird mit der primären Materialart Stoff nach den [Rüstungsregeln](crafting-geldsystem-entwurf.md) zusammengestellt und hergestellt.
 
 ### Lederrüstung
 
-Stoffrüstungen haben einen RS von 3-4.
-
-**Probenschwierigkeit:** 20
-
-**Modifikationen:** Persönliche Rüstung (-8, BE-1)
-
-**Werkstattstufe:** 3
-
-**Material:** Stoff
+Eine Lederrüstung wird mit der primären Materialart Stoff nach den [Rüstungsregeln](crafting-geldsystem-entwurf.md) zusammengestellt und hergestellt.
 
 ---
 

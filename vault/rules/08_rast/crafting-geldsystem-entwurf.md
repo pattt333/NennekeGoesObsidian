@@ -14,6 +14,8 @@ Dieser Abschnitt dokumentiert die abgestimmten neuen Regeln. Die Überarbeitung 
 
 Material- und Zutatenpakete bezeichnen jeweils eine vollständige Menge für einen Herstellungsschritt. Ein Paket wird durch Materialart und Materialqualität (MQ) beschrieben und ist für jedes passende Projekt verwendbar. Die Materialart selbst verleiht keine Sonderwirkung.
 
+Jeder dauerhafte Gegenstand besitzt genau eine primäre Materialart, die beim Herstellen festgelegt wird und auch beim Umschmieden erhalten bleibt. Für Waffen kommen Holz, Mechanik und Metall infrage; für Rüstungen zusätzlich Stoff. Andere dauerhafte Ausrüstung kann außerdem Steinbearbeitung als primäre Materialart verwenden. Zutatenarten für Verbrauchsgüter sind Heilung, Gift, Krankheit, Stärkung und Schwächung.
+
 | MQ | Modifikator | Preis pro Paket |
 | --- | --- | --- |
 | 0 | −4 | 1,125 S |
@@ -49,6 +51,46 @@ Die Grundschwierigkeit ist 16. Für jeden K-Punkt des Ergebnisses über K10 ist 
 
 Aufwertungspunkte können positive Eigenschaften hinzufügen oder negative Eigenschaften des Grundprofils entfernen. Beim Umschmieden gegen 16 ohne Material werden nur die durch Aufwertung gewonnenen Punkte neu verteilt; das ursprüngliche Profil bleibt erhalten. Die Werkstatt richtet sich nach dem aktuellen K-Wert.
 
+Das Grundprofil einschließlich seiner ursprünglichen Eigenschaften und die Anzahl der Aufwertungen werden für jede Waffe festgehalten. Beim Umschmieden werden die bisherigen Aufwertungen zurückgenommen und die gewonnenen Punkte neu verteilt. Eine zuvor entfernte negative Eigenschaft des Grundprofils ist zunächst wieder vorhanden und kann erneut entfernt werden. Das Grundprofil und die primäre Materialart bleiben unverändert. Eine erfolglose Probe oder ein Patzer verändert die bisherige Verteilung nicht.
+
+#### Waffenaufwertungen
+
+Die folgenden Aufwertungen werden mit den durch Aufwertungen gewonnenen K-Punkten bezahlt. Nicht ausgegebene Punkte können für spätere Aufwertungen angespart werden. Proben zur Aufwertung verwenden trotzdem immer den erreichten K-Wert.
+
+| Aufwertung | Kosten in K-Punkten | Einschränkung |
+| --- | --- | --- |
+| +1 TP | 1 | mehrfach wählbar |
+| +1 AT | 1 | einmal pro Waffe zusätzlich zum Grundprofil |
+| +1 VT | 1 | einmal pro Waffe zusätzlich zum Grundprofil |
+| Automatischer Manövereffekt | 1 je Effekt | Wirkung und gegebenenfalls höhere Kosten nach Spielleiterentscheid |
+| Einschüchternd | 0,5 je Wahl | mehrfach wählbar |
+| Kopflastig | 2 | doppelter KK-Schadensbonus |
+| Leicht | 1 je Wahl | +1 INI je Wahl |
+| Wendig | 1 | erster Passierschlag entsprechend der Waffeneigenschaft |
+| Rüstungsbrechend | 1 | Voraussetzung für das Manöver Rüstungsbrecher |
+| Unzerstörbar | 2 | keine besondere Materialart erforderlich |
+| Fernkampfoption | 2 | Talent, Reichweite und gegebenenfalls Munition festlegen |
+| Messerstecherei | 2 | +1W6 TP in beengter Umgebung |
+| Schild | 2 | Voraussetzung für den Schildkampfstil |
+| Reittier | 2 | Voraussetzung für den Reiterkampfstil |
+| Phalanx | 1 | Angriffe an einer Figur vorbei entsprechend der Waffeneigenschaft |
+
+Wenn nicht anders angegeben, ist eine positive Eigenschaft nur einmal wählbar. Eine negative Eigenschaft des Grundprofils darf entfernt werden, indem Punkte in Höhe ihres absoluten negativen K-Werts ausgegeben werden, sofern sie nicht ausdrücklich unveränderlich ist. Neue negative oder kostenlose Eigenschaften und neue AT- oder VT-Mali dürfen nach Wahl des Grundprofils nicht hinzugefügt werden. Die Schadenswürfel des Grundprofils werden nicht unmittelbar erhöht; zusätzlicher Schaden wird über +1 TP erworben. Härte und Fernkampfreichweite sind keine frei kaufbaren Aufwertungen.
+
+Widersprüchliche Eigenschaften dürfen nicht gleichzeitig bestehen, insbesondere mehrere Reichweitenkategorien, Leicht und Schwer, Unzerstörbar und Zerbrechlich sowie Unsicher und Unberechenbar. Für das Entfernen negativer Eigenschaften gelten ihre Werte aus der Waffenwertetabelle.
+
+| Negative Eigenschaft des Grundprofils | Kosten zum Entfernen |
+| --- | --- |
+| Ladezeit | 4 |
+| Schwer | 0,5 je Stufe |
+| Stationär | 6 |
+| Unberechenbar | 2 |
+| Unsicher | 4 |
+| Zerbrechlich | 2 |
+| Zweihändig | 2 |
+
+Kostenlose Eigenschaften wie Feuerwaffe, Parierwaffe, Stumpf und die normalen Reichweitenkategorien gehören zum gewählten Grundprofil und können nicht nachträglich kostenlos hinzugefügt werden.
+
 ### Rüstungen
 
 Eine Rüstung beginnt auf GQ0 mit zwei Ausbaupunkten und erhält je weiterer GQ einen Punkt bis GQ5. Ein Punkt kann +2 RS und +1 BE kaufen; zwei Punkte senken die BE um 1, nicht unter 0. Die tatsächliche BE der fertigen Rüstung beträgt höchstens GQ + 1. Nachteile geben keine zusätzlichen Punkte.
@@ -67,6 +109,8 @@ Eine Rüstung beginnt auf GQ0 mit zwei Ausbaupunkten und erhält je weiterer GQ 
 Hitze und Kälte halbieren die passenden Erschwernisse und verdoppeln das Intervall für durch die Umwelt entstehende Brennen- beziehungsweise Erfrieren-Stacks. Bei passenden Umweltgiften verdoppelt sich das Intervall für Gift-Stacks. Zusammen mit dem entsprechenden Hitze- oder Kälteresistenzvorteil werden Erschwernisse geviertelt und Intervalle vervierfacht. Giftresistenz behält ihre eigene Wirkung.
 
 GQ0 entsteht mit mindestens MQ0; jeder Schritt benötigt Material mindestens in Höhe der neuen GQ. Eine Probe gegen 16 benötigt pro Ziel-GQ eine HQ. GQ0–1 benötigen W1, GQ2–3 W2 und GQ4–5 W3. Umschmieden verteilt die vorhandenen Punkte mit Probe 16 ohne Material neu und benötigt eine zur aktuellen GQ passende Werkstatt. Dauerhafte Ausrüstung beginnt ebenfalls mit zwei Punkten und erhält je GQ einen weiteren; ihre Eigenschaften bleiben offen.
+
+Eine fertige GQ0-Rüstung kann für 15 S gekauft werden. Höhere GQ entstehen durch schrittweise Aufwertung einer vorhandenen Rüstung.
 
 ### Fälschungen
 
@@ -87,6 +131,8 @@ Eine Straßenkundeprobe gegen 20 sucht für die Gruppe den Schwarzmarkt und kost
 ### NSC-Arbeit und Preise
 
 NSC-Arbeit gelingt sicher und benötigt pro Herstellung oder Aufwertung eine vollständige Rast. Material wird gestellt oder vom NSC bis MQ3 besorgt, sofern vor Ort verfügbar. Die Beschaffung kostet den Materialpreis plus 50 %; dafür ist kein zusätzliches Rast-Talent für den Materialkauf nötig.
+
+Die Beauftragung benötigt ein Rast-Talent. Bei selbst gestelltem Material wird ausschließlich der Arbeitslohn bezahlt. MQ4 und MQ5 muss die Figur selbst stellen. Die NSC-Werkstatt ist im Arbeitslohn enthalten; eine zusätzliche Miete fällt dafür nicht an.
 
 | Zielwert | Rüstungslohn | Waffenlohn |
 | --- | --- | --- |

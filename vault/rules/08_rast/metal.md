@@ -9,7 +9,7 @@ tags:
 
 ## Metallbearbeitung
 
-**Überarbeitung:** Für Waffen und Rüstungen gelten die neuen [Herstellungsregeln](crafting-geldsystem-entwurf.md). Die nachstehenden Waffen- und Rüstungswerte sowie ihre alten HQ- und persönlichen Modifikationen sind noch nicht auf das neue System übertragen.
+Für Waffen und Rüstungen gelten die [Herstellungsregeln](crafting-geldsystem-entwurf.md). Eigenschaften anderer dauerhafter Ausrüstung werden noch ausgearbeitet.
 
 Nur wenigen Charakteren ist es vergönnt, eine legendäre Waffe aus den Händen Thorn Eisingers oder eines zwergischen Meisterschmieds in Händen zu halten – oder gar selbst ein echtes Meisterstück zu schmieden.
 
@@ -25,17 +25,7 @@ Folgende Gegenstände kannst du unter anderem mittels Handwerk(Metall) herstelle
 
 ### Nahkampf- oder Wurfwaffe
 
-Du stellst eine Waffe mit einem geschmiedeten Teil wie einer Speerspitze her.
-
-**Hohe Qualität:** Waffenschaden +1, Härte +2.
-
-**Modifikationen:** Persönliche Waffe (-8; WM +1/+1)
-
-**Probenschwierigkeit:** 16
-
-**Werkstattstufe:** 2
-
-**Material:** Metall
+Du stellst ein passendes Grundprofil mit der primären Materialart Metall nach den [Waffenregeln](crafting-geldsystem-entwurf.md) her. Benötigte MQ und Werkstatt richten sich nach dem K-Wert.
 
 ### Pfeilspitzen
 
@@ -51,27 +41,11 @@ Du fertigst 10 Pfeil- oder Bolzenspitzen.
 
 ### Kettenrüstung
 
-Kettenrüstungen haben einen RS von 4.
-
-**Modifikationen:** Persönliche Rüstung (-8, BE-1)
-
-**Probenschwierigkeit:** 20
-
-**Werkstattstufe:** 2
-
-**Material:** Metall
+Eine Kettenrüstung wird mit der primären Materialart Metall nach den [Rüstungsregeln](crafting-geldsystem-entwurf.md) zusammengestellt und hergestellt.
 
 ### Plattenrüstung
 
-Plattenrüstungen haben einen RS von 6.
-
-**Probenschwierigkeit:** 20
-
-**Modifikationen:** Gestechrüstung (-4, Dauer 8 Wochen; RS 5), Persönliche Rüstung (-8, BE-1)
-
-**Werkstattstufe:** 3
-
-**Material:** Metall
+Eine Plattenrüstung wird mit der primären Materialart Metall nach den [Rüstungsregeln](crafting-geldsystem-entwurf.md) zusammengestellt und hergestellt.
 
 ---
 

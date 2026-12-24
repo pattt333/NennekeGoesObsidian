@@ -1,0 +1,24 @@
+# Alchymie: Prüfung der Qualitätsregeln
+
+Die Beispiele prüfen die abgestimmte Grundschwierigkeit 16, −4 je angesagter HQ, den tatsächlichen MQ-Modifikator und den Produktpreis `2 S × (Werkstattstufe + 1) × GQ-Faktor`. Sie verwenden jeweils die Mindest-MQ. Ein Erfolg erzeugt eine Anwendung.
+
+| Beispiel | Werkstatt | GQ / MQ | Effektive Schwierigkeit | Produktpreis | Wirkung |
+| --- | --- | --- | --- | --- | --- |
+| Heiltrank | W2 | 0 / 0 | 20 | 6 S | 2W6+4 LeP; 1 Blutungs-Stack |
+| Heiltrank | W2 | 2 / 2 | 22 | 9 S | 2W6+12 LeP; 3 Blutungs-Stacks |
+| Heiltrank | W2 | 5 / 5 | 28 | 36 S | 2W6+24 LeP; höchstens 5 Blutungs-Stacks |
+| Einbeerentrank | W0 | 0 / 0 | 20 | 2 S | 2W6−2 LeP; Suchtchance 1–10 bei mehr als einer Einnahme pro Tag |
+| Einbeerentrank | W0 | 5 / 5 | 28 | 12 S | 2W6−2 LeP; Suchtchance 1 bei mehr als einer Einnahme pro Tag |
+| Zusammengestelltes Gift | W3 | 5 / 5 | 28 | 48 S | Grundwirkung und fünf gewählte Modifikationen |
+
+W0 erhält keinen zusätzlichen Malus für eine fehlende Werkstatt. Die Tabelle enthält Produktpreise; selbst hergestellte Zutatenpakete werden nicht nochmals als Produkt gekauft. Ein MQ2-Paket kostet 1,875 S, ein MQ5-Paket 9 S. NSC-Arbeit kostet den Produktpreis; Zutaten kommen hinzu.
+
+## Noch zu klärende Rezeptwirkungen
+
+- **Eulentränen:** Die HQ-Angabe nennt nur 2/3 ignorierte Dunkelheitsstufen; Zuordnung und Wirkung höherer GQ sind nicht vollständig festgelegt.
+- **Hylailer Feuer:** Die HQ-Angabe nennt drei Versagensbereiche (1–10/1–5/1); eine Wirkung für weitere HQ ist nicht festgelegt.
+- **Schwadenbeutel:** Für HQ werden 2/4/6/8 Schritt genannt, aber keine fünfte Wirkung für GQ5.
+- **Verwandlungselixier:** Vier Qualitätsbeschreibungen stehen fünf möglichen HQ gegenüber; die fünfte Wirkung ist offen.
+- **Unverwundbarkeitselixier:** Eine Verbesserung pro zwei HQ ist vorhanden, aber die Bedeutung einer einzelnen beziehungsweise ungeraden HQ sollte ausdrücklich formuliert werden.
+- **Purpurwasser und Unsichtbarkeitselixier:** Keine HQ-Wirkung vorhanden; nach der vereinbarten Regel zunächst nur GQ0.
+- **Gifte und Krankheiten:** Die älteren Beispiele Gonede, Kukris und Schlachtfeldfieber verlangen mehr als fünf HQ und sind daher keine Standardrezepte des GQ0–5-Baukastens. Ihre Neubewertung ist offen; weitere Beispiele müssen auf Grundwirkung und HQ-Zählung geprüft werden.

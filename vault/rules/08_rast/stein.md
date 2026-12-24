@@ -9,25 +9,11 @@ tags:
 
 ## Steinbearbeitung
 
-**Überarbeitung:** Die alte Waffenherstellung unten ist noch nicht auf die neuen [Herstellungsregeln](crafting-geldsystem-entwurf.md) übertragen.
+Für die Herstellung gelten die [Materialregeln](crafting-geldsystem-entwurf.md); Eigenschaften dauerhafter Ausrüstung werden noch ausgearbeitet.
 
-Mit Steinbearbeitung lassen sich wunderschöne Statuen oder archaisch wirkende Waffen herstellen. Die Werkzeuge eines Steinmetz sind meist mobil.
+Mit Steinbearbeitung lassen sich beispielsweise Statuen und andere Ausrüstungsgegenstände herstellen. Die Werkzeuge eines Steinmetz sind meist mobil.
 
 Folgende Gegenstände kannst du unter anderem mittels Handwerk(Stein) herstellen:
-
-### Nahkampf- oder Wurfwaffe
-
-Du stellst eine Waffe mit einem geschmiedeten Teil wie einer Speerspitze her.
-
-**Hohe Qualität:** Waffenschaden +1, Härte +2.
-
-**Modifikationen:** Persönliche Waffe (-8; WM +1/+1)
-
-**Probenschwierigkeit:** 16
-
-**Werkstattstufe:** 2
-
-**Material:** Stein
 
 ### Pfeilspitzen
 
