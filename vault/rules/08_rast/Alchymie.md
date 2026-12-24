@@ -270,9 +270,9 @@ Verringert in einem Radius von 4 Schritt Abzüge durch Dunkelheit für alle im b
 
 ### Liebestrunk
 
-Im Trinkenden entbrennt Leidenschaft für die erste Person, die er erblickt. Auf einer Skala von abstoßend/uninteressant/ neutral/begehrenswert/unwiderstehlich steigt seine Einstellung um eine Stufe.
+Im Trinkenden entbrennt Leidenschaft für die erste Person, die er erblickt. Auf der Skala abstoßend/uninteressant/neutral/begehrenswert/faszinierend/unwiderstehlich steigt seine Einstellung um eine Stufe, höchstens bis unwiderstehlich.
 
-**Hohe Qualität:** Die Einstellung steigt um eine weitere Stufe.
+**Hohe Qualität:** Die Einstellung steigt pro Stufe um eine weitere Stufe, höchstens bis unwiderstehlich.
 
 **Probenschwierigkeit:** 16
 
