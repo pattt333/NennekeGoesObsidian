@@ -26,7 +26,7 @@ W0 erhält keinen zusätzlichen Malus für eine fehlende Werkstatt. Die Tabelle 
 - **Verwandlungselixier:** Festgelegt: Auf GQ1/2/3/4/5 ist die Tiergestalt ein überdurchschnittlicher/außergewöhnlicher/herausragender/einzigartiger/legendärer Vertreter ihrer Art. Konkrete Werte bleiben bis zu einer gesonderten Regelung Spielleiterentscheid.
 - **Unverwundbarkeitselixier:** Festgelegt: Der RS-Bonus beträgt +1 auf GQ0 und steigt pro weiterer GQ um +1, bis +6 auf GQ5.
 - **Purpurwasser:** Die Wirkungsdauer beträgt auf GQ0 eine Stunde und verdoppelt sich pro HQ bis auf 32 Stunden bei GQ5.
-- **Unsichtbarkeitselixier:** Keine HQ-Wirkung vorhanden; nach der vereinbarten Regel zunächst nur GQ0.
+- **Unsichtbarkeitselixier:** Die Wirkungsdauer beträgt auf GQ0 eine Stunde und verdoppelt sich pro HQ bis auf 32 Stunden bei GQ5. Kleidung und Gegenstände bleiben sichtbar.
 - **Gifte und Krankheiten:** Gonede, Kukris und Schlachtfeldfieber bleiben als besondere Gifte beziehungsweise Krankheiten der Spielwelt bestehen. Sie sind nicht mit dem normalen GQ0–5-Baukasten herstellbar. Weitere Beispiele müssen auf Grundwirkung und HQ-Zählung geprüft werden.
 - **Wirkungsdauer:** Jede HQ verdoppelt das bereits gewürfelte Ergebnis. Goldleim hat bei zwei Verdopplungen die Dauer `4 × 1W20`; die Schreibweise der übrigen Beispiele unterscheidet nun ausdrücklich Multiplikation von mehreren Würfen.
 - **Höhlenspinne:** Auf den normalen Dauereffekt von −2 auf körperliche Proben umgestellt; kein kumulativer −1-Malus mehr.

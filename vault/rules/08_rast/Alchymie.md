@@ -332,7 +332,7 @@ Erhöht die MR für 1 Stunde um +4.
 
 Der Trinkende wird für 1 Stunde unsichtbar, Kleidung und andere Gegenstände sind nicht betroffen.
 
-**Hohe Qualität:** -
+**Hohe Qualität:** Die Wirkungsdauer verdoppelt sich pro Stufe, bis auf 32 Stunden bei GQ5.
 
 **Probenschwierigkeit:** 16
 
