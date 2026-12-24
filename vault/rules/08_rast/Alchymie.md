@@ -17,7 +17,7 @@ Die Alchymie ist eine okkulte und unberechenbare Wissenschaft; deswegen sollte d
 
 Gifte und Krankheiten können gesondert angemischt bzw. modifiziert werden. Zur Beschreibung dienen die folgenden Begriffe:
 
-- **Giftstufe:** Die Stufe eines Giftes gibt seine Stärke an. Gegen die Giftstufe finden alle Gegenproben statt (sofern nicht explizit anders angegeben). Die Standard-Giftstufe ist 20.
+- **Giftstufe:** Die Stufe eines Giftes gibt seine Stärke an. Gegen die Giftstufe finden alle Gegenproben statt (sofern nicht explizit anders angegeben). Die Standard-Giftstufe ist 16.
 - **Wirkungsdauer:** Standardmäßig beträgt die Wirkungsdauer 1W20KR im Kampf bzw. dieselbe Anzahl Stunden außerhalb des Kampfes.
 - **Wirkungsart:** Eine Krankheit oder ein Gift kann eine oder mehrere unterschiedliche Wirkungsarten aufweisen:
 - **Einmalwirkung:** Es wird einmalig Schaden (LeP) oder Energieabzug (AsP, KaP) verursacht
@@ -33,7 +33,7 @@ Gifte und Krankheiten können gesondert angemischt bzw. modifiziert werden. Zur 
 
 Du kannst mit einer Probe auf Arkane Künste (Alchymie) gegen 16 ein Gift oder eine Krankheit direkt auf der gewünschten Gegenstandsqualität (GQ) von 0 bis 5 herstellen. Du benötigst ein passendes Paket Gift- oder Krankheitszutaten mindestens gleicher Materialqualität (MQ). Pro GQ ist eine Hohe Qualität anzusagen; der Materialmodifikator der tatsächlich verwendeten MQ kommt hinzu. Eine erfolgreiche Probe ergibt eine Anwendung.
 
-Ein einfaches Gift auf GQ0 besitzt Stufe 20, eine Dauer von 1W20 KR und eine konkrete Wirkungsart. Bei der Herstellung wählst du die Art der Übertragung sowie Willenskraft oder Zähigkeit für die Gegen- und Widerstandsprobe. Jede weitere GQ erlaubt eine der folgenden Modifikationen. GQ0 und GQ1 benötigen W1, GQ2 und GQ3 W2, GQ4 und GQ5 W3.
+Ein einfaches Gift auf GQ0 besitzt Stufe 16, eine Dauer von 1W20 KR und eine konkrete Wirkungsart. Bei der Herstellung wählst du die Art der Übertragung sowie Willenskraft oder Zähigkeit für die Gegen- und Widerstandsprobe. Jede weitere GQ erlaubt eine der folgenden Modifikationen. GQ0 und GQ1 benötigen W1, GQ2 und GQ3 W2, GQ4 und GQ5 W3.
 
 Pro Hohe Qualität kann jeweils eine der folgenden Modifikationen angewandt werden:
 - Giftstufe um +4 erhöhen
@@ -67,16 +67,16 @@ Die folgende Beispieltabelle beschreibt vorhandene Gifte und Krankheiten. Gonede
 
 | **Gift/Krankheit** | **Stufe** | **Wirkung** | **Dauer** | **benötigte HQ** |
 | --- | --- | --- | --- | --- |
-| **Angstgift (W)** | 20 | Intervalleffekt: 1 Stack Furcht | 1W20 | standard Gift |
-| **Lähmgift (W)** | 20 | Dauereffekt: Körperl. Proben -6 | 1W20 | 4HQ, 4*Wirkung verstärkt (Körperliche Proben) |
-| **Bannstaub (E)** | 28 | 2W6 AsP Abzug | 1W20 | 2HQ, 2*Stufe erhöht |
-| **Feuerzunge (E)** | 20 | 1 Stack Gift, geistige und übernatürliche Proben -2 | 2 × 1W20 | HQ3, 2*Zuästliche Wirkung (2HQ), Zusätzliche Dauer (1HQ) |
-| **Goldleim (K)** | 20 | 1 Stack Gift | 4 × 1W20 | HQ 2, 2*Zusätzliche Dauer |
-| **Gonede (W)** | 24 | 1 Stack Gift,Würgen: alle Proben -2 | 4 × 1W20 | 7HQ, 1*Stufe erhöht (1HQ), 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 2*Zusätzliche Dauer (2HQ) |
-| **Höhlenspinne (W)** | 20 | Dauereffekt: körperliche Proben −2 | 1W20 | Standardgift |
-| **Kukris (E, W)** | 24 | 1 Stack Gift,Krämpfe: Alle Proben -2 | 32 × 1W20 | 9HQ, 1*Stufe erhöht (1HQ), 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 5*Zusätzliche Dauer (5HQ) |
-| **Maraskangift (W)** | 20 | Einmalwirkung: 2W6 SP | 1W20 | standard Gift |
-| **Purpurblitz (E)** | 28 | 1 Stack Gift | 4 × 1W20 | 4HQ, 2*Stufe erhöht (2HQ), 2*Zusätzliche Dauer (2HQ) |
+| **Angstgift (W)** | 16 | Intervalleffekt: 1 Stack Furcht | 1W20 | standard Gift |
+| **Lähmgift (W)** | 16 | Dauereffekt: Körperl. Proben -6 | 1W20 | 4HQ, 4*Wirkung verstärkt (Körperliche Proben) |
+| **Bannstaub (E)** | 24 | 2W6 AsP Abzug | 1W20 | 2HQ, 2*Stufe erhöht |
+| **Feuerzunge (E)** | 16 | 1 Stack Gift, geistige und übernatürliche Proben -2 | 2 × 1W20 | HQ3, 2*Zuästliche Wirkung (2HQ), Zusätzliche Dauer (1HQ) |
+| **Goldleim (K)** | 16 | 1 Stack Gift | 4 × 1W20 | HQ 2, 2*Zusätzliche Dauer |
+| **Gonede (W)** | 20 | 1 Stack Gift,Würgen: alle Proben -2 | 4 × 1W20 | 7HQ, 1*Stufe erhöht (1HQ), 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 2*Zusätzliche Dauer (2HQ) |
+| **Höhlenspinne (W)** | 16 | Dauereffekt: körperliche Proben −2 | 1W20 | Standardgift |
+| **Kukris (E, W)** | 20 | 1 Stack Gift,Krämpfe: Alle Proben -2 | 32 × 1W20 | 9HQ, 1*Stufe erhöht (1HQ), 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 5*Zusätzliche Dauer (5HQ) |
+| **Maraskangift (W)** | 16 | Einmalwirkung: 2W6 SP | 1W20 | standard Gift |
+| **Purpurblitz (E)** | 24 | 1 Stack Gift | 4 × 1W20 | 4HQ, 2*Stufe erhöht (2HQ), 2*Zusätzliche Dauer (2HQ) |
 | **Schlachtfeldfieber (K, W)** | 24 | 1 Stack Krankheit, alle Proben -8 | 2 × 1W20 | 23HQ, 1*Stufe erhöht (1HQ), 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 18*Wirkung verstärkt (18HQ, 6HQ körperlich, 6HQ geistig, 6HQ übernatürlich), 1*Zusätzliche Dauer (1HQ) |
 | **Wundfieber (W)** | 20 | 1 Stack Krankheit, Entkräftung: Proben -2 | 2 × 1W20 | 4HQ, 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 1*Zusätzliche Dauer (1HQ) |
 
