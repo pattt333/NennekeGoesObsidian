@@ -10,9 +10,9 @@ Verglichen wird der Vault-Stand auf diesem Branch mit `origin/main`. K-Werte und
 - **Fäuste:** unbewaffnet bleibt auf ausdrücklichen Wunsch außerhalb der Übertragung.
 - **Kriegspferd:** K18 ist laut Entscheidung ein Sonderfall und wird beim Waffenabgleich ignoriert. Tierprofile wurden nicht als herstellbare Waffen übertragen.
 
-## Noch zu prüfende Zusatzangaben
+## Bestätigte Zusatzangaben
 
-Die folgenden Angaben stehen im Vault, aber nicht in der Eigenschaftsspalte des jeweils zugeordneten Tabellenprofils. Das ist nicht automatisch ein Fehler: Automatische Manöver und sonstige Anmerkungen können an anderer Stelle in der Tabelle stehen. Fernkampfoptionen mit ihren Waffenverweisen bleiben ausdrücklich erhalten.
+Die folgenden Angaben stehen im Vault, aber nicht in der Eigenschaftsspalte des jeweils zugeordneten Tabellenprofils. Sie wurden ausdrücklich bestätigt und bleiben erhalten. Fernkampfoptionen mit ihren Waffenverweisen bleiben ebenfalls erhalten.
 
 - **Improvisierte Feuerwaffe, improvisierter Dolch, improvisierter Schild, improvisierte Wurfwaffe und improvisierter Diskus:** jeweils zusätzlich „Improvisiert“.
 - **Ungeübte Crew, erfahrene Crew, schwere Seesöldner und abgehärtete Piraten:** jeweils „Zerbrechlich“ in beiden aufgeführten Einsatzvarianten.
@@ -29,7 +29,7 @@ Die folgenden Angaben stehen im Vault, aber nicht in der Eigenschaftsspalte des 
 
 ## Änderungen gegenüber main
 
-K-Werte, die lediglich ergänzt wurden, sind in der folgenden Liste nicht einzeln aufgeführt. Die Liste zeigt Änderungen an den übrigen Profilfeldern; manche zusätzlichen Angaben aus dem Vault bleiben erhalten und müssen noch mit den Tabellenangaben abgeglichen werden.
+K-Werte, die lediglich ergänzt wurden, sind in der folgenden Liste nicht einzeln aufgeführt. Die Liste zeigt Änderungen an den übrigen Profilfeldern; die oben aufgeführten zusätzlichen Angaben bleiben auf Wunsch erhalten.
 
 ### Feuerwaffen.md
 
