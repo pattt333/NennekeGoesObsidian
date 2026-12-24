@@ -31,3 +31,4 @@ W0 erhält keinen zusätzlichen Malus für eine fehlende Werkstatt. Die Tabelle 
 - **Wirkungsdauer:** Jede HQ verdoppelt das bereits gewürfelte Ergebnis. Goldleim hat bei zwei Verdopplungen die Dauer `4 × 1W20`; die Schreibweise der übrigen Beispiele unterscheidet nun ausdrücklich Multiplikation von mehreren Würfen.
 - **Höhlenspinne:** Auf den normalen Dauereffekt von −2 auf körperliche Proben umgestellt; kein kumulativer −1-Malus mehr.
 - **Giftstufen:** Standardgift und alle aufgeführten Giftbeispiele wurden um 4 gesenkt. Das Antidot behält seine Grenze von Stufe 16; ebenso bleiben allgemeine Grenzen zur Giftabwehr unverändert.
+- **Krankheitsstufen:** Die Grundstufe beträgt 16; Schlachtfeldfieber wurde von 24 auf 20 und Wundfieber von 20 auf 16 gesenkt. Grenzen von Heilmitteln und Zaubern bleiben unverändert.

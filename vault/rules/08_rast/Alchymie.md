@@ -17,7 +17,7 @@ Die Alchymie ist eine okkulte und unberechenbare Wissenschaft; deswegen sollte d
 
 Gifte und Krankheiten können gesondert angemischt bzw. modifiziert werden. Zur Beschreibung dienen die folgenden Begriffe:
 
-- **Giftstufe:** Die Stufe eines Giftes gibt seine Stärke an. Gegen die Giftstufe finden alle Gegenproben statt (sofern nicht explizit anders angegeben). Die Standard-Giftstufe ist 16.
+- **Gift- beziehungsweise Krankheitsstufe:** Die Stufe eines Giftes oder einer Krankheit gibt seine beziehungsweise ihre Stärke an. Gegen diese Stufe finden alle Gegenproben statt (sofern nicht explizit anders angegeben). Die Standardstufe ist 16.
 - **Wirkungsdauer:** Standardmäßig beträgt die Wirkungsdauer 1W20KR im Kampf bzw. dieselbe Anzahl Stunden außerhalb des Kampfes.
 - **Wirkungsart:** Eine Krankheit oder ein Gift kann eine oder mehrere unterschiedliche Wirkungsarten aufweisen:
 - **Einmalwirkung:** Es wird einmalig Schaden (LeP) oder Energieabzug (AsP, KaP) verursacht
@@ -26,17 +26,17 @@ Gifte und Krankheiten können gesondert angemischt bzw. modifiziert werden. Zur 
 
 - **Intervall:** Nur für Intervalleffekte relevant. Der Standardwert ist 1 Stack je KR im Kampf bzw. Stunde außerhalb des Kampfes
 - **Gegenprobe, Widerstandsprobe und Heilung:**
-- Eine sofortige **Gegenprobe** auf Selbstbeherrschung gegen die Giftstufe sorgt dafür, dass das Intervall verdoppelt und die Auswirkungen halbiert werden (je nach Wirkungsart). Ob auf Selbstbeherrschung(Willenskraft, Zähigkeit oder (seltener!) Zechen) geprobt wird, ist dem Verursacher bzw. Giftmischer bei der Herstellung überlassen.
+- Eine sofortige **Gegenprobe** auf Selbstbeherrschung gegen die jeweilige Gift- beziehungsweise Krankheitsstufe sorgt dafür, dass das Intervall verdoppelt und die Auswirkungen halbiert werden (je nach Wirkungsart). Ob auf Selbstbeherrschung(Willenskraft, Zähigkeit oder (seltener!) Zechen) geprobt wird, ist dem Verursacher bzw. Giftmischer bei der Herstellung überlassen.
 - Eine **Widerstandsprobe** setzt einen passenden Vorteil (oder Trank) voraus und ermöglicht es dem Charakter, in einer (vollen) Aktion Konzentration die Krankheit bzw. das Gift abzuschütteln. Ansonsten funktioniert sie wie die oben beschriebene Gegenprobe.
 - Vor Ende der Wirkungsdauer lassen sich Gifte und Krankheiten nur durch den Einsatz von Tinkturen (+Heilkunde (Gifte/Krankheiten)), Kräutern (+Heilkunde (Gifte/Krankheiten)), Tränken, Zaubern/Liturigen oder Vorteilen entfernen.
 
 
 Du kannst mit einer Probe auf Arkane Künste (Alchymie) gegen 16 ein Gift oder eine Krankheit direkt auf der gewünschten Gegenstandsqualität (GQ) von 0 bis 5 herstellen. Du benötigst ein passendes Paket Gift- oder Krankheitszutaten mindestens gleicher Materialqualität (MQ). Pro GQ ist eine Hohe Qualität anzusagen; der Materialmodifikator der tatsächlich verwendeten MQ kommt hinzu. Eine erfolgreiche Probe ergibt eine Anwendung.
 
-Ein einfaches Gift auf GQ0 besitzt Stufe 16, eine Dauer von 1W20 KR und eine konkrete Wirkungsart. Bei der Herstellung wählst du die Art der Übertragung sowie Willenskraft oder Zähigkeit für die Gegen- und Widerstandsprobe. Jede weitere GQ erlaubt eine der folgenden Modifikationen. GQ0 und GQ1 benötigen W1, GQ2 und GQ3 W2, GQ4 und GQ5 W3.
+Ein einfaches Gift oder eine einfache Krankheit auf GQ0 besitzt Stufe 16, eine Dauer von 1W20 KR und eine konkrete Wirkungsart. Bei der Herstellung wählst du die Art der Übertragung sowie Willenskraft oder Zähigkeit für die Gegen- und Widerstandsprobe. Jede weitere GQ erlaubt eine der folgenden Modifikationen. GQ0 und GQ1 benötigen W1, GQ2 und GQ3 W2, GQ4 und GQ5 W3.
 
 Pro Hohe Qualität kann jeweils eine der folgenden Modifikationen angewandt werden:
-- Giftstufe um +4 erhöhen
+- Gift- beziehungsweise Krankheitsstufe um +4 erhöhen
 - Wirkungsdauer verdoppeln: Jede Anwendung verdoppelt das bereits ermittelte Ergebnis des W20; es wird kein weiterer W20 gewürfelt.
 - Einmalwirkung hinzufügen oder verstärken
 - 2W6 Energieabzug, bei Verstärkung pro Hohe Qualität +1W6
@@ -77,8 +77,8 @@ Die folgende Beispieltabelle beschreibt vorhandene Gifte und Krankheiten. Gonede
 | **Kukris (E, W)** | 20 | 1 Stack Gift,Krämpfe: Alle Proben -2 | 32 × 1W20 | 9HQ, 1*Stufe erhöht (1HQ), 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 5*Zusätzliche Dauer (5HQ) |
 | **Maraskangift (W)** | 16 | Einmalwirkung: 2W6 SP | 1W20 | standard Gift |
 | **Purpurblitz (E)** | 24 | 1 Stack Gift | 4 × 1W20 | 4HQ, 2*Stufe erhöht (2HQ), 2*Zusätzliche Dauer (2HQ) |
-| **Schlachtfeldfieber (K, W)** | 24 | 1 Stack Krankheit, alle Proben -8 | 2 × 1W20 | 23HQ, 1*Stufe erhöht (1HQ), 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 18*Wirkung verstärkt (18HQ, 6HQ körperlich, 6HQ geistig, 6HQ übernatürlich), 1*Zusätzliche Dauer (1HQ) |
-| **Wundfieber (W)** | 20 | 1 Stack Krankheit, Entkräftung: Proben -2 | 2 × 1W20 | 4HQ, 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 1*Zusätzliche Dauer (1HQ) |
+| **Schlachtfeldfieber (K, W)** | 20 | 1 Stack Krankheit, alle Proben -8 | 2 × 1W20 | 23HQ, 1*Stufe erhöht (1HQ), 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 18*Wirkung verstärkt (18HQ, 6HQ körperlich, 6HQ geistig, 6HQ übernatürlich), 1*Zusätzliche Dauer (1HQ) |
+| **Wundfieber (W)** | 16 | 1 Stack Krankheit, Entkräftung: Proben -2 | 2 × 1W20 | 4HQ, 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 1*Zusätzliche Dauer (1HQ) |
 
 ### Tränke und Tinkturen
 
