@@ -23,3 +23,4 @@ W0 erhält keinen zusätzlichen Malus für eine fehlende Werkstatt. Die Tabelle 
 - **Purpurwasser und Unsichtbarkeitselixier:** Keine HQ-Wirkung vorhanden; nach der vereinbarten Regel zunächst nur GQ0.
 - **Gifte und Krankheiten:** Gonede, Kukris und Schlachtfeldfieber bleiben als besondere Gifte beziehungsweise Krankheiten der Spielwelt bestehen. Sie sind nicht mit dem normalen GQ0–5-Baukasten herstellbar. Weitere Beispiele müssen auf Grundwirkung und HQ-Zählung geprüft werden.
 - **Wirkungsdauer:** Jede HQ verdoppelt das bereits gewürfelte Ergebnis. Goldleim hat bei zwei Verdopplungen die Dauer `4 × 1W20`; die Schreibweise der übrigen Beispiele unterscheidet nun ausdrücklich Multiplikation von mehreren Würfen.
+- **Höhlenspinne:** Auf den normalen Dauereffekt von −2 auf körperliche Proben umgestellt; kein kumulativer −1-Malus mehr.

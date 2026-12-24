@@ -73,7 +73,7 @@ Die folgende Beispieltabelle beschreibt vorhandene Gifte und Krankheiten. Gonede
 | **Feuerzunge (E)** | 20 | 1 Stack Gift, geistige und übernatürliche Proben -2 | 2 × 1W20 | HQ3, 2*Zuästliche Wirkung (2HQ), Zusätzliche Dauer (1HQ) |
 | **Goldleim (K)** | 20 | 1 Stack Gift | 4 × 1W20 | HQ 2, 2*Zusätzliche Dauer |
 | **Gonede (W)** | 24 | 1 Stack Gift,Würgen: alle Proben -2 | 4 × 1W20 | 7HQ, 1*Stufe erhöht (1HQ), 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 2*Zusätzliche Dauer (2HQ) |
-| **Höhlenspinne (W)** | 20 | Lähmung: Körperl. Proben -1, kumulativ | 1W20 | standard Gift |
+| **Höhlenspinne (W)** | 20 | Dauereffekt: körperliche Proben −2 | 1W20 | Standardgift |
 | **Kukris (E, W)** | 24 | 1 Stack Gift,Krämpfe: Alle Proben -2 | 32 × 1W20 | 9HQ, 1*Stufe erhöht (1HQ), 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 5*Zusätzliche Dauer (5HQ) |
 | **Maraskangift (W)** | 20 | Einmalwirkung: 2W6 SP | 1W20 | standard Gift |
 | **Purpurblitz (E)** | 28 | 1 Stack Gift | 4 × 1W20 | 4HQ, 2*Stufe erhöht (2HQ), 2*Zusätzliche Dauer (2HQ) |
