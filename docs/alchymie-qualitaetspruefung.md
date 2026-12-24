@@ -16,7 +16,7 @@ W0 erhält keinen zusätzlichen Malus für eine fehlende Werkstatt. Die Tabelle 
 ## Noch zu klärende Rezeptwirkungen
 
 - **Eulentränen:** Festgelegt: GQ0 gibt +1 in der Umgebung Dunkelheit, jede weitere GQ erhöht den Bonus um +1. Bei grellem Licht gilt −2; absolute Dunkelheit bleibt eine Grenze. Der Bonus wird entsprechend Angepasst (Dunkelheit) angewendet.
-- **Hylailer Feuer:** Die HQ-Angabe nennt drei Versagensbereiche (1–10/1–5/1); eine Wirkung für weitere HQ ist nicht festgelegt.
+- **Hylailer Feuer:** Festgelegt: Die Versagensbereiche auf dem W20 betragen bei GQ0 bis GQ5 1–15, 1–12, 1–9, 1–6, 1–3 und 1.
 - **Schwadenbeutel:** Für HQ werden 2/4/6/8 Schritt genannt, aber keine fünfte Wirkung für GQ5.
 - **Verwandlungselixier:** Vier Qualitätsbeschreibungen stehen fünf möglichen HQ gegenüber; die fünfte Wirkung ist offen.
 - **Unverwundbarkeitselixier:** Eine Verbesserung pro zwei HQ ist vorhanden, aber die Bedeutung einer einzelnen beziehungsweise ungeraden HQ sollte ausdrücklich formuliert werden.
