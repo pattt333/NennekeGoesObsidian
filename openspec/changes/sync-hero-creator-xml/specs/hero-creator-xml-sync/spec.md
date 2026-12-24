@@ -64,7 +64,7 @@ Der Workflow SHALL eine auf `main` geänderte versionierte XML im vorgesehenen N
 #### Scenario: Prüf-PR mit XML-Änderung wird gemergt
 
 - **WHEN** eine XML-Änderung durch einen Merge auf `main` gelangt
-- **THEN** wird genau die XML dieses `main`-Stands nach Nextcloud hochgeladen
+- **THEN** wird die XML des aktuellen `main`-Stands nach Nextcloud hochgeladen, sodass ein verspäteter Lauf keine ältere Version überschreibt
 
 #### Scenario: Nur Markdown ändert sich
 
