@@ -16,6 +16,7 @@ W0 erhält keinen zusätzlichen Malus für eine fehlende Werkstatt. Die Tabelle 
 ## Ergebnisse und offene Rezeptwirkungen
 
 - **Bannpulver gegen Unsichtbares:** Bestätigt: Der Radius verdoppelt sich pro HQ und beträgt auf GQ0 bis GQ5 2/4/8/16/32/64 Schritt.
+- **Berserkerelixier:** Die Wirkungsdauer ist auf 12 Kampfrunden festgelegt; der AT-Bonus steigt weiterhin pro HQ um +1.
 - **Eulentränen:** Festgelegt: GQ0 gibt +1 in der Umgebung Dunkelheit, jede weitere GQ erhöht den Bonus um +1. Bei grellem Licht gilt −2; absolute Dunkelheit bleibt eine Grenze. Der Bonus wird entsprechend Angepasst (Dunkelheit) angewendet.
 - **Hylailer Feuer:** Festgelegt: Die Versagensbereiche auf dem W20 betragen bei GQ0 bis GQ5 1–15, 1–12, 1–9, 1–6, 1–3 und 1.
 - **Schwadenbeutel:** Festgelegt: Der Radius beträgt bei GQ0 bis GQ5 1/2/4/6/8/10 Schritt.

@@ -110,7 +110,7 @@ Im Umkreis von 2 Schritt werden unsichtbare Wesen oder unsichtbar gemachte Human
 
 ### Berserkerelixier
 
-Der Trinkende verfällt in einen Kampfrausch. Er erhält die [Vorteile Kalte Wut und Offensiver Kampfstil](../07_vorteile/profane_vorteile/PV_MU.md#pv-mu) und nutzt in jeder Aktion volle Offensive. Sind keine Gegner mehr da, greift er auch Verbündete an.
+Der Trinkende verfällt für 12 Kampfrunden in einen Kampfrausch. Er erhält die [Vorteile Kalte Wut und Offensiver Kampfstil](../07_vorteile/profane_vorteile/PV_MU.md#pv-mu) und nutzt in jeder Aktion volle Offensive. Sind keine Gegner mehr da, greift er auch Verbündete an.
 
 **Hohe Qualität:** Der Trinkende erhält +1 AT.
 
