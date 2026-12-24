@@ -53,6 +53,15 @@ Einkaufen soll nur dann ausführlich ausgespielt werden, wenn es für das Abente
 
 Gewöhnliche Beschaffung soll über denselben abstrakten Rast-Rahmen wie andere Downtime-Tätigkeiten abgewickelt werden.
 
+## Offene Punkte
+
+- **Dauerhafte Ausrüstung:** Wie werden die bisherigen HQ-Wirkungen von Floß, Bärenfalle, Kompass und Schloss in Gegenstandsqualität und Ausbaupunkte überführt? Welche Werkstatt- und Materialstufen gelten, und wie werden Gegenstände ohne bisherige HQ-Wirkung behandelt?
+- **Ältere Herstellungsschwierigkeiten:** Sollen die bisherigen Schwierigkeiten für Kleidung und Pfeilspitzen (12) sowie den Kompass (20) als Ausnahmen gelten oder an die allgemeinen Regeln angepasst werden?
+- **Pfeilspitzen:** Zählen sie als Verbrauchsgut oder als dauerhafte Ausrüstung?
+
+Diese Fragen sind noch nicht entschieden; die bestehenden Angaben bleiben bis zur Klärung erhalten.
+
+## Rast-Talente
 
 Wie in der Sektion Rast im Kapitel Gesundheit bereits angesprochen, wird die Rast nicht nur zum Ausruhen und Wundheilen verwendet, sondern auch um ein odere mehrere Talente als Rast-Talent einzusetzen. Wie viele Talente genau du pro Rast einsetzen darfst hängt von deinen Vorteilen ab. Manche Vorteile erlauben mehr Rast-Talente andere erlauben das Wiederholen eines misslungen Rast-Talents.
 

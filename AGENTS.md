@@ -10,6 +10,7 @@ NennekeObsidian is a shared Obsidian vault for a TTRPG rulebook, published as a 
 - Prefer focused Markdown changes and valid Obsidian wikilinks.
 - Follow [docs/MARKDOWN_AUTHORING.md](docs/MARKDOWN_AUTHORING.md) for rule IDs, citations, links, and PDF-only includes.
 - Keep generated or personal Obsidian workspace files out of task commits unless the task explicitly requires them.
+- When a chapter has known unresolved rule decisions, record them in an `Offene Punkte` section next to its design principles. Update the section as decisions are made and remove it when no points remain. Clearly distinguish questions from established rules.
 
 ## OpenSpec workflow
 
