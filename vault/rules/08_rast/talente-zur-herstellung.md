@@ -14,4 +14,4 @@ Zur Materialsuche eignen sich je nach Art beispielsweise Derekunde (Pflanzenkund
 
 ---
 
-**Regelbuchnavigation:** ↑ [Rast und Herstellung](08_Rast.md) · [Alchymie](Alchymie.md) →
+**Regelbuchnavigation:** ← [Handwerk](Handwerk.md) · ↑ [Rast und Herstellung](08_Rast.md) · [Alchymie](Alchymie.md) →

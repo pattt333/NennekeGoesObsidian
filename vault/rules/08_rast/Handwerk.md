@@ -13,3 +13,7 @@ Handwerk umfasst unter anderem die Herstellung und Reparatur von Waffen, Rüstun
 ### Reparatur
 
 Bei einer Reparatur ist die passende Handwerksprobe um +4 erleichtert. Für die verwendete Werkstatt gelten die Regeln für [Werkstätten](crafting-geldsystem-entwurf.md).
+
+---
+
+**Regelbuchnavigation:** ↑ [Rast und Herstellung](08_Rast.md) · [talente-zur-herstellung](talente-zur-herstellung.md) →
