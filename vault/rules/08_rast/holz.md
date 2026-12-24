@@ -15,18 +15,6 @@ Holzbearbeitung kannst du nicht nur bei Reparaturen – wie bei einer Kutsche od
 
 Folgende Gegenstände kannst du unter anderem mittels Handwerk(Holz) herstellen:
 
-### Bogen
-
-Du stellst ein Bogen-Grundprofil aus der Waffenliste nach den Regeln für [Waffenherstellung und -aufwertung](crafting-geldsystem-entwurf.md) her. Die primäre Materialart ist Holz; benötigte MQ und Werkstatt richten sich nach dem K-Wert.
-
-### Hölzerne Wurf oder Nahkampfwaffe
-
-Du fertigst ein passendes Grundprofil, etwa eine (Wurf-)Keule, einen Holzspeer oder Kampfstab, nach den [Waffenregeln](crafting-geldsystem-entwurf.md). Die primäre Materialart ist Holz.
-
-### Schild
-
-Schilde mit der primären Materialart Holz werden nach den [Waffenregeln](crafting-geldsystem-entwurf.md) hergestellt und aufgewertet.
-
 ### Improvisiertes Floß
 
 Sieht nicht schön aus, aber schwimmt und trägt bis zu 4 Personen.
@@ -38,10 +26,6 @@ Sieht nicht schön aus, aber schwimmt und trägt bis zu 4 Personen.
 **Werkstattstufe:** 1
 
 **Material:** Holz
-
-### Hartholzharnisch
-
-Ein Hartholzharnisch wird mit der primären Materialart Holz nach den [Rüstungsregeln](crafting-geldsystem-entwurf.md) zusammengestellt und hergestellt.
 
 ---
 

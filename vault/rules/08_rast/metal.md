@@ -23,10 +23,6 @@ Folgende Gegenstände kannst du unter anderem mittels Handwerk(Metall) herstelle
 
 **Material:** Metall
 
-### Nahkampf- oder Wurfwaffe
-
-Du stellst ein passendes Grundprofil mit der primären Materialart Metall nach den [Waffenregeln](crafting-geldsystem-entwurf.md) her. Benötigte MQ und Werkstatt richten sich nach dem K-Wert.
-
 ### Pfeilspitzen
 
 Du fertigst 10 Pfeil- oder Bolzenspitzen.
@@ -38,14 +34,6 @@ Du fertigst 10 Pfeil- oder Bolzenspitzen.
 **Werkstattstufe:** 1
 
 **Material:** Metall
-
-### Kettenrüstung
-
-Eine Kettenrüstung wird mit der primären Materialart Metall nach den [Rüstungsregeln](crafting-geldsystem-entwurf.md) zusammengestellt und hergestellt.
-
-### Plattenrüstung
-
-Eine Plattenrüstung wird mit der primären Materialart Metall nach den [Rüstungsregeln](crafting-geldsystem-entwurf.md) zusammengestellt und hergestellt.
 
 ---
 

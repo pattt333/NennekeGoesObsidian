@@ -23,14 +23,6 @@ Folgende Gegenstände kannst du unter anderem mittels Handwerk(Stoff) herstellen
 
 **Material:** Stoff
 
-### Stoffrüstung
-
-Eine Stoffrüstung wird mit der primären Materialart Stoff nach den [Rüstungsregeln](crafting-geldsystem-entwurf.md) zusammengestellt und hergestellt.
-
-### Lederrüstung
-
-Eine Lederrüstung wird mit der primären Materialart Stoff nach den [Rüstungsregeln](crafting-geldsystem-entwurf.md) zusammengestellt und hergestellt.
-
 ---
 
 **Regelbuchnavigation:** ← [stein](stein.md) · ↑ [Rast und Herstellung](08_Rast.md)

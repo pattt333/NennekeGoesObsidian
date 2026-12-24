@@ -4,8 +4,7 @@ Die Rast-Navigation und die PDF-Kapitelstruktur wurden mit den Herstellungsnotiz
 
 Die folgenden Fragen betreffen ältere Handwerksrezepte und erfordern eine Regelentscheidung. Die bisherigen Werte bleiben bis dahin erhalten:
 
-- **Rotze:** Das Mechanik-Rezept beschreibt ein Geschütz für fünf Personen mit 6W6+8 TP, Schwierigkeit 20, Werkstatt 3 und +1W6 TP pro HQ. Die Waffenliste führt eine Rotze auf K10 mit 2W6 TP und Reichweite 4. Es ist ungeklärt, ob beide Einträge denselben Gegenstand meinen und welches Profil gelten soll.
-- **Ältere Ausrüstungsrezepte:** Pfeilspitzen und Kleidung nennen Schwierigkeit 12; Kompass und Rotze Schwierigkeit 20. Der gemeinsame Entwurf sieht für dauerhafte Ausrüstung eine Grundschwierigkeit von 16 vor. Es ist offen, ob die einzelnen Schwierigkeiten Ausnahmen bleiben oder ersetzt werden.
-- **Qualität und Eigenschaften dauerhafter Ausrüstung:** Floß, Bärenfalle, Kompass, Rotze und Schloss nennen eigene HQ-Wirkungen. Der gemeinsame Entwurf lässt Eigenschaften dauerhafter Ausrüstung ausdrücklich offen. Ihre Zuordnung zu GQ, Ausbaupunkten, Werkstatt- und Materialstufen sowie der Umgang mit Rezepten ohne HQ-Wirkung sind noch festzulegen. Für Pfeilspitzen ist zudem die Einordnung als Verbrauchsgut oder dauerhafte Ausrüstung ungeklärt.
+- **Ältere Ausrüstungsrezepte:** Pfeilspitzen und Kleidung nennen Schwierigkeit 12; der Kompass Schwierigkeit 20. Der gemeinsame Entwurf sieht für dauerhafte Ausrüstung eine Grundschwierigkeit von 16 vor. Es ist offen, ob die einzelnen Schwierigkeiten Ausnahmen bleiben oder ersetzt werden.
+- **Qualität und Eigenschaften dauerhafter Ausrüstung:** Floß, Bärenfalle, Kompass und Schloss nennen eigene HQ-Wirkungen. Der gemeinsame Entwurf lässt Eigenschaften dauerhafter Ausrüstung ausdrücklich offen. Ihre Zuordnung zu GQ, Ausbaupunkten, Werkstatt- und Materialstufen sowie der Umgang mit Rezepten ohne HQ-Wirkung sind noch festzulegen. Für Pfeilspitzen ist zudem die Einordnung als Verbrauchsgut oder dauerhafte Ausrüstung ungeklärt.
 
-Die Prüfung entscheidet diese Fragen nicht und ändert keine betroffenen Spielwerte.
+Die einzelnen Handwerksrezepte für Waffen und Rüstungen, einschließlich des widersprüchlichen Rotze-Rezepts, wurden entfernt. Für sie gelten die gemeinsamen Herstellungsregeln und die Waffenprofile. Die übrigen Fragen sind nicht entschieden.

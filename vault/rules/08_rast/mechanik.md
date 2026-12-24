@@ -15,10 +15,6 @@ Als geübter Mechaniker kannst du Fallen, Schlösser und viele andere nützliche
 
 Folgende Gegenstände kannst du unter anderem mittels Handwerk(Mechanik) herstellen:
 
-### Armbrust
-
-Du stellst ein passendes Armbrust- oder Torsionswaffen-Grundprofil mit der primären Materialart Mechanik nach den [Waffenregeln](crafting-geldsystem-entwurf.md) her. Benötigte MQ und Werkstatt richten sich nach dem K-Wert.
-
 ### Bärenfalle
 
 Eine Bärenfalle richtet beim Opfer 2W6+2 TP an und verursacht Umklammern (–4).
@@ -40,18 +36,6 @@ Die Orientierungshilfe weist den Weg nach Süden. Bei 1–2 auf dem 1W20 versagt
 **Probenschwierigkeit:** 20
 
 **Werkstattstufe:** 2
-
-**Material:** Mechanik
-
-### Rotze
-
-Das Belagerungsgeschütz benötigt fünf Personen zum Einsatz und richtet 6W6+8 TP an.
-
-**Hohe Qualität:** Erhöht die TP um +1W6.
-
-**Probenschwierigkeit:** 20
-
-**Werkstattstufe:** 3
 
 **Material:** Mechanik
 
