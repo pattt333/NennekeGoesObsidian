@@ -21,4 +21,4 @@ W0 erhält keinen zusätzlichen Malus für eine fehlende Werkstatt. Die Tabelle 
 - **Verwandlungselixier:** Festgelegt: Auf GQ1/2/3/4/5 ist die Tiergestalt ein überdurchschnittlicher/außergewöhnlicher/herausragender/einzigartiger/legendärer Vertreter ihrer Art. Konkrete Werte bleiben bis zu einer gesonderten Regelung Spielleiterentscheid.
 - **Unverwundbarkeitselixier:** Festgelegt: Der RS-Bonus beträgt +1 auf GQ0 und steigt pro weiterer GQ um +1, bis +6 auf GQ5.
 - **Purpurwasser und Unsichtbarkeitselixier:** Keine HQ-Wirkung vorhanden; nach der vereinbarten Regel zunächst nur GQ0.
-- **Gifte und Krankheiten:** Die älteren Beispiele Gonede, Kukris und Schlachtfeldfieber verlangen mehr als fünf HQ und sind daher keine Standardrezepte des GQ0–5-Baukastens. Ihre Neubewertung ist offen; weitere Beispiele müssen auf Grundwirkung und HQ-Zählung geprüft werden.
+- **Gifte und Krankheiten:** Gonede, Kukris und Schlachtfeldfieber bleiben als besondere Gifte beziehungsweise Krankheiten der Spielwelt bestehen. Sie sind nicht mit dem normalen GQ0–5-Baukasten herstellbar. Weitere Beispiele müssen auf Grundwirkung und HQ-Zählung geprüft werden.

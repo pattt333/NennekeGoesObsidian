@@ -63,7 +63,7 @@ Die folgenden Beispiele zeigen aufeinander aufbauende Varianten eines Gifts mit 
 | 4 | Wie GQ3, diese Einmalwirkung um 1W6 verstärkt |
 | 5 | Wie GQ4, zusätzlich ein Dauereffekt: körperliche Proben −2 |
 
-Die folgende ältere Beispieltabelle dient zur Beschreibung vorhandener Gifte und Krankheiten. Einträge mit mehr als fünf HQ sind nicht als Standardrezept nach dem GQ0–5-Baukasten herstellbar und müssen noch einzeln überprüft werden.
+Die folgende Beispieltabelle beschreibt vorhandene Gifte und Krankheiten. Gonede, Kukris und Schlachtfeldfieber sind besondere Gifte beziehungsweise Krankheiten der Spielwelt; sie benötigen mehr als fünf HQ und können nicht mit dem normalen GQ0–5-Baukasten hergestellt werden.
 
 | **Gift/Krankheit** | **Stufe** | **Wirkung** | **Dauer** | **benötigte HQ** |
 | --- | --- | --- | --- | --- |
