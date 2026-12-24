@@ -1,0 +1,1565 @@
+{
+  "version": 1,
+  "matching": "unique-exact-type-and-name",
+  "description": "Eindeutige Namens- und Typübereinstimmungen sind Vorschläge, keine bestätigten Identitäten. Mehrdeutigkeiten und Umbenennungen bleiben offen.",
+  "excludedXml": [],
+  "excludedRules": [],
+  "overrides": [
+    {
+      "type": "Vorteil",
+      "name": "Einkommen I",
+      "sourceId": "rule.vorteile.allgemeine-vorteile.av-einkommen",
+      "sourceName": "Einkommen I"
+    },
+    {
+      "type": "Vorteil",
+      "name": "Einkommen II",
+      "sourceId": "rule.vorteile.allgemeine-vorteile.av-einkommen",
+      "sourceName": "Einkommen II"
+    },
+    {
+      "type": "Vorteil",
+      "name": "Einkommen III",
+      "sourceId": "rule.vorteile.allgemeine-vorteile.av-einkommen",
+      "sourceName": "Einkommen III"
+    },
+    {
+      "type": "Vorteil",
+      "name": "Einkommen IV",
+      "sourceId": "rule.vorteile.allgemeine-vorteile.av-einkommen",
+      "sourceName": "Einkommen IV"
+    },
+    {
+      "type": "Vorteil",
+      "name": "Schildkampf II",
+      "sourceId": "rule.vorteile.kampstile.schildkampf",
+      "sourceName": "Schildkampf II"
+    }
+  ],
+  "stableAnchors": [
+    {
+      "type": "Fertigkeit",
+      "name": "Handgemenge",
+      "sourceId": "rule.fertigkeiten.1-kampffertgikeiten",
+      "section": "subsec-handgemengefert"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Hiebwaffen",
+      "sourceId": "rule.fertigkeiten.1-kampffertgikeiten",
+      "section": "subsec-hiebwaffenfert"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Klingenwaffen",
+      "sourceId": "rule.fertigkeiten.1-kampffertgikeiten",
+      "section": "subsec-klingenwaffenfert"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Stangenwaffen",
+      "sourceId": "rule.fertigkeiten.1-kampffertgikeiten",
+      "section": "subsec-stangenwaffenfert"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Schusswaffen",
+      "sourceId": "rule.fertigkeiten.1-kampffertgikeiten",
+      "section": "subsec-schusswaffenfert"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Wurfwaffen",
+      "sourceId": "rule.fertigkeiten.1-kampffertgikeiten",
+      "section": "subsec-wurfwaffenfert"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Athletik",
+      "sourceId": "rule.fertigkeiten.profane-fertigkeiten.athletik",
+      "section": "subsec-athletik"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Selbstbeherrschung",
+      "sourceId": "rule.fertigkeiten.profane-fertigkeiten.selbstbeherrschung",
+      "section": "subsec-selbstbeherrschung"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Autorität",
+      "sourceId": "rule.fertigkeiten.profane-fertigkeiten.autoritat",
+      "section": "subsec-autoritat"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Beeinflussung",
+      "sourceId": "rule.fertigkeiten.profane-fertigkeiten.beeinflussung",
+      "section": "subsec-beeinflussung"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Derekunde",
+      "sourceId": "rule.fertigkeiten.profane-fertigkeiten.derekunde",
+      "section": "subsec-derekunde"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Heilkunde",
+      "sourceId": "rule.fertigkeiten.profane-fertigkeiten.heilkunde",
+      "section": "subsec-heilkunde"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Handwerk",
+      "sourceId": "rule.fertigkeiten.profane-fertigkeiten.handwerk",
+      "section": "subsec-handwerk"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Arkane Künste",
+      "sourceId": "rule.fertigkeiten.profane-fertigkeiten.arkane-kunste",
+      "section": "subsec-magiekunde"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Bildung",
+      "sourceId": "rule.fertigkeiten.profane-fertigkeiten.bildung",
+      "section": "subsec-bildung"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Diplomatie",
+      "sourceId": "rule.fertigkeiten.profane-fertigkeiten.diplomatie",
+      "section": "subsec-diplomatie"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Fortbewegungsmittel",
+      "sourceId": "rule.fertigkeiten.profane-fertigkeiten.fortbewegungsmittel",
+      "section": "subsec-fortbewegungsmittel"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Menschenkenntnis",
+      "sourceId": "rule.fertigkeiten.profane-fertigkeiten.menschenkenntnis",
+      "section": "subsec-menschenkenntnis"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Phexisches Handwerk",
+      "sourceId": "rule.fertigkeiten.profane-fertigkeiten.phexisches-handwerk",
+      "section": "subsec-phexischeshandwerk"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Sinnesschärfe",
+      "sourceId": "rule.fertigkeiten.profane-fertigkeiten.sinnesscharfe",
+      "section": "subsec-sinnesscharfe"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Straßenkunde",
+      "sourceId": "rule.fertigkeiten.profane-fertigkeiten.strassenkunde",
+      "section": "subsec-strassenkunde"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Überlebensfertigkeiten",
+      "sourceId": "rule.fertigkeiten.profane-fertigkeiten.uberleben",
+      "section": "subsec-uberleben"
+    },
+    {
+      "type": "Fertigkeit",
+      "name": "Feuerwaffen",
+      "sourceId": "rule.fertigkeiten.1-kampffertgikeiten",
+      "section": "subsec-feuerwaffenfert"
+    },
+    {
+      "type": "Talent",
+      "name": "Bannschwert",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.bannschwert",
+      "section": "subsubsec-z-bannschwert"
+    },
+    {
+      "type": "Talent",
+      "name": "Dämonenbann",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.damonenbann",
+      "section": "subsubsec-z-damonenbann"
+    },
+    {
+      "type": "Talent",
+      "name": "Destructibo Arcanitas",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.destructibo-arcanitas",
+      "section": "subsubsec-z-destructibo"
+    },
+    {
+      "type": "Talent",
+      "name": "Eigenschaft wiederherstellen",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.antimagie.eigenschaften-wiederherstellen",
+      "section": "subsubsec-z-eigenschaft"
+    },
+    {
+      "type": "Talent",
+      "name": "Einfluss bannen",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.antimagie.einfluss-bannen",
+      "section": "subsubsec-z-einfluss"
+    },
+    {
+      "type": "Talent",
+      "name": "Elementarbann",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.antimagie.elementarbann",
+      "section": "subsubsec-z-elementarbann"
+    },
+    {
+      "type": "Talent",
+      "name": "Gardianum Zauberschild",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.gardianum-zauberschild",
+      "section": "subsubsec-z-gardianum"
+    },
+    {
+      "type": "Talent",
+      "name": "Hellsicht trüben",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.antimagie.hellsicht-truben",
+      "section": "subsubsec-z-hellsichttruben"
+    },
+    {
+      "type": "Talent",
+      "name": "Illusion auflösen",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.antimagie.illusion-auflosen",
+      "section": "subsubsec-z-illusionauflosen"
+    },
+    {
+      "type": "Talent",
+      "name": "Kraftmagie neutralisieren",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.antimagie.kraftmagie-neutralisieren",
+      "section": "subsubsec-z-kraftmagieneutralisieren"
+    },
+    {
+      "type": "Talent",
+      "name": "Brenne toter Stoff!",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.brenne-toter-stoff",
+      "section": "subsubsec-z-brennetoterstoff"
+    },
+    {
+      "type": "Talent",
+      "name": "Chimaeroform Hybridgestalt",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.chimaeroform-hybridgestalt",
+      "section": "subsubsec-z-chimaeroform"
+    },
+    {
+      "type": "Talent",
+      "name": "Ecliptifactus Schattenkraft",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.ecliptifactus-schattenkraft",
+      "section": "subsubsec-z-ecliptifactus"
+    },
+    {
+      "type": "Talent",
+      "name": "Eigene Ängste quälen dich!",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.eigene-angeste-qualen-dich",
+      "section": "subsubsec-z-eigeneangste"
+    },
+    {
+      "type": "Talent",
+      "name": "Erinnerung verlasse dich!",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.erinnerung-verlasse-dich",
+      "section": "subsubsec-z-erinnerung"
+    },
+    {
+      "type": "Talent",
+      "name": "Fluch der Pestilenz",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.fluch-der-pestilenz",
+      "section": "subsubsec-z-fluchderpestilenz"
+    },
+    {
+      "type": "Talent",
+      "name": "Granit und Marmor",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.granit-und-marmor",
+      "section": "subsubsec-z-granitundmarmor"
+    },
+    {
+      "type": "Talent",
+      "name": "Hartes schmelze!",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.hartes-schmelze",
+      "section": "subsubsec-z-hartesschmelze"
+    },
+    {
+      "type": "Talent",
+      "name": "Herzschlag ruhe!",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.herzschlag-ruhe",
+      "section": "subsubsec-z-herzschlag-ruhe"
+    },
+    {
+      "type": "Talent",
+      "name": "Höllenpein zerreiße dich!",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.hollenpein-zerreisse-dich",
+      "section": "subsubsec-z-hollenpein"
+    },
+    {
+      "type": "Talent",
+      "name": "Invocatio",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.invocation",
+      "section": "subsubsec-z-invocatio"
+    },
+    {
+      "type": "Talent",
+      "name": "Krabbelnder Schrecken",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.krabbelnder-schrecken",
+      "section": "subsubsec-z-krabbelnder"
+    },
+    {
+      "type": "Talent",
+      "name": "Nuntiovolo Botenvogel",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.nuntiovolo",
+      "section": "subsubsec-z-nuntiovolo"
+    },
+    {
+      "type": "Talent",
+      "name": "Pandämonium",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.pandamonium",
+      "section": "subsubsec-z-pandamonium"
+    },
+    {
+      "type": "Talent",
+      "name": "Panik überkomme euch!",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.panik-uberkomme-euch",
+      "section": "subsubsec-z-panikuberkomme"
+    },
+    {
+      "type": "Talent",
+      "name": "Adlerauge Luchsenohr",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.adlerauge-luchsenohr",
+      "section": "subsubsec-z-adlerauge"
+    },
+    {
+      "type": "Talent",
+      "name": "Armatrutz",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.armatrutz",
+      "section": "subsubsec-z-armatrutz"
+    },
+    {
+      "type": "Talent",
+      "name": "Atemnot",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.atemnot",
+      "section": "subsubsec-z-atemnot"
+    },
+    {
+      "type": "Talent",
+      "name": "Attributo",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.attributo",
+      "section": "subsubsec-z-attributo"
+    },
+    {
+      "type": "Talent",
+      "name": "Axxeleratus Blitzgeschwind",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.axxeleratus-bliutzgeschwind",
+      "section": "subsubsec-z-axxeleratus"
+    },
+    {
+      "type": "Talent",
+      "name": "Corpofesso Gliederschmerz",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.corpfesso-gliederschmerzen",
+      "section": "subsubsec-z-corpofesso"
+    },
+    {
+      "type": "Talent",
+      "name": "Corpofrigo Kälteschock",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.corpofrigo-kalteschock",
+      "section": "subsubsec-z-corpofrigo"
+    },
+    {
+      "type": "Talent",
+      "name": "Eins mit der Natur",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.eins-mit-der-natur",
+      "section": "subsubsec-z-einsmitdernatur"
+    },
+    {
+      "type": "Talent",
+      "name": "Eiseskälte Kämpferherz",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.eiseskalte-kampferherz",
+      "section": "subsubsec-z-eiseskalte"
+    },
+    {
+      "type": "Talent",
+      "name": "Falkenauge Meisterschuss",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.falkenauge-meisterschuss",
+      "section": "subsubsec-z-falkenauge"
+    },
+    {
+      "type": "Talent",
+      "name": "Firnlauf",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.firnlauf",
+      "section": "subsubsec-z-firnlauf"
+    },
+    {
+      "type": "Talent",
+      "name": "Große Verwirrung",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.grosse-verwirrung",
+      "section": "subsubsec-z-grosseverwirrung"
+    },
+    {
+      "type": "Talent",
+      "name": "Hexengalle",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.hexengalle",
+      "section": "subsubsec-z-hexengalle"
+    },
+    {
+      "type": "Talent",
+      "name": "Hexenkrallen",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.hexenkrallen",
+      "section": "subsubsec-z-hexenkrallen"
+    },
+    {
+      "type": "Talent",
+      "name": "Katzenaugen",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.katzenaugen",
+      "section": "subsubsec-z-katzenaugen"
+    },
+    {
+      "type": "Talent",
+      "name": "Krötensprung",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.krotensprung",
+      "section": "subsubsec-z-krotensprung"
+    },
+    {
+      "type": "Talent",
+      "name": "Memorans Gedächtniskraft",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.memorans",
+      "section": "subsubsec-z-memorans"
+    },
+    {
+      "type": "Talent",
+      "name": "Movimento Dauerlauf",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.movimento",
+      "section": "subsubsec-z-movimento"
+    },
+    {
+      "type": "Talent",
+      "name": "Alpgestalt",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.alpgestalt",
+      "section": "subsubsec-z-alpgestalt"
+    },
+    {
+      "type": "Talent",
+      "name": "Ängste lindern",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.angste-lindern",
+      "section": "subsubsec-z-angestlindern"
+    },
+    {
+      "type": "Talent",
+      "name": "Band und Fessel",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.band-und-fessel",
+      "section": "subsubsec-z-bandundfessel"
+    },
+    {
+      "type": "Talent",
+      "name": "Bannbaladin",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.bannbaladin",
+      "section": "subsubsec-z-bannbaladin"
+    },
+    {
+      "type": "Talent",
+      "name": "Blitz dich find",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.blitz-dich-finde",
+      "section": "subsubsec-z-blitzdichfind"
+    },
+    {
+      "type": "Talent",
+      "name": "Böser Blick",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.boser-blick",
+      "section": "subsubsec-z-boserblick"
+    },
+    {
+      "type": "Talent",
+      "name": "Dichter und Denker",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.dichter-und-denker",
+      "section": "subsubsec-z-dichter"
+    },
+    {
+      "type": "Talent",
+      "name": "Große Gier",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.grosse-gier",
+      "section": "subsubsec-z-grossegier"
+    },
+    {
+      "type": "Talent",
+      "name": "Halluzination",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.halluzination",
+      "section": "subsubsec-z-halluzination"
+    },
+    {
+      "type": "Talent",
+      "name": "Harmlose Gestalt",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.harmlose-gestalt",
+      "section": "subsubsec-z-harmlosegestalt"
+    },
+    {
+      "type": "Talent",
+      "name": "Herr über das Tierreich",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.herr-uber-das-tierreich",
+      "section": "subsubsec-z-herrtierreich"
+    },
+    {
+      "type": "Talent",
+      "name": "Hexenknoten",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.hexenknoten",
+      "section": "subsubsec-z-hexenknoten"
+    },
+    {
+      "type": "Talent",
+      "name": "Hilfreiche Tatze, rettende Schwinge",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.hilfreiche-tatze",
+      "section": "subsubsec-z-hilfreiche"
+    },
+    {
+      "type": "Talent",
+      "name": "Horriphobus Schreckgestalt",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.horriphobus-schreckgestalt",
+      "section": "subsubsec-z-horriphobus"
+    },
+    {
+      "type": "Talent",
+      "name": "Ignorantia Ungesehen",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.ignorantia-ungesehen",
+      "section": "subsubsec-z-ignorantia"
+    },
+    {
+      "type": "Talent",
+      "name": "Imperavi Handlungszwang",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.imperavi",
+      "section": "subsubsec-z-imperavi"
+    },
+    {
+      "type": "Talent",
+      "name": "Juckreiz, dämlicher!",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.juckreiz",
+      "section": "subsubsec-z-juckreiz"
+    },
+    {
+      "type": "Talent",
+      "name": "Koboldgeschenk",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.koboldgeschenk",
+      "section": "subsubsec-z-koboldgeschenk"
+    },
+    {
+      "type": "Talent",
+      "name": "Krähenruf",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.krahenruf",
+      "section": "subsubsec-z-krahenruf"
+    },
+    {
+      "type": "Talent",
+      "name": "Kusch!",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.kusch",
+      "section": "subsubsec-z-kusch"
+    },
+    {
+      "type": "Talent",
+      "name": "Lach dich gesund",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.lach-dich-gesund",
+      "section": "subsubsec-z-lachdichdichgesund"
+    },
+    {
+      "type": "Talent",
+      "name": "Lachkrampf",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.lachkrampf",
+      "section": "subsubsec-z-lachkrampf"
+    },
+    {
+      "type": "Talent",
+      "name": "Levthans Feuer",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.levthans-feuer",
+      "section": "subsubsec-z-levthansfeuer"
+    },
+    {
+      "type": "Talent",
+      "name": "Caldofrigo heiß und kalt",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.caldofrigo-heiss-und-kalt",
+      "section": "subsubsec-z-caldofrigo"
+    },
+    {
+      "type": "Talent",
+      "name": "Herbeirufung des Eises",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.herbeirufung-der-luft",
+      "section": "subsubsec-z-herbeirufungeis"
+    },
+    {
+      "type": "Talent",
+      "name": "Frigifaxius",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.frigifaxius",
+      "section": "subsubsec-z-frigifaxius"
+    },
+    {
+      "type": "Talent",
+      "name": "Frigisphaero",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.frigisphaero",
+      "section": "subsubsec-z-frigisphaero"
+    },
+    {
+      "type": "Talent",
+      "name": "Glacioflumen Fluss aus Eis",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.glacioflumen-fluss-und-eis",
+      "section": "subsubsec-z-glacioflumen"
+    },
+    {
+      "type": "Talent",
+      "name": "Gletscherwand",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.gletscherwand",
+      "section": "subsubsec-z-gletscherwand"
+    },
+    {
+      "type": "Talent",
+      "name": "Leib des Eises",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.leib-des-eises",
+      "section": "subsubsec-z-leibeis"
+    },
+    {
+      "type": "Talent",
+      "name": "Metamorpho Gletscherform",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.metamorpho",
+      "section": "subsubsec-z-metamorpho"
+    },
+    {
+      "type": "Talent",
+      "name": "Manifesto Element",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.manifesto",
+      "section": "subsubsec-z-manifesto-element"
+    },
+    {
+      "type": "Talent",
+      "name": "Adamantium Erzstruktur",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.adamantium-erzstruktur",
+      "section": "subsubsec-z-adamantium"
+    },
+    {
+      "type": "Talent",
+      "name": "Archofaxius",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.archofaxius",
+      "section": "subsubsec-z-archofaxius"
+    },
+    {
+      "type": "Talent",
+      "name": "Archosphaero",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.archosphaero",
+      "section": "subsubsec-z-archosphaero"
+    },
+    {
+      "type": "Talent",
+      "name": "Herbeirufung des Erzes",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.herbeirufung-des-eises",
+      "section": "subsubsec-z-herbeirufungerz"
+    },
+    {
+      "type": "Talent",
+      "name": "Fortifex arkane Wand",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.fortifex-arkane-wand",
+      "section": "subsubsec-z-fortifex-arkane-wand"
+    },
+    {
+      "type": "Talent",
+      "name": "Kraft des Erzes",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.kraft-des-erzes",
+      "section": "subsubsec-z-krafterz"
+    },
+    {
+      "type": "Talent",
+      "name": "Leib des Erzes",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.leib-des-erzes",
+      "section": "subsubsec-z-leiberz"
+    },
+    {
+      "type": "Talent",
+      "name": "Custodosigil Diebesbann",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.custodosigil-diebesbann",
+      "section": "subsubsec-z-custodosigil"
+    },
+    {
+      "type": "Talent",
+      "name": "Herbeirufung des Feuers",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.herbeirufung-des-erzes",
+      "section": "subsubsec-z-herbeirufungfeuer"
+    },
+    {
+      "type": "Talent",
+      "name": "Ignifaxius Flammenstrahl",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.ignifaxius-flammenstrahl",
+      "section": "subsubsec-z-ignifaxius"
+    },
+    {
+      "type": "Talent",
+      "name": "Ignifugo Feuerbann",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.ignifugo-feuerbann",
+      "section": "subsubsec-z-ignifugofeuerbann"
+    },
+    {
+      "type": "Talent",
+      "name": "Ignimorpho Feuerform",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.ignimorpho-feuerform",
+      "section": "subsubsec-z-ignimorpho"
+    },
+    {
+      "type": "Talent",
+      "name": "Igniplano Flächenbrand",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.igniplano-flachenbrand",
+      "section": "subsubsec-z-igniplano"
+    },
+    {
+      "type": "Talent",
+      "name": "Ignisphaero",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.ignisphaero",
+      "section": "subsubsec-z-ignisphaero"
+    },
+    {
+      "type": "Talent",
+      "name": "Leib des Feuers",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.leib-des-feuers",
+      "section": "subsubsec-z-leibfeuer"
+    },
+    {
+      "type": "Talent",
+      "name": "Analys Arcanstruktur",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.analys-arcanstruktur",
+      "section": "subsubsec-z-analys"
+    },
+    {
+      "type": "Talent",
+      "name": "Blick aufs Wesen",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.blick-aufs-wesen",
+      "section": "subsubsec-z-blickaufswesen"
+    },
+    {
+      "type": "Talent",
+      "name": "Blick durch fremde Augen",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.blick-durch-fremde-augen",
+      "section": "subsubsec-z-blickdurchfremdeaugen"
+    },
+    {
+      "type": "Talent",
+      "name": "Blick in die Gedanken",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.blick-in-die-gedanken",
+      "section": "subsubsec-z-blickindiegedanken"
+    },
+    {
+      "type": "Talent",
+      "name": "Blick in die Vergangenheit",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.blick-in-die-vergangenheit",
+      "section": "subsubsec-z-blickindievergangenheit"
+    },
+    {
+      "type": "Talent",
+      "name": "Exposami Lebenskraft",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.exposami-lebenkraft",
+      "section": "subsubsec-z-exposami"
+    },
+    {
+      "type": "Talent",
+      "name": "Gefunden!",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.gefunden",
+      "section": "subsubsec-z-gefunden"
+    },
+    {
+      "type": "Talent",
+      "name": "Koboldvision",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.koboldvision",
+      "section": "subsubsec-z-koboldvision"
+    },
+    {
+      "type": "Talent",
+      "name": "Madas Spiegel",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.madas-spiegel",
+      "section": "subsubsec-z-madasspiegel"
+    },
+    {
+      "type": "Talent",
+      "name": "Oculus Astralis",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.oculus-astralis",
+      "section": "subsubsec-z-oculus"
+    },
+    {
+      "type": "Talent",
+      "name": "Odem Arcanum",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.odem-arcanum",
+      "section": "subsubsec-z-odemarcanum"
+    },
+    {
+      "type": "Talent",
+      "name": "Balsam Salabunde",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.balsam-salabunde",
+      "section": "subsubsec-z-balsam"
+    },
+    {
+      "type": "Talent",
+      "name": "Herbeirufung des Humus",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.herbeirufung-des-feuers",
+      "section": "subsubsec-z-herbeirufunghumus"
+    },
+    {
+      "type": "Talent",
+      "name": "Fesselranken",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.fesselranken",
+      "section": "subsubsec-z-fesselranken"
+    },
+    {
+      "type": "Talent",
+      "name": "Haselbusch und Ginsterkraut",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.haselbusch-und-ginsterkraut",
+      "section": "subsubsec-z-haselbusch"
+    },
+    {
+      "type": "Talent",
+      "name": "Hexenspeichel",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.hexenspeichel",
+      "section": "subsubsec-z-hexenspeichel"
+    },
+    {
+      "type": "Talent",
+      "name": "Humofaxius",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.humofaxius",
+      "section": "subsubsec-z-humofaxius"
+    },
+    {
+      "type": "Talent",
+      "name": "Humosphaero",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.humosphaero",
+      "section": "subsubsec-z-humosphaero"
+    },
+    {
+      "type": "Talent",
+      "name": "Klarum Purum",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.klarum-purum",
+      "section": "subsubsec-z-klarum"
+    },
+    {
+      "type": "Talent",
+      "name": "Kraft des Humus",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.kraft-des-humus",
+      "section": "subsubsec-z-kraft-des-humus"
+    },
+    {
+      "type": "Talent",
+      "name": "Leib der Erde",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.leib-der-erde",
+      "section": "subsubsec-z-leiberde"
+    },
+    {
+      "type": "Talent",
+      "name": "Leidensbund",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.leidensbund",
+      "section": "subsubsec-z-leidensbund"
+    },
+    {
+      "type": "Talent",
+      "name": "Aureolus Güldenglanz",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.aureolus-guldenglanz",
+      "section": "subsubsec-z-aureolus"
+    },
+    {
+      "type": "Talent",
+      "name": "Auris Nasus Oculus",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.auris-nasus-oculus",
+      "section": "subsubsec-z-aurisnasusoculus"
+    },
+    {
+      "type": "Talent",
+      "name": "Blendwerk",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.blendwerk",
+      "section": "subsubsec-z-blendwerk"
+    },
+    {
+      "type": "Talent",
+      "name": "Delicioso Gaumenschmaus",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.delicioso-gaumenschmaus",
+      "section": "subsubsec-z-delicioso"
+    },
+    {
+      "type": "Talent",
+      "name": "Duplicatus",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.duplicatus",
+      "section": "subsubsec-z-duplicatus"
+    },
+    {
+      "type": "Talent",
+      "name": "Favilludo Funkentanz",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.favilludo-funkentanz",
+      "section": "subsubsec-z-favilludo"
+    },
+    {
+      "type": "Talent",
+      "name": "Flirrender Funkelglanz",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.flirrender-funkelglanz",
+      "section": "subsubsec-z-flirrender"
+    },
+    {
+      "type": "Talent",
+      "name": "Impersona Maskenbild",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.impersona",
+      "section": "subsubsec-z-impersona"
+    },
+    {
+      "type": "Talent",
+      "name": "Lockruf und Feenfüße",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.lockruf",
+      "section": "subsubsec-z-lockruf"
+    },
+    {
+      "type": "Talent",
+      "name": "Menetekel Flammenschrift",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.menetekel",
+      "section": "subsubsec-z-menetekel"
+    },
+    {
+      "type": "Talent",
+      "name": "Applicatus Zauberspeicher",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.applicatus-zauberspeicher",
+      "section": "subsubsec-z-applicatus"
+    },
+    {
+      "type": "Talent",
+      "name": "Arcanovi Artefakt",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.arcanovi-artefakt",
+      "section": "subsubsec-z-arcanovi-artefakt"
+    },
+    {
+      "type": "Talent",
+      "name": "Auge des Limbus",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.auge-des-limbus",
+      "section": "subsubsec-z-augedeslimbus"
+    },
+    {
+      "type": "Talent",
+      "name": "Fulminictus Donnerkeil",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.fulminictus-donnerkeil",
+      "section": "subsubsec-z-fulminictus"
+    },
+    {
+      "type": "Talent",
+      "name": "Invercano Spiegeltrick",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.invercano",
+      "section": "subsubsec-z-invercano"
+    },
+    {
+      "type": "Talent",
+      "name": "Körperlose Reise",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.korperlose-reise",
+      "section": "subsubsec-z-korperlosereise"
+    },
+    {
+      "type": "Talent",
+      "name": "Limbus versiegeln",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.limbus-versiegeln",
+      "section": "subsubsec-z-limbusversiegeln"
+    },
+    {
+      "type": "Talent",
+      "name": "Magischer Raub",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.magischer-raub",
+      "section": "subsubsec-z-magischerraub"
+    },
+    {
+      "type": "Talent",
+      "name": "Aeolitus Windgebraus",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.aeolitus-windgebraus",
+      "section": "subsubsec-z-aeolitus"
+    },
+    {
+      "type": "Talent",
+      "name": "Aerofugo Vakuum",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.aerofugo-vakuum",
+      "section": "subsubsec-z-aerofugo"
+    },
+    {
+      "type": "Talent",
+      "name": "Aerogelo Atemqual",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.aerogelo-atemqual",
+      "section": "subsubsec-z-aerogelo-atemqual"
+    },
+    {
+      "type": "Talent",
+      "name": "Aeropulvis sanfter Fall",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.aeropulvis-sanfter-fall",
+      "section": "subsubsec-z-aeropulvis-sanfter-fall"
+    },
+    {
+      "type": "Talent",
+      "name": "Aufgeblasen abgehoben",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.aufgeblasen-abgehoben",
+      "section": "subsubsec-z-aufgeblasen"
+    },
+    {
+      "type": "Talent",
+      "name": "Herbeirufung der Luft",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.herbeirufung-des-humus",
+      "section": "subsubsec-z-herbeirufungluft"
+    },
+    {
+      "type": "Talent",
+      "name": "Leib des Windes",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.leib-des-windes",
+      "section": "subsubsec-z-leibwind"
+    },
+    {
+      "type": "Talent",
+      "name": "Nebelleib",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.nebelleib",
+      "section": "subsubsec-z-nebelleib"
+    },
+    {
+      "type": "Talent",
+      "name": "Nebelwand und Morgendunst",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.nebelwand",
+      "section": "subsubsec-z-nebelwand"
+    },
+    {
+      "type": "Talent",
+      "name": "Orcanofaxius",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.oranofaxius",
+      "section": "subsubsec-z-orcanofaxius"
+    },
+    {
+      "type": "Talent",
+      "name": "Orkanwand",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.orkanwand",
+      "section": "subsubsec-z-orkanwand"
+    },
+    {
+      "type": "Talent",
+      "name": "Chronoklassis Urfossil",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.chronoklassis-urfossil",
+      "section": "subsubsec-z-chronoklassis"
+    },
+    {
+      "type": "Talent",
+      "name": "Chrononautos Zeitenfahrt",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.chrononautus-zeitenfahrt",
+      "section": "subsubsec-z-chrononautos"
+    },
+    {
+      "type": "Talent",
+      "name": "Eisenrost und Patina",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.eisenrost-und-patina",
+      "section": "subsubsec-z-eisenrost"
+    },
+    {
+      "type": "Talent",
+      "name": "Last des Alters",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.last-des-alters",
+      "section": "subsubsec-z-lastdesalters"
+    },
+    {
+      "type": "Talent",
+      "name": "Objectofixo",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.objectofixo",
+      "section": "subsubsec-z-objectofixo"
+    },
+    {
+      "type": "Talent",
+      "name": "Animatio stummer Diener",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.animatio-stummer-diener",
+      "section": "subsubsec-z-animatio"
+    },
+    {
+      "type": "Talent",
+      "name": "Dunkelheit",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.dunkelheit",
+      "section": "subsubsec-z-dunkelheit"
+    },
+    {
+      "type": "Talent",
+      "name": "Flim Flam Funkel",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.flim-flam-funkel",
+      "section": "subsubsec-z-flimflam"
+    },
+    {
+      "type": "Talent",
+      "name": "Foramen Foraminor",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.foramen-foraminor",
+      "section": "subsubsec-z-foramen"
+    },
+    {
+      "type": "Talent",
+      "name": "Hexenholz",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.hexenholz",
+      "section": "subsubsec-z-hexenholz"
+    },
+    {
+      "type": "Talent",
+      "name": "Holterdipolter",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.holterdipolter",
+      "section": "subsubsec-z-holterdipolter"
+    },
+    {
+      "type": "Talent",
+      "name": "Klickeradomms",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.klickeradomms",
+      "section": "subsubsec-z-klickeradomms"
+    },
+    {
+      "type": "Talent",
+      "name": "Kulminatio Kugelblitz",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.kulmination",
+      "section": "subsubsec-z-kulminatio"
+    },
+    {
+      "type": "Talent",
+      "name": "Mahlstrom",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.mahlstrom",
+      "section": "subsubsec-z-mahlstrom"
+    },
+    {
+      "type": "Talent",
+      "name": "Motoricus Geisterhand",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.motoricus",
+      "section": "subsubsec-z-motoricus"
+    },
+    {
+      "type": "Talent",
+      "name": "Nackedei",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.nackedei",
+      "section": "subsubsec-z-nackedei"
+    },
+    {
+      "type": "Talent",
+      "name": "Nihilogravo Schwerelos",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.nihilgravo",
+      "section": "subsubsec-z-nihilogravo"
+    },
+    {
+      "type": "Talent",
+      "name": "Arachnea Krabbeltier",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.arachnea-krabbeltier",
+      "section": "subsubsec-z-arachnea"
+    },
+    {
+      "type": "Talent",
+      "name": "Cryptographo Zauberschrift",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.cryptographo-zauberschrift",
+      "section": "subsubsec-z-cryptographo"
+    },
+    {
+      "type": "Talent",
+      "name": "Gedankenbilder Elfenruf",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.gedankenbilder-elfenruf",
+      "section": "subsubsec-z-gedankenbilder-elfenruf"
+    },
+    {
+      "type": "Talent",
+      "name": "Geisterruf",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.geisterruf",
+      "section": "subsubsec-z-geisterruf"
+    },
+    {
+      "type": "Talent",
+      "name": "Hexenblick",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.hexenblick",
+      "section": "subsubsec-z-hexenblick"
+    },
+    {
+      "type": "Talent",
+      "name": "Komm Kobold komm",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.komm-kobold",
+      "section": "subsubsec-z-kommkobold"
+    },
+    {
+      "type": "Talent",
+      "name": "Meister minderer Geister",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.meister-minderer-geister",
+      "section": "subsubsec-z-meisterminderergeister"
+    },
+    {
+      "type": "Talent",
+      "name": "Nekropathia Seelenreise",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.nekropathia",
+      "section": "subsubsec-z-nekropathia"
+    },
+    {
+      "type": "Talent",
+      "name": "Objectovoco",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.objectovoco",
+      "section": "subsubsec-z-objectovoco"
+    },
+    {
+      "type": "Talent",
+      "name": "Abvenenum reine Speise",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.abvenum-reine-speise",
+      "section": "subsubsec-z-abvenum"
+    },
+    {
+      "type": "Talent",
+      "name": "Accuratum Zaubernadel",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.accuratum-zaubernadel",
+      "section": "subsubsec-z-accuratum"
+    },
+    {
+      "type": "Talent",
+      "name": "Bärenruhe Winterschlaf",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.barenruhe-winterschlaf",
+      "section": "subsubsec-z-barenruhewinterschlaf"
+    },
+    {
+      "type": "Talent",
+      "name": "Claudibus Clavistibor",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.claudibus-clavistibor",
+      "section": "subsubsec-z-claudibus"
+    },
+    {
+      "type": "Talent",
+      "name": "Desintegratus Pulverstaub",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.desintegratus-pulverstaub",
+      "section": "subsubsec-z-desintegratus"
+    },
+    {
+      "type": "Talent",
+      "name": "Langer Lulatsch",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.langer-lulatsch",
+      "section": "subsubsec-z-langerlulatsch"
+    },
+    {
+      "type": "Talent",
+      "name": "Leib der Wogen",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.leib-der-wogen",
+      "section": "subsubsec-z-leibwogen"
+    },
+    {
+      "type": "Talent",
+      "name": "Objecto Obscuro",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.objecto-obscuro",
+      "section": "subsubsec-z-objecto-obscuro"
+    },
+    {
+      "type": "Talent",
+      "name": "Aquafaxius",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.aquafaxius",
+      "section": "subsubsec-z-aquafaxius"
+    },
+    {
+      "type": "Talent",
+      "name": "Aquasphaero",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.allgemeine-zauber.aquasphaero",
+      "section": "subsubsec-z-aquasphaero"
+    },
+    {
+      "type": "Talent",
+      "name": "Apport des Dolches",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.traditionszauber.apport-des-dolches",
+      "section": "subsubsec-z-apportdolch"
+    },
+    {
+      "type": "Talent",
+      "name": "Apport des Iama",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.traditionszauber.apport-des-iama",
+      "section": "subsubsec-z-apportiama"
+    },
+    {
+      "type": "Talent",
+      "name": "Ängste mehren",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.traditionszauber.angste-mehren",
+      "section": "subsubsec-z-angstemehren"
+    },
+    {
+      "type": "Talent",
+      "name": "Apport der Kugel",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.traditionszauber.apport-der-kugel",
+      "section": "subsubsec-z-apportkugel"
+    },
+    {
+      "type": "Talent",
+      "name": "Allegorische Analyse (passiv)",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.traditionszauber.allegorische-analyse",
+      "section": "subsubsec-z-allegorische"
+    },
+    {
+      "type": "Talent",
+      "name": "Apport der Schale",
+      "sourceId": "rule.ubernaturliche-fertigkeiten.traditionszauber.apport-der-schale",
+      "section": "subsubsec-z-apportschale"
+    },
+    {
+      "type": "Regel",
+      "name": "Ausweichen",
+      "sourceId": "rule.kampf.kampfmanover.basismanover",
+      "section": "subsubsec-ausweichen"
+    },
+    {
+      "type": "Regel",
+      "name": "Binden",
+      "sourceId": "rule.kampf.kampfmanover.basismanover",
+      "section": "subsubsec-binden"
+    },
+    {
+      "type": "Regel",
+      "name": "Entfernung verändern",
+      "sourceId": "rule.kampf.kampfmanover.basismanover",
+      "section": "subsubsec-entfernungverandern"
+    },
+    {
+      "type": "Regel",
+      "name": "Entwaffnen",
+      "sourceId": "rule.kampf.kampfmanover.basismanover",
+      "section": "subsubsec-entwaffnen"
+    },
+    {
+      "type": "Regel",
+      "name": "Gezielter Schlag",
+      "sourceId": "rule.kampf.kampfmanover.basismanover",
+      "section": "subsubsec-gezielterschlag"
+    },
+    {
+      "type": "Regel",
+      "name": "Umreißen",
+      "sourceId": "rule.kampf.kampfmanover.basismanover",
+      "section": "subsubsec-umreissen"
+    },
+    {
+      "type": "Regel",
+      "name": "Wuchtschlag",
+      "sourceId": "rule.kampf.kampfmanover.basismanover",
+      "section": "subsubsec-wuchtschlag"
+    },
+    {
+      "type": "Regel",
+      "name": "Auflaufen lassen",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-auflaufenlassen"
+    },
+    {
+      "type": "Regel",
+      "name": "Rüstungsbrecher",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-rustungsbrecher"
+    },
+    {
+      "type": "Regel",
+      "name": "Stumpfer Schlag",
+      "sourceId": "rule.kampf.kampfmanover.basismanover",
+      "section": "subsubsec-stumpferschlag"
+    },
+    {
+      "type": "Regel",
+      "name": "Umklammern",
+      "sourceId": "rule.kampf.kampfmanover.basismanover",
+      "section": "subsubsec-umklammern"
+    },
+    {
+      "type": "Regel",
+      "name": "Ausfall",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-ausfall"
+    },
+    {
+      "type": "Regel",
+      "name": "Befreiungsschlag",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-befreiungsschlag"
+    },
+    {
+      "type": "Regel",
+      "name": "Hammerschlag",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-hammerschlag"
+    },
+    {
+      "type": "Regel",
+      "name": "Klingentanz",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-klingentanz"
+    },
+    {
+      "type": "Regel",
+      "name": "Niederwerfen",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-niederwerfen"
+    },
+    {
+      "type": "Regel",
+      "name": "Riposte",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-riposte"
+    },
+    {
+      "type": "Regel",
+      "name": "Todesstoß",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-todesstoss"
+    },
+    {
+      "type": "Regel",
+      "name": "Unterlaufen",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-unterlaufen"
+    },
+    {
+      "type": "Regel",
+      "name": "Gezielter Schuss",
+      "sourceId": "rule.kampf.kampfmanover.fernkampf-basismanover",
+      "section": "subsubsec-gezielterschuss"
+    },
+    {
+      "type": "Regel",
+      "name": "Reichweite erhöhen",
+      "sourceId": "rule.kampf.kampfmanover.fernkampf-basismanover",
+      "section": "subsubsec-reichweiteerhohen"
+    },
+    {
+      "type": "Regel",
+      "name": "Scharfschuss",
+      "sourceId": "rule.kampf.kampfmanover.fernkampf-spezialmanover",
+      "section": "subsubsec-scharfschuss"
+    },
+    {
+      "type": "Regel",
+      "name": "Zielen",
+      "sourceId": "rule.kampf.kampfmanover.fernkampf-basismanover",
+      "section": "subsubsec-zielen"
+    },
+    {
+      "type": "Regel",
+      "name": "Meisterschuss",
+      "sourceId": "rule.kampf.kampfmanover.fernkampf-spezialmanover",
+      "section": "subsubsec-meisterschuss"
+    },
+    {
+      "type": "Regel",
+      "name": "Schnellschuss",
+      "sourceId": "rule.kampf.kampfmanover.fernkampf-spezialmanover",
+      "section": "subsubsec-schnellschuss"
+    },
+    {
+      "type": "Regel",
+      "name": "Ausweiden",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-ausweiden"
+    },
+    {
+      "type": "Regel",
+      "name": "Berserkerangriff",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-berserkerangriff"
+    },
+    {
+      "type": "Regel",
+      "name": "Durchbohren",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-durchbohren"
+    },
+    {
+      "type": "Regel",
+      "name": "Inspirierender Angriff",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsec-inspirierender-angriff"
+    },
+    {
+      "type": "Regel",
+      "name": "Festnageln",
+      "sourceId": "rule.kampf.kampfmanover.fernkampf-spezialmanover",
+      "section": "subsubsec-festnageln"
+    },
+    {
+      "type": "Regel",
+      "name": "Einmannarmee",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-einmannarmee"
+    },
+    {
+      "type": "Regel",
+      "name": "Schildstoß",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-schildstoss"
+    },
+    {
+      "type": "Vorteil",
+      "name": "Besonderer Besitz",
+      "sourceId": "rule.vorteile.allgemeine-vorteile.av-besondererbesitz",
+      "section": "subsec-av-besondererbesitz"
+    },
+    {
+      "type": "Vorteil",
+      "name": "Gefahreninstinkt",
+      "sourceId": "rule.vorteile.allgemeine-vorteile.av-gefahreninstinkt",
+      "section": "subsec-av-gefahreninstinkt"
+    },
+    {
+      "type": "Vorteil",
+      "name": "Magieabweisend",
+      "sourceId": "rule.vorteile.allgemeine-vorteile.av-magieabweisend",
+      "section": "subsec-av-magieabweisend"
+    },
+    {
+      "type": "Vorteil",
+      "name": "Privilegien",
+      "sourceId": "rule.vorteile.allgemeine-vorteile.av-privilegien",
+      "section": "subsec-av-privilegien"
+    },
+    {
+      "type": "Vorteil",
+      "name": "Prophezeien",
+      "sourceId": "rule.vorteile.allgemeine-vorteile.av-prophezeihen",
+      "section": "subsec-av-prophezeien"
+    },
+    {
+      "type": "Vorteil",
+      "name": "Tierempathie",
+      "sourceId": "rule.vorteile.allgemeine-vorteile.av-tierempathie",
+      "section": "subsec-av-tierempathie"
+    },
+    {
+      "type": "Vorteil",
+      "name": "Zwergennase",
+      "sourceId": "rule.vorteile.allgemeine-vorteile.av-zwergennase",
+      "section": "subsec-av-zwergennase"
+    },
+    {
+      "type": "Vorteil",
+      "name": "Hasenfuß",
+      "sourceId": "rule.vorteile.allgemeine-vorteile.av-hasenfuss",
+      "section": "subsec-av-hasenfuss"
+    },
+    {
+      "type": "Regel",
+      "name": "Doppelangriff",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-doppelangriff"
+    },
+    {
+      "type": "Regel",
+      "name": "Sturmangriff",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-sturmangriff"
+    },
+    {
+      "type": "Regel",
+      "name": "Überrennen",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-uberrennen"
+    },
+    {
+      "type": "Regel",
+      "name": "Frontalangriff",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-frontalangriff"
+    },
+    {
+      "type": "Regel",
+      "name": "Hinterhältiger Stoß",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-hinterhaltigerstoss"
+    },
+    {
+      "type": "Regel",
+      "name": "Schildwurf",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-schildwurf"
+    },
+    {
+      "type": "Regel",
+      "name": "Eisenhagel",
+      "sourceId": "rule.kampf.kampfmanover.fernkampf-spezialmanover",
+      "section": "subsubsec-eisenhagel"
+    },
+    {
+      "type": "Regel",
+      "name": "Schlaghagel",
+      "sourceId": "rule.kampf.kampfmanover.nahkmapfspezialmanover",
+      "section": "subsubsec-schlaghagel"
+    }
+  ]
+}

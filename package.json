@@ -11,7 +11,10 @@
     "rulebook:test": "node scripts/rulebook-tools.js self-test",
     "validate:metadata": "node scripts/rulebook-tools.js validate",
     "validate:links": "node scripts/vault-health-check.js",
-    "validate:orphans": "node scripts/find-orphaned-files.js"
+    "validate:orphans": "node scripts/find-orphaned-files.js",
+    "xml:sync": "node scripts/xml-sync.js",
+    "xml:anchors": "node scripts/xml-anchor-inventory.js",
+    "xml:test": "node --test scripts/xml-database.test.js scripts/xml-rule-map.test.cjs scripts/xml-sync.test.js scripts/xml-workflow.test.js"
   },
   "keywords": ["docsify", "documentation", "ttrpg"],
   "author": "",

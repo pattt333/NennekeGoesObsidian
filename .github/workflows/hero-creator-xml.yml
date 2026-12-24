@@ -1,0 +1,226 @@
+name: Heldensoftware-Regeln
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      upload_xml:
+        description: XML aus dem aktuellen main-Stand erneut nach Nextcloud hochladen
+        type: boolean
+        default: false
+      refresh_cache:
+        description: Alle Regeltexte erneut mit DeepSeek prüfen
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    name: Regeln mit XML abgleichen
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_dispatch' || inputs.upload_xml != true)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    concurrency:
+      group: heldensoftware-xml-abgleich
+      cancel-in-progress: false
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.XML_SYNC_GITHUB_TOKEN || github.token }}
+
+      - name: Node.js einrichten
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: XML-only-Merge erkennen
+        id: scope
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          CURRENT_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          BEFORE_KNOWN=false
+          CHANGED_PATHS=''
+          if [[ "$EVENT_NAME" == push && "$BEFORE" != 0000000000000000000000000000000000000000 ]] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            BEFORE_KNOWN=true
+            CHANGED_PATHS=$(git diff --name-only "$BEFORE" "$CURRENT_SHA")
+          fi
+          export BEFORE_KNOWN CHANGED_PATHS
+          skip=$(node scripts/xml-workflow.js skip)
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
+          if [[ "$skip" == true ]]; then
+            echo 'Nur XML geändert: KI-Abgleich wird übersprungen.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Frühere Textergebnisse wiederherstellen
+        if: steps.scope.outputs.skip != 'true'
+        uses: actions/cache/restore@v4
+        with:
+          path: build/xml-sync/review-cache.json
+          key: xml-review-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            xml-review-v1-
+
+      - name: Regeln prüfen
+        id: compare
+        if: steps.scope.outputs.skip != 'true'
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL }}
+          XML_SYNC_REFRESH: ${{ inputs.refresh_cache && '1' || '0' }}
+        shell: bash
+        run: |
+          set +e
+          node scripts/xml-sync.js
+          result=$?
+          set -e
+          echo "exit_code=$result" >> "$GITHUB_OUTPUT"
+          if [[ ! -f build/xml-sync/report.md ]]; then
+            mkdir -p build/xml-sync
+            printf '# XML-Abgleich nicht abgeschlossen\n\nDer Abgleich wurde mit Status %s beendet, ohne einen Bericht zu erzeugen.\n' "$result" > build/xml-sync/report.md
+          fi
+          head -c 48000 build/xml-sync/report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Textergebnisse für spätere Läufe speichern
+        if: always() && steps.compare.outputs.exit_code != '' && hashFiles('build/xml-sync/review-cache.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: build/xml-sync/review-cache.json
+          key: xml-review-v1-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Bericht als Artefakt bereitstellen
+        if: always() && steps.scope.outputs.skip != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: heldensoftware-xml-abgleich
+          path: build/xml-sync/report.md
+          if-no-files-found: warn
+
+      - name: XML-Änderung für Prüf-PR vorbereiten
+        id: proposal
+        if: steps.compare.outputs.exit_code == '0' || steps.compare.outputs.exit_code == '2'
+        shell: bash
+        run: |
+          xml='integration/heldensoftware/nenneke_regeln.xml'
+          if git diff --quiet -- "$xml"; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+
+      - name: Prüf-Pull-Request erstellen
+        if: steps.proposal.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.XML_SYNC_GITHUB_TOKEN || github.token }}
+          CURRENT_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          xml='integration/heldensoftware/nenneke_regeln.xml'
+          base="automation/xml-sync-${CURRENT_SHA:0:12}"
+          EXISTING_PR=$(gh pr list --base main --head "$base" --state open --json number --jq '.[0].number // empty')
+          BRANCH_EXISTS=false
+          SAME_PROPOSAL=false
+          if [[ -n "$(git ls-remote --heads origin "refs/heads/$base")" ]]; then BRANCH_EXISTS=true; fi
+          if [[ -n "$EXISTING_PR" && "$BRANCH_EXISTS" == true ]] && git fetch --no-tags origin "refs/heads/$base:refs/remotes/origin/$base" && git show "refs/remotes/origin/$base:$xml" > "$RUNNER_TEMP/existing-xml"; then
+            if cmp -s "$xml" "$RUNNER_TEMP/existing-xml"; then SAME_PROPOSAL=true; fi
+          fi
+          export EXISTING_PR BRANCH_EXISTS SAME_PROPOSAL
+          branch=$(node scripts/xml-workflow.js branch)
+          if [[ "$branch" == skip ]]; then
+            echo "Prüf-PR #$EXISTING_PR enthält bereits denselben Vorschlag; sein Branch wird nicht überschrieben." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c "$branch"
+          git add -- "$xml"
+          git commit -m 'chore: propose hero creator rule updates'
+          git push origin "HEAD:refs/heads/$branch"
+          { head -c 45000 build/xml-sync/report.md; printf '\n\nDer vollständige Bericht liegt als Artefakt im [Workflow-Lauf](%s/%s/actions/runs/%s).\n' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID"; } > "$RUNNER_TEMP/xml-pr.md"
+          other=$(gh pr list --base main --state open --json number,headRefName --jq '[.[] | select(.headRefName | startswith("automation/xml-sync-")) | .number] | join(", ")')
+          if [[ -n "$other" ]]; then
+            printf '\nWeitere offene XML-Prüf-PRs: %s. Bitte Änderungen und möglichen Konflikt gemeinsam prüfen. Bestehende Branches wurden nicht überschrieben.\n' "$other" >> "$RUNNER_TEMP/xml-pr.md"
+          fi
+          gh pr create --base main --head "$branch" \
+            --title 'Sephrasto-Regeln mit dem Regelwerk abgleichen' \
+            --body-file "$RUNNER_TEMP/xml-pr.md"
+
+      - name: Unvollständige Prüfung melden
+        if: always() && steps.compare.outputs.exit_code != '' && steps.compare.outputs.exit_code != '0'
+        env:
+          RESULT: ${{ steps.compare.outputs.exit_code }}
+        run: |
+          echo "::error::Der XML-Abgleich ist nicht vollständig (Status $RESULT). Einzelheiten stehen im Bericht."
+          exit 1
+
+  upload:
+    name: XML nach Nextcloud hochladen
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || inputs.upload_xml == true)
+    runs-on: ubuntu-latest
+    concurrency:
+      group: heldensoftware-xml-nextcloud
+      cancel-in-progress: false
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Node.js einrichten
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: XML-Änderung feststellen
+        id: change
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          CURRENT_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          xml='integration/heldensoftware/nenneke_regeln.xml'
+          BEFORE_KNOWN=false
+          XML_CHANGED=false
+          XML_EXISTS=false
+          if git cat-file -e "$CURRENT_SHA:$xml" 2>/dev/null; then XML_EXISTS=true; fi
+          if [[ "$EVENT_NAME" == push && "$BEFORE" != 0000000000000000000000000000000000000000 ]] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            BEFORE_KNOWN=true
+            if ! git diff --quiet "$BEFORE" "$CURRENT_SHA" -- "$xml"; then XML_CHANGED=true; fi
+          fi
+          export BEFORE_KNOWN XML_CHANGED XML_EXISTS
+          upload=$(node scripts/xml-workflow.js upload)
+          echo "upload=$upload" >> "$GITHUB_OUTPUT"
+
+      - name: Versionierte XML hochladen
+        if: steps.change.outputs.upload == 'true'
+        env:
+          NEXTCLOUD_WEBDAV_URL: ${{ secrets.NEXTCLOUD_WEBDAV_URL }}
+          NEXTCLOUD_USERNAME: ${{ secrets.NEXTCLOUD_USERNAME }}
+          NEXTCLOUD_APP_PASSWORD: ${{ secrets.NEXTCLOUD_APP_PASSWORD }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          xml='integration/heldensoftware/nenneke_regeln.xml'
+          # Ein erneut gestarteter älterer Workflow darf keine alte XML veröffentlichen.
+          git fetch --no-tags origin main
+          git show "FETCH_HEAD:$xml" > "$RUNNER_TEMP/nenneke_regeln.xml" || { echo '::error::Die versionierte XML fehlt auf main.'; exit 1; }
+          test -n "$NEXTCLOUD_WEBDAV_URL" && test -n "$NEXTCLOUD_USERNAME" && test -n "$NEXTCLOUD_APP_PASSWORD" || { echo '::error::Die Nextcloud-Zugangsdaten fehlen.'; exit 1; }
+          curl --fail --silent --show-error --retry 3 --retry-all-errors \
+            --user "$NEXTCLOUD_USERNAME:$NEXTCLOUD_APP_PASSWORD" \
+            --upload-file "$RUNNER_TEMP/nenneke_regeln.xml" \
+            "${NEXTCLOUD_WEBDAV_URL%/}/nenneke_regeln.xml"
