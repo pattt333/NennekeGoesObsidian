@@ -258,9 +258,9 @@ Die ölige Flüssigkeit entzündet sich, wenn ihr Behältnis zerbricht und ist n
 
 ### Kaltes Licht
 
-Senkt die Stufe der Dunkelheit in einem Radius von 4 Schritt um 1 Stufe. Das Kalte Licht wirkt für 4 Stunden.
+Verringert in einem Radius von 4 Schritt Abzüge durch Dunkelheit für alle im beleuchteten Bereich um 1 Punkt, höchstens bis auf 0. Das Kalte Licht wirkt für 4 Stunden.
 
-**Hohe Qualität:** Senkt die Dunkelheit um 1 weitere Stufe.
+**Hohe Qualität:** Verringert die Abzüge durch Dunkelheit pro Stufe um einen weiteren Punkt, höchstens bis auf 0.
 
 **Probenschwierigkeit:** 16
 
