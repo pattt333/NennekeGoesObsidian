@@ -100,7 +100,7 @@ Hebt Gifte bis Stufe 16 auf.
 
 Im Umkreis von 2 Schritt werden unsichtbare Wesen oder unsichtbar gemachte Humanoide sichtbar. Nach 4W6 Initiativephasen verschwinden sie wieder.
 
-**Hohe Qualität:** Der Radius verdoppelt sich.
+**Hohe Qualität:** Der Radius verdoppelt sich pro Stufe. Auf GQ1/2/3/4/5 beträgt er 4/8/16/32/64 Schritt.
 
 **Probenschwierigkeit:** 16
 
