@@ -37,7 +37,7 @@ Ein einfaches Gift auf GQ0 besitzt Stufe 20, eine Dauer von 1W20 KR und eine kon
 
 Pro Hohe Qualität kann jeweils eine der folgenden Modifikationen angewandt werden:
 - Giftstufe um +4 erhöhen
-- Wirkungsdauer verdoppeln
+- Wirkungsdauer verdoppeln: Jede Anwendung verdoppelt das bereits ermittelte Ergebnis des W20; es wird kein weiterer W20 gewürfelt.
 - Einmalwirkung hinzufügen oder verstärken
 - 2W6 Energieabzug, bei Verstärkung pro Hohe Qualität +1W6
 - 2W6 Trefferpunkte, bei Verstärkung pro Hohe Qualität +1W6
@@ -70,15 +70,15 @@ Die folgende Beispieltabelle beschreibt vorhandene Gifte und Krankheiten. Gonede
 | **Angstgift (W)** | 20 | Intervalleffekt: 1 Stack Furcht | 1W20 | standard Gift |
 | **Lähmgift (W)** | 20 | Dauereffekt: Körperl. Proben -6 | 1W20 | 4HQ, 4*Wirkung verstärkt (Körperliche Proben) |
 | **Bannstaub (E)** | 28 | 2W6 AsP Abzug | 1W20 | 2HQ, 2*Stufe erhöht |
-| **Feuerzunge (E)** | 20 | 1 Stack Gift, geistige und übernatürliche Proben -2 | 2W20 | HQ3, 2*Zuästliche Wirkung (2HQ), Zusätzliche Dauer (1HQ) |
-| **Goldleim (K)** | 20 | 1 Stack Gift | 3W20 | HQ 2, 2*Zusätzliche Dauer |
-| **Gonede (W)** | 24 | 1 Stack Gift,Würgen: alle Proben -2 | 4W20 | 7HQ, 1*Stufe erhöht (1HQ), 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 2*Zusätzliche Dauer (2HQ) |
+| **Feuerzunge (E)** | 20 | 1 Stack Gift, geistige und übernatürliche Proben -2 | 2 × 1W20 | HQ3, 2*Zuästliche Wirkung (2HQ), Zusätzliche Dauer (1HQ) |
+| **Goldleim (K)** | 20 | 1 Stack Gift | 4 × 1W20 | HQ 2, 2*Zusätzliche Dauer |
+| **Gonede (W)** | 24 | 1 Stack Gift,Würgen: alle Proben -2 | 4 × 1W20 | 7HQ, 1*Stufe erhöht (1HQ), 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 2*Zusätzliche Dauer (2HQ) |
 | **Höhlenspinne (W)** | 20 | Lähmung: Körperl. Proben -1, kumulativ | 1W20 | standard Gift |
-| **Kukris (E, W)** | 24 | 1 Stack Gift,Krämpfe: Alle Proben -2 | 32W20 | 9HQ, 1*Stufe erhöht (1HQ), 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 5*Zusätzliche Dauer (5HQ) |
+| **Kukris (E, W)** | 24 | 1 Stack Gift,Krämpfe: Alle Proben -2 | 32 × 1W20 | 9HQ, 1*Stufe erhöht (1HQ), 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 5*Zusätzliche Dauer (5HQ) |
 | **Maraskangift (W)** | 20 | Einmalwirkung: 2W6 SP | 1W20 | standard Gift |
-| **Purpurblitz (E)** | 28 | 1 Stack Gift | 4W20 | 4HQ, 2*Stufe erhöht (2HQ), 2*Zusätzliche Dauer (2HQ) |
-| **Schlachtfeldfieber (K, W)** | 24 | 1 Stack Krankheit, alle Proben -8 | 2W20 | 23HQ, 1*Stufe erhöht (1HQ), 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 18*Wirkung verstärkt (18HQ, 6HQ körperlich, 6HQ geistig, 6HQ übernatürlich), 1*Zusätzliche Dauer (1HQ) |
-| **Wundfieber (W)** | 20 | 1 Stack Krankheit, Entkräftung: Proben -2 | 2W20 | 4HQ, 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 1*Zusätzliche Dauer (1HQ) |
+| **Purpurblitz (E)** | 28 | 1 Stack Gift | 4 × 1W20 | 4HQ, 2*Stufe erhöht (2HQ), 2*Zusätzliche Dauer (2HQ) |
+| **Schlachtfeldfieber (K, W)** | 24 | 1 Stack Krankheit, alle Proben -8 | 2 × 1W20 | 23HQ, 1*Stufe erhöht (1HQ), 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 18*Wirkung verstärkt (18HQ, 6HQ körperlich, 6HQ geistig, 6HQ übernatürlich), 1*Zusätzliche Dauer (1HQ) |
+| **Wundfieber (W)** | 20 | 1 Stack Krankheit, Entkräftung: Proben -2 | 2 × 1W20 | 4HQ, 3*Zusätzliche Wirkung (3HQ, körperlich, geistig, übernatürlich), 1*Zusätzliche Dauer (1HQ) |
 
 ### Tränke und Tinkturen
 
