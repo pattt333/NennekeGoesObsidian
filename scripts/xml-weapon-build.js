@@ -7,6 +7,16 @@ const normalize = value => value.normalize('NFC').trim().toLocaleLowerCase('de')
 const rangedSkills = new Set(['Schusswaffen', 'Feuerwaffen', 'Wurfwaffen']);
 const meleeSkills = new Set(['Handgemenge', 'Hiebwaffen', 'Klingenwaffen', 'Stangenwaffen', 'Fortbewegungsmittel']);
 
+function weaponBaseName(profile) {
+  let name = normalize(profile.name);
+  const suffixes = ['Wurfwaffe', 'Fernkampf', profile.talent, talentFor(profile)];
+  for (const suffix of suffixes) {
+    const ending = ' (' + normalize(suffix) + ')';
+    if (name.endsWith(ending)) return name.slice(0, -ending.length);
+  }
+  return name;
+}
+
 function talentFor(profile) {
   switch (profile.talent) {
     case 'Dolche': return 'Handgemengewaffen';
@@ -69,10 +79,17 @@ function buildWeapons(entries, snapshot) {
   }
   for (const weapon of weapons) {
     if (!weapon.text.includes('Fernkampfoption')) continue;
-    const target = weapons.find(other => other.fields.fk === '1' &&
-      normalize(other.profile.name).replace(/ \(wurfwaffe\)$/u, '') === normalize(weapon.profile.name));
-    if (target) weapon.text = weapon.text.replace(/Fernkampfoption(?=,|$)/u, 'Fernkampfoption(' + target.fields.name + ')');
-    else issues.push(weapon.fields.name + ': Fernkampfoption ohne Ziel im Sheet');
+    if (weapon.fields.fk === '1') {
+      issues.push(weapon.fields.name + ': Fernkampfoption bei Fernkampfprofil unverändert');
+      continue;
+    }
+    const targets = weapons.filter(other => other !== weapon && other.fields.fk === '1' &&
+      weaponBaseName(other.profile) === weaponBaseName(weapon.profile));
+    if (targets.length === 1) {
+      weapon.text = weapon.text.replace(/Fernkampfoption(?=,|$)/u, 'Fernkampfoption(' + targets[0].fields.name + ')');
+    } else {
+      issues.push(weapon.fields.name + (targets.length ? ': Mehrdeutiges Fernkampfziel im Sheet' : ': Fernkampfoption ohne Ziel im Sheet'));
+    }
   }
   for (const entry of existing) {
     if (!excluded.some(profile => normalize(profile.name) === normalize(entry.name))) continue;

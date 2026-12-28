@@ -1,4 +1,8 @@
-## ADDED Requirements
+## Purpose
+
+Waffenprofile aus dem geprüften Google-Sheet-Stand nachvollziehbar mit der versionierten Heldensoftware-XML synchronisieren.
+
+## Requirements
 
 ### Requirement: Geprüfter Sheet-Stand für XML-Waffen
 
@@ -61,8 +65,8 @@ Der Abgleich SHALL Waffen anhand nachvollziehbarer Identität und gegebenenfalls
 #### Scenario: Mehrdeutiges Profil
 
 - **WHEN** ein Sheet-Profil oder XML-Eintrag nicht eindeutig zugeordnet werden kann
-- **THEN** bleibt die betroffene Waffe unverändert und die Unklarheit erscheint im Prüfbericht
-- **AND** eindeutig zugeordnete andere Waffen können geprüft werden
+- **THEN** bleibt der XML-Waffenbestand unverändert und die Unklarheit erscheint im Prüfbericht
+- **AND** werden andere Regeltypen weiterhin geprüft
 
 #### Scenario: Snapshot fehlt oder ist unbrauchbar
 

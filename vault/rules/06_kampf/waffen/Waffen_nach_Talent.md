@@ -186,6 +186,7 @@ tags:
 | **Borndorn (Wurfwaffe) (K12)** | 1W6+4 | 4 | 0/0 | 10 | Leicht(2), Messerstecherei |
 | **Schneidzahn (K12)** | 2W6+2 | 8 | 0/0 | 8 | Messerstecherei |
 | **Granatapfel (K14)** | 3W6+2 | 8 | 0/0 | 10 | Hylailer Feuer |
+| **Palmviper (Kurze Wurfwaffen) (K12)** | 2W6+0 | 4 | 0/0 | 10 | Umklammern −4, Phalanx, Fernkampfoption, Unberechenbar |
 
 <a id="talent-0c9b83e05f8cc99f"></a>
 

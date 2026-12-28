@@ -18,3 +18,25 @@ test('Fehlerhafte Fertigkeiten und unvollständige Quellen verhindern den Austau
   }
   assert.throws(() => buildWeapons([], {...snapshot, skipped:[{row:4,name:'X',reason:'Fehler'}]}), /Unvollständig/);
 });
+
+const palm = {...profile, name:'Palmviper', talent:'Einhandhiebwaffen', skill:'Hiebwaffen',
+  tp:'2W6+0', wm:'0/0', eigenschaften:'Umklammern −4; Phalanx; Fernkampfoption; Unberechenbar;'};
+const palmRanged = {...profile, row:4, name:'Palmviper', eigenschaften:'Unberechenbar; Umklammern −4;'};
+test('Palmviper verknüpft die eindeutige Fernkampfvariante mit ihrem XML-Namen', () => {
+  for (const suffix of ['', ' (Wurfwaffe)', ' (Fernkampf)', ' (Kurze Wurfwaffen)']) {
+    const result = buildWeapons([], {version:1, weapons:[palm, {...palmRanged, name:'Palmviper' + suffix}], skipped:[]});
+    assert.deepEqual(result.issues, []);
+    assert.ok(result.weapons[0].text.includes('Fernkampfoption(' + result.weapons[1].fields.name + ')'));
+  }
+});
+
+test('Fernkampfoption verlinkt sich nicht selbst und meldet fehlende oder doppelte Ziele', () => {
+  const alone = buildWeapons([], {version:1, weapons:[palm], skipped:[]});
+  assert.match(alone.issues[0], /ohne Ziel/);
+  const both = buildWeapons([], {version:1, weapons:[palm,
+    {...palmRanged, name:'Palmviper (Wurfwaffe)'},
+    {...palmRanged, row:5, name:'Palmviper (Fernkampf)', eigenschaften:'Fernkampfoption;'}], skipped:[]});
+  assert.match(both.issues[0], /Mehrdeutiges/);
+  assert.match(both.issues[1], /unverändert/);
+  assert.equal(both.weapons[2].text, 'Fernkampfoption');
+});
