@@ -464,7 +464,7 @@ function selfTest() {
   if (weaponFilter.error) throw new Error(`Could not run weapon table filter test: ${weaponFilter.error.message}`);
   if (weaponFilter.status !== 0) throw new Error(weaponFilter.stderr || "Weapon table filter test failed.");
   assert.match(weaponFilter.stdout, /columns: \(22%, 6%, 10%, 6%, 8%, 8%, 40%\)/);
-  assert.match(weaponFilter.stdout, /#show figure\.where\(kind: table\): it => block\(width: 100%, breakable: true, inset: \(left: -1\.175cm, right: -1\.175cm\)\)/);
+  assert.match(weaponFilter.stdout, /#show figure\.where\(kind: table\): it => block\(width: 100%, breakable: true, above: 2em, below: 1\.2em, inset: \(left: -1\.175cm, right: -1\.175cm\)\)/);
   assert.match(weaponFilter.stdout, /paper: "a4"/);
   assert.match(weaponFilter.stdout, /x: 1\.25in/);
   assert.match(weaponFilter.stdout, /\[A\],\s+#link\("b"\)\[B\]/);

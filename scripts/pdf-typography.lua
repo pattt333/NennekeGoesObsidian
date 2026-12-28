@@ -7,7 +7,7 @@ function Pandoc(document)
 #show list: set block(above: 0.45em, below: 0.65em)
 #show table: set table(stroke: 0.5pt + luma(150))
 #show table.cell: set par(justify: false)
-#show figure.where(kind: table): it => block(width: 100%, breakable: true, inset: (left: -1.175cm, right: -1.175cm))[
+#show figure.where(kind: table): it => block(width: 100%, breakable: true, above: 2em, below: 1.2em, inset: (left: -1.175cm, right: -1.175cm))[
   #set block(breakable: true)
   #it
 ]
