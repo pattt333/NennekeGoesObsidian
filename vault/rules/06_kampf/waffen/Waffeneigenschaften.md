@@ -112,4 +112,4 @@ Die Waffe verursacht auch bei einer 2 einen Patzer.
 
 ---
 
-**Regelbuchnavigation:** ↑ [Waffen](Waffen.md) · [Hiebwaffen](Hiebwaffen.md) →
+**Regelbuchnavigation:** ↑ [Waffen](Waffen.md) · [Waffen nach Talent](Waffen_nach_Talent.md) →

@@ -79,6 +79,18 @@ test('normalization preserves collisions and never matches another type', () => 
   assert.deepEqual(findCandidates(local, 'Talent', 'Probe'), []);
 });
 
+test('Talenttabellen übernehmen ihre Überschrift als Waffenkategorie', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'nenneke-talent-map-'));
+  try {
+    const folder = path.join(dir, 'vault', 'rules', '06_kampf', 'waffen');
+    fs.mkdirSync(folder, {recursive:true});
+    const header = '| **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |\n| --- | --- | --- | --- | --- | --- |\n';
+    fs.writeFileSync(path.join(folder, 'Waffen_nach_Talent.md'), '---\nid: rule.test\n---\n\n## Waffen nach Talent\n\n### Bögen\n\n' + header + '| **Bogen (K10)** | 2W6 | 4 | 0/0 | 10 | Leicht |\n\n### Armbrüste\n\n' + header + '| **Armbrust** | 2W6 | 5 | 0/0 | 9 | |\n\n### Unbewaffnet\n\n' + header + '| **Faust (K2,5)** | 1W6 | 0 | 0/0 | 5 | |\n');
+    const found = extractVaultRules(dir).filter(x => x.type === 'Waffe');
+    assert.deepEqual(found.map(x => [x.name, x.fields.kategorie, x.fields.k]), [['Bogen', 'Bögen', 10], ['Armbrust', 'Armbrüste', null], ['Faust', 'Unbewaffnet', 2.5]]);
+  } finally { fs.rmSync(dir, {recursive:true, force:true}); }
+});
+
 test('supernatural individual notes are available as candidates', () => {
   const spell = one('Talent', 'Serpentialis Schlangenleib');
   assert.equal(spell.fields.supernatural, true);

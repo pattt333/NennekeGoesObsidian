@@ -1,0 +1,37 @@
+{
+  "groups": [
+    "Alchymie + freie Fertigkeiten wie Sappeur etc.",
+    "Alle Nahkampftalente",
+    "Alle Schusswaffentalente + Wurfspeere + Schleudern",
+    "Armbrüste",
+    "Blasrohre",
+    "Bögen",
+    "Diskusse",
+    "Dolche",
+    "Einhandhiebwaffen",
+    "Einhandklingenwaffen",
+    "Handgemengewaffen",
+    "Kurze Wurfwaffen",
+    "Kurzfeuerwaffen",
+    "Langfeuerwaffen",
+    "Lanzenreiten",
+    "Mechanik + Armbrüste + freie Fertigkeiten wie Sappeur etc.",
+    "Passender defensiv einsetzbarer Zauber",
+    "Passender offensiv einsetzbarer Zauber",
+    "Schilde",
+    "Schleudern",
+    "Stangenwaffen",
+    "Tiere",
+    "Wurfspeere",
+    "Zweihandhiebwaffen",
+    "Zweihandklingenwaffen"
+  ],
+  "weapons": 176,
+  "skipped": [
+    {
+      "row": 149,
+      "name": "Jagdhund",
+      "reason": "Name innerhalb der Talentgruppe doppelt"
+    }
+  ]
+}

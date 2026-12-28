@@ -129,18 +129,23 @@ function extractBenefits(doc) {
 function extractWeapons(doc) {
   const out = [];
   let category = '';
+  const talentTables = doc.source.endsWith('/Waffen_nach_Talent.md');
   doc.lines.forEach((line, index) => {
+    if (talentTables) {
+      const heading = /^#{2,6}\s+(.+?)\s*$/u.exec(line);
+      if (heading) category = markdownText(heading[1]);
+    }
     if (!/^\s*\|/u.test(line)) return;
     const cells = line.split('|').slice(1, -1).map(s => s.trim());
     if (cells.length < 6) return;
     const first = /^\*\*(.*?)\*\*$/u.exec(cells[0]);
     if (!first) return;
-    const weapon = /^(.*?)\s*\(K(\d+)\)$/u.exec(first[1]);
+    const weapon = /^(.*?)\s*\(K(\d+(?:[,.]\d+)?)\)$/u.exec(first[1]);
     if (cells.slice(1).every(v => !v)) { category = first[1]; return; }
     if (/^Waffenname$/iu.test(first[1])) return;
     const name = weapon ? weapon[1] : first[1];
     out.push(entry(doc, 'Waffe', name, null, index + 1, line, {
-      k: weapon ? Number(weapon[2]) : null, kategorie: category, tp: cells[1], rw: cells[2],
+      k: weapon ? Number(weapon[2].replace(',', '.')) : null, kategorie: category, tp: cells[1], rw: cells[2],
       wm: cells[3], haerte: cells[4], eigenschaften: markdownText(cells[5])
     }));
   });

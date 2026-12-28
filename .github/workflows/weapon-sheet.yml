@@ -1,0 +1,32 @@
+name: Waffentabellen prüfen
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * 1'
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: weapon-sheet-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.WEAPON_SYNC_GITHUB_TOKEN || github.token }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Gegenstände A–I einlesen
+        env:
+          GOOGLE_SHEETS_API_KEY: ${{ secrets.GOOGLE_SHEETS_API_KEY }}
+        run: |
+          mkdir -p integration/weapon-sheet
+          node scripts/sheet-weapon-sync.js --output vault/rules/06_kampf/waffen/Waffen_nach_Talent.md --report integration/weapon-sheet/sync-report.json
+      - name: Prüf-PR erstellen
+        env:
+          GH_TOKEN: ${{ secrets.WEAPON_SYNC_GITHUB_TOKEN || github.token }}
+        run: node scripts/weapon-sheet-review.js

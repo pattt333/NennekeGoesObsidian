@@ -2,7 +2,7 @@
 
 ## Grundsatz
 
-Die Markdown-Dateien in vault/ sind die alleinige Quelle des Regelbuchs. Bearbeite Regeln direkt dort; die frühere LaTeX-Archiv- und Konvertierungskette wird nicht mehr verwendet. Git bewahrt ältere Stände nachvollziehbar auf.
+Die Markdown-Dateien in vault/ sind die Quelle für den Regelbuch-Build. Regeln werden grundsätzlich dort bearbeitet; die Waffentabellen werden aus dem Google Sheet erzeugt und nach Prüfung eingecheckt. Einrichtung und Ablauf stehen in [Waffentabellen aus Google Sheets](WEAPON_SHEET.md). Git bewahrt ältere Stände nachvollziehbar auf.
 
 ## Eine Regelnotiz anlegen
 
