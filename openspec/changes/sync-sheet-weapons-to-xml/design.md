@@ -1,0 +1,35 @@
+## Context
+
+Der Sheet-Sync erzeugt versioniertes Markdown aus `Gegenstände!A:I`; das PDF verwendet den geprüften Stand. Der XML-Abgleich liest derzeit Waffen aus Markdown und vergleicht nur einige ihrer Werte. Im bestehenden XML stehen Waffeneigenschaften im Text des `<Waffe>`-Elements. Spalte BY enthält allgemeine Beschreibungen und ist für diesen Change nicht relevant.
+
+## Goals / Non-Goals
+
+**Ziele:** Ein gemeinsamer geprüfter Sheet-Stand für PDF und XML-Waffen, deterministische Änderungsvorschläge für zuordenbare Eigenschaften und unterstützte Waffenwerte, unveränderte Prüfung und Veröffentlichung über PR und Nextcloud.
+
+**Nicht Ziele:** Spalte BY lesen, XML-Kompatibilität grundsätzlich untersuchen, eine neue Datenbank entwerfen, andere Regeltypen umstellen oder KI für die Übernahme der Waffeneigenschaften einsetzen.
+
+## Decisions
+
+1. **Geprüfter Snapshot:** Derselbe lesende Abruf A–I erzeugt Markdown und strukturierte, versionierte XML-Abgleichsdaten. Beides liegt im selben Waffen-Prüf-PR, damit nach dessen Merge der XML-Workflow denselben Stand verwendet. Ein Live-Abruf im XML-Workflow könnte dagegen einen anderen, ungeprüften Stand liefern. Einzelfehler bleiben im Sheet-PR sichtbar; bei Gesamtfehler bleiben vorhandene Daten erhalten.
+2. **Identität:** Talentgruppe und Name einschließlich vom Nutzer gepflegter Varianten werden gemeinsam ausgewertet; XML-Felder wie `talent` und `fk` sowie explizite, versionierte Zuordnungen helfen bei abweichenden Bezeichnungen. Der Nutzer stellt die Eindeutigkeit im Sheet sicher. Eine Prüfung auf fehlende oder mehrfach passende Zuordnungen schützt trotzdem vor unbeabsichtigter Überschreibung; keine Auswahl anhand der Zeilennummer. Umbenennungen oder neue beziehungsweise entfernte Waffen ohne sichere Zuordnung werden im Bericht zur Prüfung aufgeführt, nicht stillschweigend neu angelegt oder gelöscht.
+3. **Waffenwerte und Eigenschaften:** Für eindeutig passende bestehende Waffen werden sicher übersetzbare Werte aus A–I mit ihren entsprechenden vorhandenen XML-Attributen verglichen. Spalte I liefert den Elementtext der Waffe im bisherigen Eigenschaftenformat. Formatierung und XML-Sonderzeichen müssen korrekt behandelt werden; eine eindeutige leere Eigenschaftenzelle kann vorhandene Eigenschaften entfernen. Nicht übersetzbare Werte oder uneindeutige Inhalte werden gesondert gemeldet. Keine beliebigen XML-Attribute, Skripte oder nicht vom Sheet abgedeckte Daten ändern.
+4. **Prüfung und Auslieferung:** Sheet-Sync erzeugt wie bisher einen Prüf-PR; nach dessen Merge erstellt der bestehende XML-Workflow bei Änderungen einen separaten XML-Prüf-PR. Ein Merge der XML nach `main` löst den bestehenden Nextcloud-Upload aus. Eigenschaften aus Spalte I werden deterministisch behandelt; DeepSeek bleibt für die übrigen bestehenden Regelvergleiche verfügbar und soll Waffentexte nicht zusätzlich umschreiben. Keine direkten Bot-Commits auf `main`.
+5. **Ausfall und Trennung:** Der XML-Abgleich verwendet den letzten freigegebenen Snapshot und kann ohne Sheet-Netzzugriff laufen. Fehlende oder beschädigte Snapshots werden ausdrücklich als offen gemeldet; sie dürfen nicht zu leeren Waffentexten oder Löschungen führen. Andere Regeltypen und bestehende manuelle XML-Daten bleiben erhalten.
+
+## Risks / Trade-offs
+
+- Ein Sheet-Wert lässt sich nicht direkt als XML-Wert darstellen → im Bericht mit Quelle und Grund aufführen und bisheriges Feld erhalten.
+- Varianten oder Namen passen nicht eindeutig → explizite Zuordnung prüfen lassen; keine automatische Auswahl.
+- Ein Snapshot kann unvollständig sein → ausgelassene Zeilen im Sheet-Prüf-PR und XML-Bericht sichtbar machen; keine unbemerkten Löschungen.
+
+## Migration Plan
+
+Den Snapshot im Sheet-Sync ergänzen und mit repräsentativen Sheet-Daten erzeugen. Danach den XML-Abgleich auf diesen Stand umstellen, Abweichungen prüfen und den bestehenden PR-/Upload-Weg beibehalten. Bei Rücknahme per Git die betroffenen Workflow- und Datenänderungen zurücksetzen; das zuletzt gemergte XML bleibt verfügbar.
+
+## Content and Link Impact
+
+Keine Vault-Dateien, Wikilinks, Navigation oder PDF-Reihenfolge werden geändert; daher sind keine Weiterleitungen nötig.
+
+## Validation Strategy
+
+Deterministische Snapshot-Erzeugung, gültige und leere Eigenschaften, XML-Escaping, numerische und nicht übersetzbare Werte, Varianten, Mehrdeutigkeiten, fehlende Daten und unveränderte andere XML-Typen mit gezielten Tests prüfen. Den bestehenden XML-Testlauf und die PR-/Upload-Entscheidungslogik lokal prüfen; OpenSpec strikt validieren. PDF-Build wie vereinbart nach Merge auf `main`.
