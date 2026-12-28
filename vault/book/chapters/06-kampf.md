@@ -10,7 +10,4 @@
 ![[../../rules/06_kampf/kampfmanover/Fernkampf_Basismanover.md]]
 ![[../../rules/06_kampf/kampfmanover/Fernkampf_Spezialmanover.md]]
 ![[../../rules/06_kampf/waffen/Waffen.md]]
-![[../../rules/06_kampf/waffen/Waffeneigenschaften.md]]
-![[../../rules/06_kampf/waffen/Tiere.md]]
-![[../../rules/06_kampf/waffen/Grosse_Waffen.md]]
 ![[../../rules/06_kampf/waffen/Waffen_nach_Talent.md]]

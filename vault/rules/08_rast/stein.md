@@ -33,7 +33,7 @@ Du fertigst 10 Pfeil- oder Bolzenspitzen.
 
 **Probenschwierigkeit:** 12
 
-**Modifikationen:** [Spezielles Geschoss (–4)](../06_kampf/waffen/Schusswaffen.md#subsec-schusswaffen)
+**Modifikationen:** [Spezielles Geschoss (–4)](../06_kampf/waffen/Waffen_nach_Talent.md)
 
 **Werkstattstufe:** 1
 

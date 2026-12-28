@@ -14,7 +14,7 @@ tags:
 | **Attribut 4** |  |
 | **20EP** | **Niederwerfen** Erlaubt das Manöver [Niederwerfen](../../06_kampf/kampfmanover/Nahkmapfspezialmanover.md#subsubsec-niederwerfen). |
 | **Attribut 6** |  |
-| **40EP** | **Waffenloser Kampf** Unbewaffnete Angriffe erhalten die Waffeneigenschaften [Kopflastig](../../06_kampf/waffen/Waffeneigenschaften.md#wf-kopflastig) und [Wendig](../../06_kampf/waffen/Waffeneigenschaften.md#wf-wendig) und verlieren die Eigenschaft [Zerbrechlich](../../06_kampf/waffen/Waffeneigenschaften.md#wf-zerbrechlich). |
+| **40EP** | **Waffenloser Kampf** Unbewaffnete Angriffe erhalten die Waffeneigenschaften [Kopflastig](../../06_kampf/waffen/Waffen.md#wf-kopflastig) und [Wendig](../../06_kampf/waffen/Waffen.md#wf-wendig) und verlieren die Eigenschaft [Zerbrechlich](../../06_kampf/waffen/Waffen.md#wf-zerbrechlich). |
 | **Attribut 8** |  |
 | **60EP** | **Hammerschlag** Erlaubt das Manöver [Hammerschlag](../../06_kampf/kampfmanover/Nahkmapfspezialmanover.md#subsubsec-hammerschlag). |
 | **Attribut 10** |  |
