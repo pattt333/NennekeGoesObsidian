@@ -25,7 +25,7 @@ jobs:
           GOOGLE_SHEETS_API_KEY: ${{ secrets.GOOGLE_SHEETS_API_KEY }}
         run: |
           mkdir -p integration/weapon-sheet
-          node scripts/sheet-weapon-sync.js --output vault/rules/06_kampf/waffen/Waffen_nach_Talent.md --report integration/weapon-sheet/sync-report.json
+          node scripts/sheet-weapon-sync.js --output vault/rules/06_kampf/waffen/Waffen_nach_Talent.md --report integration/weapon-sheet/sync-report.json --snapshot integration/weapon-sheet/weapons.json
       - name: Prüf-PR erstellen
         env:
           GH_TOKEN: ${{ secrets.WEAPON_SYNC_GITHUB_TOKEN || github.token }}

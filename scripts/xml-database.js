@@ -34,8 +34,8 @@ function decodeEntities(value) {
 function escapeXml(value, attribute = false) {
   if (typeof value !== 'string') throw new TypeError('XML-Wert muss eine Zeichenkette sein');
   validCharacters(value);
-  return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-    .replace(attribute ? /"/g : /$^/, '&quot;');
+  const escaped = value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  return attribute ? escaped.replace(/"/g, '&quot;') : escaped;
 }
 
 function scanEnd(xml, from, doctype = false) {

@@ -22,10 +22,10 @@ tags:
 
 | **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- |
-| **Ungeübte Crew (K8)** | 2W6+0 | kurz | 0/0 | 10 | Zerbrechlich |
-| **Erfahrene Crew (K10)** | 2W6+2 | kurz | 0/0 | 10 | Zerbrechlich |
-| **Abgehärtete Piraten (K12)** | 2W6+3 | kurz | 2/0 | 10 | Zerbrechlich, Unberechenbar, Wendig |
-| **Schwere Seesöldner (K12)** | 2W6+2 | kurz | 0/4 | 10 | Zerbrechlich, Schwer(4) |
+| **Ungeübte Crew (K8)** | 2W6+0 | 0 | 0/0 | 10 | Zerbrechlich |
+| **Erfahrene Crew (K10)** | 2W6+2 | 0 | 0/0 | 10 | Zerbrechlich |
+| **Abgehärtete Piraten (K12)** | 2W6+3 | 0 | 2/0 | 10 | Zerbrechlich, Unberechenbar, Wendig |
+| **Schwere Seesöldner (K12)** | 2W6+2 | 0 | 0/4 | 10 | Zerbrechlich, Schwer(4) |
 
 <a id="talent-19ba4a19a2181c81"></a>
 
@@ -94,18 +94,18 @@ tags:
 
 | **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- |
-| **Improvisierter Dolch (K0)** | 1W6+3 | kurz | -4/-4 | 7 | Improvisiert, Leicht(1), Messerstecherei, Zerbrechlich |
-| **Bock (Parierwaffe) (K6)** | 1W6+2 | kurz | 0/0 | 11 | Parierwaffe, Stumpf |
-| **Buckler (Parierwaffe) (K6)** | 1W6+2 | kurz | 0/0 | 11 | Parierwaffe, Stumpf |
-| **Mengbilar (K6)** | 1W6+1 | kurz | 0/0 | 5 | Waffengifte: Giftstufe +4, Dauer +1 Intervall, Zerbrechlich |
-| **Basiliskenzunge (K8)** | 2W6+0 | kurz | 0/0 | 7 |  |
-| **Dolch (K8)** | 1W6+2 | kurz | 0/0 | 9 | Messerstecherei |
-| **Drachenzahn (K10)** | 1W6+3 | kurz | 0/0 | 11 | Leicht(1), Messerstecherei |
-| **Hakendolch (K10)** | 1W6+3 | kurz | 0/2 | 12 | Binden -1, Parierwaffe, Stumpf |
-| **Langdolch (K10)** | 1W6+3 | kurz | 0/0 | 10 | Parierwaffe, Messerstecherei, Wendig |
-| **Linkhand (K10)** | 1W6+2 | kurz | 0/2 | 10 | Parierwaffe, Messerstecherei |
-| **Borndorn (als Dolch) (K12)** | 1W6+4 | kurz | 0/0 | 10 | Leicht(2), Messerstecherei |
-| **Scheibendolch (K12)** | 1W6+3 | kurz | 0/0 | 9 | Leicht(2), Rüstungsbrechend, Messerstecherei |
+| **Improvisierter Dolch (K0)** | 1W6+3 | 0 | -4/-4 | 7 | Improvisiert, Leicht(1), Messerstecherei, Zerbrechlich |
+| **Bock (Parierwaffe) (K6)** | 1W6+2 | 0 | 0/0 | 11 | Parierwaffe, Stumpf |
+| **Buckler (Parierwaffe) (K6)** | 1W6+2 | 0 | 0/0 | 11 | Parierwaffe, Stumpf |
+| **Mengbilar (K6)** | 1W6+1 | 0 | 0/0 | 5 | Waffengifte: Giftstufe +4, Dauer +1 Intervall, Zerbrechlich |
+| **Basiliskenzunge (K8)** | 2W6+0 | 0 | 0/0 | 7 |  |
+| **Dolch (K8)** | 1W6+2 | 0 | 0/0 | 9 | Messerstecherei |
+| **Drachenzahn (K10)** | 1W6+3 | 0 | 0/0 | 11 | Leicht(1), Messerstecherei |
+| **Hakendolch (K10)** | 1W6+3 | 0 | 0/2 | 12 | Binden -1, Parierwaffe, Stumpf |
+| **Langdolch (K10)** | 1W6+3 | 0 | 0/0 | 10 | Parierwaffe, Messerstecherei, Wendig |
+| **Linkhand (K10)** | 1W6+2 | 0 | 0/2 | 10 | Parierwaffe, Messerstecherei |
+| **Borndorn (als Dolch) (K12)** | 1W6+4 | 0 | 0/0 | 10 | Leicht(2), Messerstecherei |
+| **Scheibendolch (K12)** | 1W6+3 | 0 | 0/0 | 9 | Leicht(2), Rüstungsbrechend, Messerstecherei |
 
 <a id="talent-d51ee0b6cc16be8d"></a>
 
@@ -113,21 +113,21 @@ tags:
 
 | **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- |
-| **Keule (K0)** | 2W6+0 | mittel | -4/-4 | 8 | Kopflastig, Stumpf, Zerbrechlich |
-| **Haumesser (K8)** | 2W6+1 | mittel | -1/0 | 9 |  |
-| **Magierstab kurz (K9)** | 1W6+1 | kurz | 0/0 | 10 | Leicht(2), Stumpf, Unzerstörbar |
-| **Lindwurmschläger (K10)** | 2W6+2 | mittel | 0/0 | 10 |  |
-| **Morgenstern (K10)** | 3W6+0 | mittel | 0/-1 | 9 | Kopflastig, Schwer(2), Unberechenbar |
-| **Ogerschelle (K10)** | 3W6+1 | mittel | 0/-1 | 8 | Kopflastig, Schwer(4), Unberechenbar |
-| **Skraja (K10)** | 2W6+1 | kurz | 0/0 | 10 | Rüstungsbrechend |
-| **Sonnenzepter (K10)** | 2W6+0 | mittel | 0/0 | 10 | Kopflastig |
-| **Streitaxt (K10)** | 2W6+1 | mittel | 0/0 | 8 | Kopflastig, Schwer(2) |
-| **Streitkolben (K10)** | 2W6+0 | mittel | 0/0 | 8 | Kopflastig, Rüstungsbrechend, Schwer(2), Stumpf |
-| **Brabakbengel (K12)** | 2W6+1 | mittel | 0/0 | 8 | Kopflastig, Rüstungsbrechend |
+| **Keule (K0)** | 2W6+0 | 1 | -4/-4 | 8 | Kopflastig, Stumpf, Zerbrechlich |
+| **Haumesser (K8)** | 2W6+1 | 1 | -1/0 | 9 |  |
+| **Magierstab kurz (K9)** | 1W6+1 | 0 | 0/0 | 10 | Leicht(2), Stumpf, Unzerstörbar |
+| **Lindwurmschläger (K10)** | 2W6+2 | 1 | 0/0 | 10 |  |
+| **Morgenstern (K10)** | 3W6+0 | 1 | 0/-1 | 9 | Kopflastig, Schwer(2), Unberechenbar |
+| **Ogerschelle (K10)** | 3W6+1 | 1 | 0/-1 | 8 | Kopflastig, Schwer(4), Unberechenbar |
+| **Skraja (K10)** | 2W6+1 | 0 | 0/0 | 10 | Rüstungsbrechend |
+| **Sonnenzepter (K10)** | 2W6+0 | 1 | 0/0 | 10 | Kopflastig |
+| **Streitaxt (K10)** | 2W6+1 | 1 | 0/0 | 8 | Kopflastig, Schwer(2) |
+| **Streitkolben (K10)** | 2W6+0 | 1 | 0/0 | 8 | Kopflastig, Rüstungsbrechend, Schwer(2), Stumpf |
+| **Brabakbengel (K12)** | 2W6+1 | 1 | 0/0 | 8 | Kopflastig, Rüstungsbrechend |
 | **Palmviper (K12)** | 2W6+0 | 4 | 0/0 | 10 | Umklammern −4, Phalanx, Fernkampfoption, Unberechenbar |
-| **Rabenschnabel (K12)** | 2W6+3 | mittel | 0/0 | 9 | Rüstungsbrechend |
-| **Ochsenherde (K13)** | 5W6+0 | mittel | -2/-2 | 8 | Einschüchternd(2), Kopflastig, Schwer(8), Unberechenbar |
-| **Axtpistole (K12)** | 2W6+1 | kurz | 0/-2 | 10 | Fernkampfoption, Rüstungsbrechend, Messerstecherei |
+| **Rabenschnabel (K12)** | 2W6+3 | 1 | 0/0 | 9 | Rüstungsbrechend |
+| **Ochsenherde (K13)** | 5W6+0 | 1 | -2/-2 | 8 | Einschüchternd(2), Kopflastig, Schwer(8), Unberechenbar |
+| **Axtpistole (K12)** | 2W6+1 | 0 | 0/-2 | 10 | Fernkampfoption, Rüstungsbrechend, Messerstecherei |
 
 <a id="talent-8e2ec6e7ae0abf9c"></a>
 
@@ -135,22 +135,22 @@ tags:
 
 | **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- |
-| **Improvisierte Einhandklingenwaffe (K0)** | 2W6+1 | mittel | -3/-4 | 10 | Zerbrechlich |
-| **Turnierschwert (K6)** | 2W6+-2 | mittel | 0/0 | 7 | Stumpf |
-| **Amazonensäbel (K10)** | 2W6+1 | mittel | 0/0 | 10 | Wendig |
-| **Barbarenschwert (K10)** | 3W6+0 | mittel | -1/-1 | 8 | Kopflastig, Schwer(4) |
-| **Breitschwert (K10)** | 2W6+1 | mittel | 0/-1 | 11 | Kopflastig |
-| **Entermesser (K10)** | 2W6+0 | mittel | 0/0 | 10 | Leicht(2) |
-| **Khunchomer (K12)** | 2W6+1 | mittel | 1/0 | 9 | Kopflastig |
-| **Kurzschwert (K10)** | 1W6+3 | kurz | 0/0 | 10 | Messerstecherei, Wendig |
-| **Säbel (K10)** | 2W6+1 | mittel | 0/0 | 10 | Leicht(1) |
-| **Schwert (Standard aller Waffen) (K10)** | 2W6+2 | mittel | 0/0 | 10 |  |
-| **Degen (K12)** | 2W6+0 | mittel | 2/0 | 6 | Leicht(1), Wendig |
-| **Nachtwind (K12)** | 2W6+2 | mittel | 1/0 | 8 | Wendig |
-| **Panzerstecher (K12)** | 2W6+3 | mittel | 0/0 | 11 | Rüstungsbrechend |
-| **Rapier (K12)** | 2W6+2 | mittel | 1/1 | 6 |  |
-| **Sklaventod (K12)** | 2W6+0 | mittel | 0/0 | 8 | Einschüchternd(4), Kopflastig |
-| **Wolfsmesser (K12)** | 2W6+1 | mittel | 1/1 | 10 | Wendig |
+| **Improvisierte Einhandklingenwaffe (K0)** | 2W6+1 | 1 | -3/-4 | 10 | Zerbrechlich |
+| **Turnierschwert (K6)** | 2W6+-2 | 1 | 0/0 | 7 | Stumpf |
+| **Amazonensäbel (K10)** | 2W6+1 | 1 | 0/0 | 10 | Wendig |
+| **Barbarenschwert (K10)** | 3W6+0 | 1 | -1/-1 | 8 | Kopflastig, Schwer(4) |
+| **Breitschwert (K10)** | 2W6+1 | 1 | 0/-1 | 11 | Kopflastig |
+| **Entermesser (K10)** | 2W6+0 | 1 | 0/0 | 10 | Leicht(2) |
+| **Khunchomer (K12)** | 2W6+1 | 1 | 1/0 | 9 | Kopflastig |
+| **Kurzschwert (K10)** | 1W6+3 | 0 | 0/0 | 10 | Messerstecherei, Wendig |
+| **Säbel (K10)** | 2W6+1 | 1 | 0/0 | 10 | Leicht(1) |
+| **Schwert (Standard aller Waffen) (K10)** | 2W6+2 | 1 | 0/0 | 10 |  |
+| **Degen (K12)** | 2W6+0 | 1 | 2/0 | 6 | Leicht(1), Wendig |
+| **Nachtwind (K12)** | 2W6+2 | 1 | 1/0 | 8 | Wendig |
+| **Panzerstecher (K12)** | 2W6+3 | 1 | 0/0 | 11 | Rüstungsbrechend |
+| **Rapier (K12)** | 2W6+2 | 1 | 1/1 | 6 |  |
+| **Sklaventod (K12)** | 2W6+0 | 1 | 0/0 | 8 | Einschüchternd(4), Kopflastig |
+| **Wolfsmesser (K12)** | 2W6+1 | 1 | 1/1 | 10 | Wendig |
 
 <a id="talent-ac99a028f8a88eac"></a>
 
@@ -158,12 +158,12 @@ tags:
 
 | **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- |
-| **Unbewaffnet (K2,5)** | 1W6+0 | kurz | 0/0 | 10 | Stumpf, Zerbrechlich |
-| **Kriegsfächer (K8)** | 1W6+2 | kurz | 0/1 | 7 | Leicht(1), Parierwaffe, Stumpf |
-| **Panzerarm (K10)** | 1W6+3 | kurz | 0/3 | 12 | Parierwaffe, Stumpf |
-| **Schlagring (K10)** | 1W6+2 | kurz | 0/0 | 9 | Leicht(4), Stumpf |
-| **Faustrohr (K12)** | 2W6+0 | kurz | 0/0 | 10 | Fernkampfoption, Messerstecherei |
-| **Veteranenhand (K12)** | 2W6+2 | kurz | 0/0 | 7 | Messerstecherei |
+| **Unbewaffnet (K2,5)** | 1W6+0 | 0 | 0/0 | 10 | Stumpf, Zerbrechlich |
+| **Kriegsfächer (K8)** | 1W6+2 | 0 | 0/1 | 7 | Leicht(1), Parierwaffe, Stumpf |
+| **Panzerarm (K10)** | 1W6+3 | 0 | 0/3 | 12 | Parierwaffe, Stumpf |
+| **Schlagring (K10)** | 1W6+2 | 0 | 0/0 | 9 | Leicht(4), Stumpf |
+| **Faustrohr (K12)** | 2W6+0 | 0 | 0/0 | 10 | Fernkampfoption, Messerstecherei |
+| **Veteranenhand (K12)** | 2W6+2 | 0 | 0/0 | 7 | Messerstecherei |
 
 <a id="talent-05c44c807c2a2022"></a>
 
@@ -186,6 +186,7 @@ tags:
 | **Borndorn (Wurfwaffe) (K12)** | 1W6+4 | 4 | 0/0 | 10 | Leicht(2), Messerstecherei |
 | **Schneidzahn (K12)** | 2W6+2 | 8 | 0/0 | 8 | Messerstecherei |
 | **Granatapfel (K14)** | 3W6+2 | 8 | 0/0 | 10 | Hylailer Feuer |
+| **Palmviper (Kurze Wurfwaffen) (K12)** | 2W6+0 | 4 | 0/0 | 10 | Umklammern −4, Phalanx, Unberechenbar |
 
 <a id="talent-0c9b83e05f8cc99f"></a>
 
@@ -219,7 +220,7 @@ tags:
 
 | **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- |
-| **Kriegslanze (K14)** | 3W6+2 | lang | 0/0 | 5 | Niederwerfen |
+| **Kriegslanze (K14)** | 3W6+2 | 2 | 0/0 | 5 | Niederwerfen |
 
 <a id="talent-32d45417285e63c4"></a>
 
@@ -258,9 +259,9 @@ tags:
 | --- | --- | --- | --- | --- | --- |
 | **Improvisierter Schild (K0)** | 1W6+1 | 0 | -4/0 | 10 | Improvisiert, Schild, Schwer(2), Stumpf, Zerbrechlich |
 | **Turmschild (K3)** | 1W6+-1 | 0 | -2/2 | 10 | Volle Deckung statt halber Deckung, Schild, Schwer(4), Stumpf |
-| **Holzschild (K6)** | 1W6+0 | kurz | -1/1 | 8 | Schild, Stumpf |
-| **Lederschild (K6)** | 1W6+0 | kurz | -1/1 | 5 | Schild, Stumpf |
-| **Großschild (K9)** | 2W6+0 | kurz | -2/2 | 7 | Schild, Schwer(2), Stumpf |
+| **Holzschild (K6)** | 1W6+0 | 0 | -1/1 | 8 | Schild, Stumpf |
+| **Lederschild (K6)** | 1W6+0 | 0 | -1/1 | 5 | Schild, Stumpf |
+| **Großschild (K9)** | 2W6+0 | 0 | -2/2 | 7 | Schild, Schwer(2), Stumpf |
 
 <a id="talent-c6488c8f03f269ef"></a>
 
@@ -278,25 +279,25 @@ tags:
 
 | **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- |
-| **Holzspeer (K0)** | 2W6+-1 | lang | -4/-2 | 5 | Phalanx, Zerbrechlich |
-| **Sturmsense (K8)** | 2W6+2 | lang | 0/0 | 6 | Zweihändig |
-| **Magierstab (K9)** | 1W6+3 | lang | 0/0 | 10 | Leicht(2), Stumpf, Unzerstörbar, Zweihändig |
-| **Dschadra (als Speer) (K10)** | 2W6+3 | lang | 0/-1 | 6 |  |
-| **Efferdbart (K10)** | 2W6+2 | lang | 0/0 | 5 | Niederwerfen, Geweiht, Fernkampfoption: Efferdbart (Wurfwaffe) |
-| **Feuerlanze (K10)** | 2W6+2 | lang | 0/-1 | 10 | Fernkampfoption, Phalanx, Zweihändig |
-| **Hellebarde (K10)** | 2W6+1 | lang | -1/0 | 7 | Kopflastig, Phalanx, Rüstungsbrechend, Zweihändig |
-| **Jagdspieß (K10)** | 3W6+0 | lang | 0/-1 | 7 | Wendig, Zweihändig |
-| **Kampfstab (K10)** | 1W6+1 | lang | 2/2 | 4 | Leicht(2), Stumpf, Wendig, Zweihändig |
-| **Pike (K10)** | 2W6+3 | lang | -1/0 | 5 | Umklammern(4), Phalanx, Schwer(2), Zweihändig |
-| **Schnitter (K10)** | 2W6+3 | lang | 0/0 | 8 | Wendig, Zweihändig |
-| **Speer (K10)** | 2W6+0 | lang | -1/0 | 6 | Fernkampfoption, Phalanx |
-| **Drachentöter (K12)** | 4W6+5 | lang | -2/-4 | 8 | Kopflastig, Rüstungsbrechend, Schwer(12), Zweihändig |
-| **Korspieß (K12)** | 3W6+1 | lang | 0/0 | 8 | Kopflastig, Schwer(2), Zweihändig |
-| **Pailos (K12)** | 3W6+2 | lang | 0/-2 | 9 | Kopflastig, Schwer(2), Wendig, Zweihändig |
-| **Partisane (K12)** | 3W6+1 | lang | -1/-1 | 7 | Leicht(2), Phalanx, Zweihändig |
-| **Stoßspeer (K12)** | 3W6+3 | lang | -1/-1 | 7 | Phalanx, Zweihändig |
-| **Wurmspieß (K12)** | 3W6+2 | lang | -1/-1 | 8 | Phalanx, Rüstungsbrechend, Zweihändig |
-| **Zweililie (K12)** | 2W6+2 | mittel | 2/1 | 5 | Wendig, Zweihändig |
+| **Holzspeer (K0)** | 2W6+-1 | 2 | -4/-2 | 5 | Phalanx, Zerbrechlich |
+| **Sturmsense (K8)** | 2W6+2 | 2 | 0/0 | 6 | Zweihändig |
+| **Magierstab (K9)** | 1W6+3 | 2 | 0/0 | 10 | Leicht(2), Stumpf, Unzerstörbar, Zweihändig |
+| **Dschadra (als Speer) (K10)** | 2W6+3 | 2 | 0/-1 | 6 |  |
+| **Efferdbart (K10)** | 2W6+2 | 2 | 0/0 | 5 | Niederwerfen, Geweiht, Fernkampfoption: Efferdbart (Wurfwaffe) |
+| **Feuerlanze (K10)** | 2W6+2 | 2 | 0/-1 | 10 | Fernkampfoption, Phalanx, Zweihändig |
+| **Hellebarde (K10)** | 2W6+1 | 2 | -1/0 | 7 | Kopflastig, Phalanx, Rüstungsbrechend, Zweihändig |
+| **Jagdspieß (K10)** | 3W6+0 | 2 | 0/-1 | 7 | Wendig, Zweihändig |
+| **Kampfstab (K10)** | 1W6+1 | 2 | 2/2 | 4 | Leicht(2), Stumpf, Wendig, Zweihändig |
+| **Pike (K10)** | 2W6+3 | 2 | -1/0 | 5 | Umklammern(4), Phalanx, Schwer(2), Zweihändig |
+| **Schnitter (K10)** | 2W6+3 | 2 | 0/0 | 8 | Wendig, Zweihändig |
+| **Speer (K10)** | 2W6+0 | 2 | -1/0 | 6 | Fernkampfoption, Phalanx |
+| **Drachentöter (K12)** | 4W6+5 | 2 | -2/-4 | 8 | Kopflastig, Rüstungsbrechend, Schwer(12), Zweihändig |
+| **Korspieß (K12)** | 3W6+1 | 2 | 0/0 | 8 | Kopflastig, Schwer(2), Zweihändig |
+| **Pailos (K12)** | 3W6+2 | 2 | 0/-2 | 9 | Kopflastig, Schwer(2), Wendig, Zweihändig |
+| **Partisane (K12)** | 3W6+1 | 2 | -1/-1 | 7 | Leicht(2), Phalanx, Zweihändig |
+| **Stoßspeer (K12)** | 3W6+3 | 2 | -1/-1 | 7 | Phalanx, Zweihändig |
+| **Wurmspieß (K12)** | 3W6+2 | 2 | -1/-1 | 8 | Phalanx, Rüstungsbrechend, Zweihändig |
+| **Zweililie (K12)** | 2W6+2 | 1 | 2/1 | 5 | Wendig, Zweihändig |
 
 <a id="talent-d9609c949e931a29"></a>
 
@@ -304,16 +305,16 @@ tags:
 
 | **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- |
-| **Reitpferd (K8)** | 2W6+0 | mittel | -2/-2 | 7 | Reittier |
-| **Reittier (K8)** | 2W6+0 | mittel | -2/-2 | 7 | Umklammern(6), Reittier |
-| **Jagdhund (K10)** | 2W6+0 | kurz | 0/0 | 6 |  |
+| **Reitpferd (K8)** | 2W6+0 | 1 | -2/-2 | 7 | Reittier |
+| **Reittier (K8)** | 2W6+0 | 1 | -2/-2 | 7 | Umklammern(6), Reittier |
+| **Jagdhund (K10)** | 2W6+0 | 0 | 0/0 | 6 |  |
 | **Jagdhund (Fernkampf) (K10)** | 2W6+0 | 8 | 0/0 | 16 |  |
 | **Jagdvogel (K10)** | 2W6+0 | 16 | 0/0 | 14 | Schwer(2) |
-| **Kriegshund (K12)** | 3W6+1 | mittel | 0/-2 | 8 | kein Malus als Nebenwaffe, Einschüchternd(4), Schwer(2), Unberechenbar |
+| **Kriegshund (K12)** | 3W6+1 | 1 | 0/-2 | 8 | kein Malus als Nebenwaffe, Einschüchternd(4), Schwer(2), Unberechenbar |
 | **Kriegshund (fernkampf) (K12)** | 3W6+0 | 4 | 0/0 | 18 | Einschüchternd(4), Rüstungsbrechend, Schwer(6), Unberechenbar |
 | **Kriegsvogel (K12)** | 3W6+1 | 32 | 0/0 | 14 | Einschüchternd(2), Unberechenbar |
-| **Wachhund (K12)** | 2W6+0 | mittel | -3/2 | 8 | Einschüchternd(1), Schmerzend(1), Wendig |
-| **Kriegspferd (K18)** | 2W6+2 | mittel | 2/2 | 8 | Reittier |
+| **Wachhund (K12)** | 2W6+0 | 1 | -3/2 | 8 | Einschüchternd(1), Schmerzend(1), Wendig |
+| **Kriegspferd (K18)** | 2W6+2 | 1 | 2/2 | 8 | Reittier |
 
 <a id="talent-60f849aa3a374694"></a>
 
@@ -333,16 +334,16 @@ tags:
 
 | **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- |
-| **Improvisierte Zweihandhiebwaffe (K0)** | 3W6+0 | lang | -4/-5 | 8 | Kopflastig, Schwer(2), Stumpf, Zerbrechlich, Zweihändig |
-| **Kriegsflegel (K8)** | 3W6+-1 | lang | -1/-2 | 6 | Kopflastig, Zweihändig |
-| **Magierstab mit Kristallkugel (K8)** | 2W6+1 | lang | 0/0 | 10 | Schwer(2), Stumpf, Unzerstörbar, Zweihändig |
-| **Barbarenstreitaxt (K10)** | 4W6+2 | mittel | -3/-3 | 7 | Kopflastig, Schwer(4), Zweihändig |
-| **Echsische Axt (K10)** | 2W6+2 | lang | 0/0 | 8 | Rüstungsbrechend, Wendig, Zweihändig |
-| **Kriegshammer (K10)** | 3W6+1 | mittel | -1/-2 | 9 | Kopflastig, Rüstungsbrechend, Schwer(2), Stumpf, Zweihändig |
-| **Langaxt (K10)** | 3W6+0 | mittel | -1/-1 | 9 | Kopflastig, Rüstungsbrechend, Schwer(2), Zweihändig |
-| **Felsspalter (K12)** | 3W6+1 | mittel | 0/-2 | 11 | Kopflastig, Leicht(1), Zweihändig |
-| **Orknase (zweihand) (K12)** | 3W6+1 | mittel | 0/0 | 9 | Kopflastig, Schwer(2), Zweihändig |
-| **Warunker Hammer (K12)** | 2W6+3 | lang | 0/0 | 8 | Kopflastig, Rüstungsbrechend, Zweihändig |
+| **Improvisierte Zweihandhiebwaffe (K0)** | 3W6+0 | 2 | -4/-5 | 8 | Kopflastig, Schwer(2), Stumpf, Zerbrechlich, Zweihändig |
+| **Kriegsflegel (K8)** | 3W6+-1 | 2 | -1/-2 | 6 | Kopflastig, Zweihändig |
+| **Magierstab mit Kristallkugel (K8)** | 2W6+1 | 2 | 0/0 | 10 | Schwer(2), Stumpf, Unzerstörbar, Zweihändig |
+| **Barbarenstreitaxt (K10)** | 4W6+2 | 1 | -3/-3 | 7 | Kopflastig, Schwer(4), Zweihändig |
+| **Echsische Axt (K10)** | 2W6+2 | 2 | 0/0 | 8 | Rüstungsbrechend, Wendig, Zweihändig |
+| **Kriegshammer (K10)** | 3W6+1 | 1 | -1/-2 | 9 | Kopflastig, Rüstungsbrechend, Schwer(2), Stumpf, Zweihändig |
+| **Langaxt (K10)** | 3W6+0 | 1 | -1/-1 | 9 | Kopflastig, Rüstungsbrechend, Schwer(2), Zweihändig |
+| **Felsspalter (K12)** | 3W6+1 | 1 | 0/-2 | 11 | Kopflastig, Leicht(1), Zweihändig |
+| **Orknase (zweihand) (K12)** | 3W6+1 | 1 | 0/0 | 9 | Kopflastig, Schwer(2), Zweihändig |
+| **Warunker Hammer (K12)** | 2W6+3 | 2 | 0/0 | 8 | Kopflastig, Rüstungsbrechend, Zweihändig |
 
 <a id="talent-08950f9b82c23b6c"></a>
 
@@ -350,12 +351,12 @@ tags:
 
 | **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- |
-| **Improvisierte Zweihandklingenwaffe (K0)** | 3W6+1 | lang | -4/-5 | 10 | Zerbrechlich, Zweihändig |
-| **Anderthalbhänder (K10)** | 2W6+3 | mittel | 1/0 | 10 | Zweihändig |
-| **Doppelkhunchomer (K10)** | 2W6+2 | lang | 0/0 | 8 | Leicht(2), Zweihändig |
-| **Zweihänder (K10)** | 3W6+1 | lang | 0/-2 | 10 | Leicht(1), Zweihändig |
-| **Andergaster (K12)** | 4W6+0 | lang | 0/-2 | 9 | Kopflastig, Schwer(4), Zweihändig |
-| **Boronssichel (K12)** | 3W6+2 | lang | 0/-2 | 10 | Einschüchternd(2), Leicht(1), Zweihändig |
-| **Großer Sklaventod (K12)** | 3W6+0 | lang | -1/-2 | 8 | Einschüchternd(4), Kopflastig, Leicht(1), Zweihändig |
-| **Tuzakmesser (K12)** | 2W6+2 | lang | 0/0 | 10 | Leicht(3), Wendig, Zweihändig |
-| **Rondrakamm (K14)** | 2W6+3 | lang | 1/0 | 10 | Leicht(4), Zweihändig |
+| **Improvisierte Zweihandklingenwaffe (K0)** | 3W6+1 | 2 | -4/-5 | 10 | Zerbrechlich, Zweihändig |
+| **Anderthalbhänder (K10)** | 2W6+3 | 1 | 1/0 | 10 | Zweihändig |
+| **Doppelkhunchomer (K10)** | 2W6+2 | 2 | 0/0 | 8 | Leicht(2), Zweihändig |
+| **Zweihänder (K10)** | 3W6+1 | 2 | 0/-2 | 10 | Leicht(1), Zweihändig |
+| **Andergaster (K12)** | 4W6+0 | 2 | 0/-2 | 9 | Kopflastig, Schwer(4), Zweihändig |
+| **Boronssichel (K12)** | 3W6+2 | 2 | 0/-2 | 10 | Einschüchternd(2), Leicht(1), Zweihändig |
+| **Großer Sklaventod (K12)** | 3W6+0 | 2 | -1/-2 | 8 | Einschüchternd(4), Kopflastig, Leicht(1), Zweihändig |
+| **Tuzakmesser (K12)** | 2W6+2 | 2 | 0/0 | 10 | Leicht(3), Wendig, Zweihändig |
+| **Rondrakamm (K14)** | 2W6+3 | 2 | 1/0 | 10 | Leicht(4), Zweihändig |

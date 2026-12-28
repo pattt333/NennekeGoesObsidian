@@ -1,6 +1,7 @@
 const { execFileSync } = require('node:child_process');
 const report = 'integration/weapon-sheet/sync-report.json';
 const table = 'vault/rules/06_kampf/waffen/Waffen_nach_Talent.md';
+const snapshot = 'integration/weapon-sheet/weapons.json';
 function comments(skipped) {
   const title = '### Ausgelassene Waffen\n\n';
   const pages = [];
@@ -30,14 +31,14 @@ function review(run = (cmd, ...args) => execFileSync(cmd, args, { encoding: 'utf
     data.reviewBase = previous.reviewBase;
     files.writeFileSync(report, JSON.stringify(data, null, 2) + '\n');
   }
-  if (!git('status', '--porcelain', '--', table, report)) {
+  if (!git('status', '--porcelain', '--', table, report, snapshot)) {
     if (!skipped.length || previous?.reviewBase) return;
     const existing = gh('pr', 'list', '--base', 'main', '--state', 'open', '--json', 'headRefName', '--jq', '.[].headRefName');
     if (existing.split('\n').some(name => name.startsWith('bot/waffen-'))) return;
     data.reviewBase = git('rev-parse', 'HEAD');
     files.writeFileSync(report, JSON.stringify(data, null, 2) + '\n');
   }
-  git('add', '--', table, report);
+  git('add', '--', table, report, snapshot);
   if (!git('diff', '--cached', '--name-only')) return;
   const branch = 'bot/waffen-' + process.env.GITHUB_RUN_ID + '-' + process.env.GITHUB_RUN_ATTEMPT;
   git('config', 'user.name', 'github-actions[bot]');

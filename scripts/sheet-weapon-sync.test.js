@@ -12,11 +12,27 @@ test('Talentvarianten, Formelergebnisse, Ladezeit und Fehler im selben Snapshot'
     crew, ['Bögen', 'Defekt', '#REF!', ...crew.slice(3)], ['', '', '0', '', '-', '', '0/0', '10']];
   const result = generate({ values });
   assert.equal(result.report.weapons, 3);
+  assert.equal(result.snapshot.version, 1);
+  assert.deepEqual(result.snapshot.weapons[0], {
+    row: 3, talent: 'Alle Nahkampftalente', name: 'Crew', k: '12', tp: '3W6+2',
+    rw: '1', lz: 'x', wm: '0/0', haerte: '10', eigenschaften: 'Unbekannt; Leicht(2);',
+    skill: '', xmlExcluded: true
+  });
+  assert.deepEqual(result.snapshot.skipped, result.report.skipped);
   assert.deepEqual(result.report.skipped.map(item => item.row), [6, 7]);
   assert.match(result.markdown, /\*\*Crew \(K12\)\*\* \| 3W6\+2/);
   assert.match(result.markdown, /Crew \(Fernkampf\) \(K12\)/);
   assert.match(result.markdown, /Ladezeit: x, Unbekannt, Leicht\(2\)/);
   assert.deepEqual(generate({ values }), result);
+});
+
+test('Fertigkeit aus BZ bleibt zeilengenau und beeinflusst PDF nicht', () => {
+  const values = [[], header, crew, ['Bögen', 'Bogen', ...crew.slice(2)], ['Dolche', 'Dolch', ...crew.slice(2)]];
+  const skills = [[], ['Fertigkeit'], ['Passende Nahkampffertigkeit'], ['Schusswaffen / Wurfwaffen'], ['Klingenwaffen']];
+  const { snapshot, markdown } = generate({ values, skills });
+  assert.deepEqual(snapshot.weapons.map(w => [w.row, w.skill, Boolean(w.xmlExcluded)]),
+    [[3, skills[2][0], true], [4, skills[3][0], true], [5, skills[4][0], false]]);
+  assert.equal(markdown, generate({ values }).markdown);
 });
 
 test('Leere und falsch beschriftete Quellen scheitern vor der Ausgabe', () => {
