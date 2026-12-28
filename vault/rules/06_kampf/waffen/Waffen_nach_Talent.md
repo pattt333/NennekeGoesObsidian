@@ -307,6 +307,7 @@ tags:
 | **Reitpferd (K8)** | 2W6+0 | mittel | -2/-2 | 7 | Reittier |
 | **Reittier (K8)** | 2W6+0 | mittel | -2/-2 | 7 | Umklammern(6), Reittier |
 | **Jagdhund (K10)** | 2W6+0 | kurz | 0/0 | 6 |  |
+| **Jagdhund (Fernkampf) (K10)** | 2W6+0 | 8 | 0/0 | 16 |  |
 | **Jagdvogel (K10)** | 2W6+0 | 16 | 0/0 | 14 | Schwer(2) |
 | **Kriegshund (K12)** | 3W6+1 | mittel | 0/-2 | 8 | kein Malus als Nebenwaffe, Einschüchternd(4), Schwer(2), Unberechenbar |
 | **Kriegshund (fernkampf) (K12)** | 3W6+0 | 4 | 0/0 | 18 | Einschüchternd(4), Rüstungsbrechend, Schwer(6), Unberechenbar |
