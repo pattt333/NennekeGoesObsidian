@@ -2,7 +2,7 @@
 
 ### Requirement: Geprüfter Sheet-Stand für XML-Waffen
 
-Der Sheet-Sync SHALL einen strukturierten, versionierten Stand der für Waffen benötigten Daten aus A–I zusammen mit den Markdown-Tabellen zur Prüfung vorlegen. Spalte BY SHALL für den XML-Abgleich nicht eingelesen oder übernommen werden.
+Der Sheet-Sync SHALL einen strukturierten, versionierten Stand der für Waffen benötigten Daten aus A–I und BZ zusammen mit den Markdown-Tabellen zur Prüfung vorlegen. Spalte BY SHALL für den XML-Abgleich nicht eingelesen oder übernommen werden.
 
 #### Scenario: Nur Waffeneigenschaften ändern sich
 
@@ -17,7 +17,27 @@ Der Sheet-Sync SHALL einen strukturierten, versionierten Stand der für Waffen b
 
 ### Requirement: Waffenwerte und Eigenschaften abgleichen
 
-Der XML-Abgleich SHALL für eindeutig zugeordnete bestehende Waffen sicher übertragbare Sheet-Werte mit den entsprechenden XML-Feldern und die Eigenschaften aus I mit dem bestehenden Elementtext vergleichen und Änderungen im XML-Prüf-PR vorschlagen.
+Der XML-Abgleich SHALL den XML-Waffenbestand aus dem vollständigen gültigen Sheet-Snapshot ableiten, bestehende Waffen aktualisieren, fehlende Waffen hinzufügen und XML-Waffen ohne Sheet-Profil im Prüf-PR entfernen. Profile mit mehreren oder allgemein gehaltenen Fertigkeiten bleiben vorerst ausgenommen.
+
+#### Scenario: Keine Trefferpunkte
+
+- **WHEN** eine gültige Waffe keine TP im Sheet hat
+- **THEN** stellt die XML sie als schadensfrei mit 0W6+0 dar
+
+#### Scenario: Neue Waffe ohne Kampfstile
+
+- **WHEN** eine Waffe neu ins XML aufgenommen wird
+- **THEN** bleibt ihre Kampfstilliste leer
+
+#### Scenario: Neue Waffe im Sheet
+
+- **WHEN** ein Sheet-Profil noch keinen XML-Eintrag hat und alle erforderlichen Werte sicher zugeordnet werden können
+- **THEN** enthält der XML-Prüf-PR einen neuen Waffen-Eintrag
+
+#### Scenario: Waffe nur im XML
+
+- **WHEN** eine XML-Waffe keinem Profil im vollständigen gültigen Sheet-Snapshot entspricht
+- **THEN** schlägt der XML-Prüf-PR ihre Entfernung vor
 
 #### Scenario: Eigenschaften ändern sich
 
@@ -36,7 +56,7 @@ Der XML-Abgleich SHALL für eindeutig zugeordnete bestehende Waffen sicher über
 
 ### Requirement: Sichere Zuordnung und Fehlerbehandlung
 
-Der Abgleich SHALL Waffen anhand nachvollziehbarer Identität und gegebenenfalls versionierter Zuordnung abgleichen. Fehlende, mehrdeutige oder nicht lesbare Daten SHALL sichtbar gemeldet werden, ohne Einträge zu erraten oder zu löschen.
+Der Abgleich SHALL Waffen anhand nachvollziehbarer Identität und gegebenenfalls versionierter Zuordnung abgleichen. Fehlende, mehrdeutige oder nicht lesbare Daten SHALL sichtbar gemeldet werden, ohne Daten zu erraten; ein unvollständiger Snapshot SHALL keine nicht belegbaren Löschungen auslösen.
 
 #### Scenario: Mehrdeutiges Profil
 

@@ -15,7 +15,7 @@ function escapeCell(value) {
   return value.replace(/[\\|*_`~$\[\]<>]/g, '\\$&');
 }
 
-function generate({ values }) {
+function generate({ values, skills }) {
   if (!Array.isArray(values) || !Array.isArray(values[1]) ||
       !header.every((field, i) => values[1][i]?.trim() === field)) {
     throw new Error('Ungültiger Tabellenkopf in Gegenstände!A2:I2');
@@ -45,7 +45,10 @@ function generate({ values }) {
     if (lz) properties.unshift('Ladezeit: ' + lz);
     const fields = [tp || '-', rw, wm, hardness, properties.join(', ')].map(escapeCell);
     groups.get(group).set(key, '| **' + escapeCell(name) + ' (K' + k + ')** | ' + fields.join(' | ') + ' |');
-    profiles.push({ row: index + 1, talent: group, name, k, tp, rw, lz, wm, haerte: hardness, eigenschaften: modifiers });
+    const skill = String(skills?.[index]?.[0] ?? '').trim();
+    const xmlExcluded = !skill || /\/|\bpassend(?:e|er|es)?\b/iu.test(skill);
+    profiles.push({ row: index + 1, talent: group, name, k, tp, rw, lz, wm, haerte: hardness, eigenschaften: modifiers,
+      skill, ...(xmlExcluded ? { xmlExcluded: true } : {}) });
     weapons++;
   }
   if (!weapons) throw new Error('Keine verwendbaren Waffenprofile');
@@ -71,12 +74,21 @@ async function main() {
     const key = process.env.GOOGLE_SHEETS_API_KEY;
     if (!key) throw new Error('GOOGLE_SHEETS_API_KEY fehlt');
     const id = process.env.WEAPON_SHEET_ID || '18-27JvW_Qo6rTuaPEtvokab9mz6759LjlgNixLWI-_E';
+    const query = new URLSearchParams({ valueRenderOption: 'FORMATTED_VALUE' });
+    query.append('ranges', 'Gegenstände!A:I');
+    query.append('ranges', 'Gegenstände!BZ:BZ');
     const response = await fetch('https://sheets.googleapis.com/v4/spreadsheets/' + encodeURIComponent(id) +
-      '/values/' + encodeURIComponent('Gegenstände!A:I') + '?valueRenderOption=FORMATTED_VALUE', {
+      '/values:batchGet?' + query, {
       headers: { 'X-Goog-Api-Key': key }, signal: AbortSignal.timeout(30000), redirect: 'error'
     });
     if (!response.ok) throw new Error('Google Sheets HTTP ' + response.status);
-    data = await response.json();
+    const result = await response.json();
+    if (!Array.isArray(result.valueRanges) || result.valueRanges.length !== 2 ||
+        !/!A(?:1)?:I(?:\d+)?$/u.test(result.valueRanges[0].range || '') ||
+        !/!BZ(?:1)?:BZ(?:\d+)?$/u.test(result.valueRanges[1].range || '') ||
+        result.valueRanges[1].values?.[1]?.[0]?.trim() !== 'Fertigkeit')
+      throw new Error('Ungültige Sheet-Antwort für A–I und BZ');
+    data = { values: result.valueRanges[0].values, skills: result.valueRanges[1].values };
   }
   const { markdown, report, snapshot } = generate(data);
   fs.mkdirSync(path.dirname(options.report), { recursive: true });

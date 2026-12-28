@@ -4,9 +4,10 @@ Das Google Sheet ist die maßgebliche Quelle der Waffenprofile. Der bisherige XM
 
 ## What Changes
 
-- Den bestehenden Waffen-Sync um einen geprüften, versionierten Snapshot der benötigten Werte aus Spalten A–I erweitern; Spalte I liefert die Waffeneigenschaften. Spalte BY wird nicht eingelesen.
-- Den XML-Waffenabgleich auf diesen Stand umstellen: vorhandene, eindeutig zugeordnete Waffen anhand ihrer unterstützten Werte und Eigenschaften vergleichen und überprüfbare Änderungsvorschläge erzeugen.
-- Einträge ohne eindeutige oder sichere Zuordnung und nicht übertragbare Werte im Prüfbericht sichtbar machen, ohne Daten zu erfinden oder andere Einträge zu blockieren.
+- Den bestehenden Waffen-Sync um einen geprüften, versionierten Snapshot aus A–I und BZ erweitern; I liefert die Waffeneigenschaften und BZ die Fertigkeit. Spalte BY wird nicht eingelesen.
+- Den XML-Waffenbestand vollständig an den geprüften Sheet-Stand anpassen: jedes Sheet-Profil übernehmen, fehlende Waffen anlegen und nicht mehr zugeordnete XML-Waffen im Prüf-PR entfernen.
+- Mehrdeutige Zuordnungen und nicht sicher übertragbare Werte im Prüfbericht sichtbar machen; bei unvollständiger Quelle keine nicht belegbaren Löschungen vornehmen.
+- Die 17 Profile mit allgemeinen oder mehreren Fertigkeiten vorerst vom XML-Abgleich ausnehmen. Leere TP bedeuten keinen Schaden; neue Waffen erhalten keine Kampfstile.
 - Den bestehenden XML-Prüf-PR und den anschließenden Nextcloud-Upload nach Merge beibehalten; übrige XML-Regeltypen und ihre Verarbeitung unverändert lassen.
 
 ## Capabilities

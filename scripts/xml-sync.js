@@ -6,7 +6,9 @@ const crypto = require('node:crypto');
 const { parseDatabase, updateEntry } = require('./xml-database');
 const { extractVaultRules, buildCandidateIndex, findCandidates } = require('./xml-rule-map.cjs');
 const { reviewRules, validateResponse, DEFAULT_MODEL, PROMPT_VERSION } = require('./xml-deepseek');
-const { validateSnapshot, matchWeapons } = require('./xml-sheet-weapons');
+const { validateSnapshot } = require('./xml-sheet-weapons');
+const { buildWeapons } = require('./xml-weapon-build');
+const { replaceWeapons } = require('./xml-weapon-replace');
 
 const root = path.resolve(__dirname, '..');
 const xmlPath = path.join(root, 'integration/heldensoftware/nenneke_regeln.xml');
@@ -195,40 +197,22 @@ async function main() {
     '', 'Ein eindeutiger Namensvorschlag ist keine bestätigte Identität. Fehlende Zuordnungen können XML-exklusive oder noch nicht unterstützte Inhalte sein. Änderungen müssen geprüft werden.', '',
     '## Festgestellte Feldabweichungen', ''];
   let countChanged = 0, fieldDifferences = 0, pending = 0;
-  const excludedWeapons = new Set((mapping.excludedXml || []).filter(item => item.type === 'Waffe').map(item => item.name));
-  const weaponEntries = entries.filter(entry => entry.type === 'Waffe' && !excludedWeapons.has(entry.name));
+  const weaponEntries = entries.filter(entry => entry.type === 'Waffe');
   if (weaponEntries.length) {
     try {
       const snapshot = validateSnapshot(JSON.parse(fs.readFileSync(weaponSnapshotPath, 'utf8')));
-      const weapons = matchWeapons(weaponEntries, snapshot);
+      const weapons = buildWeapons(weaponEntries, snapshot);
       report.push('', '### Waffen aus geprüftem Sheet-Snapshot', '');
-      for (const {weapon, entry} of weapons.matched) {
-        const source = {fields:weapon};
-        for (const issue of weaponFieldIssues(source, entry)) {
-          report.push(`- Offen: Waffe ${oneLine(entry.name)}, Sheet-Zeile ${weapon.row}: ${issue}.`);
-          pending++;
-        }
-        for (const change of weaponChanges(source, entry)) {
-          fieldDifferences++;
-          report.push(`- **Waffe: ${oneLine(entry.name)}** (Sheet-Zeile ${weapon.row}): ${change.field} ${oneLine(change.before)} → ${oneLine(change.after)}.`);
-          try {
-            const next = updateEntry(xml, {type:'Waffe', name:entry.name, field:change.field, value:change.after});
-            if (next !== xml) { xml = next; countChanged++; }
-          } catch (error) { report.push(`  - Nicht angewendet: ${oneLine(error.message)}`); pending++; }
-        }
-      }
-      for (const item of weapons.ambiguous) {
-        report.push(`- Offen: mehrdeutige Waffen-Zuordnung: ${item.weapons.map(w => `${oneLine(w.name)} (Zeile ${w.row})`).join(', ')} — ${oneLine(item.reason)}.`); pending++;
-      }
-      for (const item of weapons.sheetOnly) {
-        report.push(`- Offen: Sheet-Waffe ${oneLine(item.weapon.name)} (Zeile ${item.weapon.row}): ${oneLine(item.reason)}.`); pending++;
-      }
-      for (const item of weapons.xmlOnly) {
-        report.push(`- Offen: XML-Waffe ${oneLine(item.entry.name)}: ${oneLine(item.reason)}.`); pending++;
-      }
-      for (const item of weapons.skipped) {
-        report.push(`- Offen: ausgelassene Sheet-Zeile ${item.row}, ${oneLine(item.name)}: ${oneLine(item.reason)}.`); pending++;
-      }
+      report.push(`- Sheet: ${snapshot.weapons.length} Profile, davon ${weapons.excluded.length} vorerst ausgenommen; ${weapons.weapons.length} Waffen im Vorschlag.`);
+      for (const item of weapons.weapons.filter(item => !item.previous))
+        report.push(`- Neu: ${oneLine(item.fields.name)} (Sheet-Zeile ${item.profile.row}), Kampfstile leer.`);
+      for (const item of weapons.removed)
+        report.push(`- Entfernt: ${oneLine(item.name)} — kein zugeordnetes Sheet-Profil.`);
+      for (const item of weapons.excluded)
+        report.push(`- Ausgenommen: ${oneLine(item.name)} (Sheet-Zeile ${item.row}; Fertigkeit: ${oneLine(item.skill)}).`);
+      for (const issue of weapons.issues) { report.push(`- Offen: ${oneLine(issue)}.`); pending++; }
+      const next = replaceWeapons(xml, weapons.weapons);
+      if (next !== xml) { xml = next; countChanged++; fieldDifferences++; }
     } catch (error) {
       report.push(`- Offen: Waffen-Snapshot nicht verfügbar oder ungültig: ${oneLine(error.message)}. Keine Waffenänderungen.`);
       pending++;
