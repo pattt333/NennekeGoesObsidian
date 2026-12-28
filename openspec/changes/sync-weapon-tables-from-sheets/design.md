@@ -30,6 +30,14 @@ Das Google Sheet `18-27JvW_Qo6rTuaPEtvokab9mz6759LjlgNixLWI-_E`, Blatt „Gegens
 
 Schema und Talentgruppen inventarisieren, Querverweise prüfen, Generator und Migrationspfad auf einem Branch implementieren, Vorschlag mit vollständigem Zeilenbericht erzeugen und prüfen. Anschließend den separaten Sync-Workflow einrichten; die bestehende PDF-Erstellung bleibt bis zum Merge nutzbar. Rollback über Git auf den vorherigen freigegebenen Markdown-Stand.
 
+## Hinweise aus der Integrationsprüfung
+
+- Das Buch bindet die neun bisherigen Waffennotizen einzeln ein. Ihre Regel-IDs und expliziten Anker müssen erhalten bleiben; insbesondere verweisen die Rast-Regeln auf `Schusswaffen.md#subsec-schusswaffen`.
+- `Grosse_Waffen.md` und `Tiere.md` enthalten zusätzlich zu Tabellen eigene Regeltexte. Diese Texte müssen bei der Umstellung im Buch erhalten bleiben.
+- Der PDF-Filter erkennt Waffentabellen anhand der sechs Spaltenüberschriften `Waffenname`, `TP`, `RW`, `WM`, `Härte` und `Eigenschaften`. Die generierten Tabellen sollen diese Überschriften beibehalten.
+- Der XML-Abgleich sucht Waffen rekursiv, leitet ihre Kategorie bisher aber aus Zwischenzeilen innerhalb der Tabelle ab. Bei Tabellen pro Talent muss die Kategorie stattdessen aus der jeweiligen Talentüberschrift übernommen oder ausdrücklich als nicht unterstützt gemeldet werden.
+- Der bestehende Regelbuch-Selbsttest prüft die vier Tabellen in `Grosse_Waffen.md` direkt und muss bei deren Migration angepasst werden.
+
 ## Content and Link Impact
 
 Generierte Talentnoten können neue Vault-Dateien sein; bestehende Dateien, IDs, Wikilinks, Anker und Buch-Includes werden gezielt migriert. Alte Links dürfen nicht ins Leere zeigen und alte Tabellen nicht zusätzlich im PDF erscheinen. Der Hinweis gehört an den Anfang des Waffenkapitels.
