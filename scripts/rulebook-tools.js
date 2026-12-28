@@ -321,6 +321,35 @@ function preserveIntentionalPdfSpacing(content) {
   return output.join("\n");
 }
 
+function removeVaultOnlyBlocks(content) {
+  const lines = content.split("\n"), output = [];
+  let hidden = false, fence = null;
+  for (const line of lines) {
+    const marker = line.trim();
+    const fenceLine = /^ {0,3}(`{3,}|~{3,})(.*)$/.exec(line);
+    if (fence) {
+      if (!hidden) output.push(line);
+      if (fenceLine && fenceLine[1][0] === fence[0] && fenceLine[1].length >= fence.length && !fenceLine[2].trim()) fence = null;
+      continue;
+    }
+    if (fenceLine) {
+      fence = fenceLine[1];
+      if (!hidden) output.push(line);
+      continue;
+    }
+    if (marker === "<!-- pdf-exclude:start -->") {
+      if (hidden) throw new Error("Verschachtelte pdf-exclude-Markierung");
+      hidden = true;
+      if (output.length && !output[output.length - 1].trim()) output.pop();
+    } else if (marker === "<!-- pdf-exclude:end -->") {
+      if (!hidden) throw new Error("pdf-exclude-Ende ohne Anfang");
+      hidden = false;
+    } else if (!hidden) output.push(line);
+  }
+  if (hidden) throw new Error("pdf-exclude-Bereich nicht geschlossen");
+  return output.join("\n");
+}
+
 function buildPdf(root = ROOT) {
   const { config, files } = resolveConfiguredBook(root);
   if (!config.output) throw new Error("book.yaml is missing output.file.");
@@ -334,7 +363,7 @@ function buildPdf(root = ROOT) {
       chapterBreakPending = true;
       continue;
     }
-    const content = preserveIntentionalPdfSpacing(normalizeTableStarts(splitFrontmatter(fs.readFileSync(file, "utf8")).body
+    const content = preserveIntentionalPdfSpacing(normalizeTableStarts(removeVaultOnlyBlocks(splitFrontmatter(fs.readFileSync(file, "utf8")).body)
       .replace(EMBED_RE, "")
       .replace(/<!--[\s\S]*?-->/g, "")
       .replace(/^\*\*Regelbuchnavigation:\*\*.*$/gm, "")
@@ -440,6 +469,17 @@ function selfTest() {
   assert.match(weaponFilter.stdout, /x: 1\.25in/);
   assert.match(weaponFilter.stdout, /\[A\],\s+#link\("b"\)\[B\]/);
   assert.strictEqual(normalizeTableStarts("Text\n| A | B |\n| --- | --- |\n| 1 | 2 |"), "Text\n\n| A | B |\n| --- | --- |\n| 1 | 2 |");
+  const vaultOnly = "Regeltext\n\n<!-- pdf-exclude:start -->\n\n- [Navigation](ziel.md)\n\n<!-- pdf-exclude:end -->\n\n- Reguläre Liste";
+  assert.strictEqual(removeVaultOnlyBlocks(vaultOnly), "Regeltext\n\n- Reguläre Liste");
+  assert.throws(() => removeVaultOnlyBlocks("<!-- pdf-exclude:start -->\nText"), /nicht geschlossen/);
+  assert.throws(() => removeVaultOnlyBlocks("<!-- pdf-exclude:end -->"), /ohne Anfang/);
+  assert.throws(() => removeVaultOnlyBlocks("<!-- pdf-exclude:start -->\n<!-- pdf-exclude:start -->"), /Verschachtelte/);
+  const markerExample = "```md\n<!-- pdf-exclude:start -->\nText\n<!-- pdf-exclude:end -->\n```";
+  assert.strictEqual(removeVaultOnlyBlocks(markerExample), markerExample);
+  const combat = fs.readFileSync(path.join(VAULT, "rules/06_kampf/06_Kampf.md"), "utf8");
+  const combatPdf = removeVaultOnlyBlocks(combat);
+  assert.match(combatPdf, /Schleichnagriffe zählen immer/);
+  assert.doesNotMatch(combatPdf, /\[Haupt Nebenwaffen\]\(Haupt_Nebenwaffen\.md\)/);
   const fencedTable = "```\nText\n| A | B |\n| --- | --- |\n```";
   assert.strictEqual(normalizeTableStarts(fencedTable), fencedTable);
   const largeWeapons = fs.readFileSync(path.join(VAULT, "rules/06_kampf/waffen/Waffen_nach_Talent.md"), "utf8");

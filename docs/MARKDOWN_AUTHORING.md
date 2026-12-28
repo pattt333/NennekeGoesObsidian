@@ -120,6 +120,19 @@ Die Hauptüberschrift (#) benennt die Notiz. Unterabschnitte beginnen mit ##; si
 
 ## Verweise und Navigation
 
+Reine Navigationslisten für Obsidian und Docsify können im PDF ausgeblendet werden. Setze dazu eigene Kommentarzeilen direkt vor und hinter die Liste:
+
+~~~markdown
+<!-- pdf-exclude:start -->
+
+- [Kampf](Kampf.md)
+- [Waffen](Waffen.md)
+
+<!-- pdf-exclude:end -->
+~~~
+
+Die Links bleiben im Vault sichtbar. Im PDF entfällt ausschließlich der markierte Bereich; normale Links und Listen bleiben erhalten. Verwende die Marker nur für Navigation und schließe jeden Bereich vollständig ab.
+
 Für die Leseransicht bleiben relative Markdown-Links der Standard:
 
 ~~~markdown

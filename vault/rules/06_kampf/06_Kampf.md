@@ -187,6 +187,8 @@ Gelingt sie, gelten die Opfer als überrascht und in der ersten Kampfrunde des K
 
 Schleichnagriffe zählen immer als im Kampfgetümmel abgegeben.
 
+<!-- pdf-exclude:start -->
+
 - [Haupt Nebenwaffen](Haupt_Nebenwaffen.md)
 
 - [Angriff Verteidigung](Angriff_Verteidigung.md)
@@ -198,6 +200,8 @@ Schleichnagriffe zählen immer als im Kampfgetümmel abgegeben.
 - [Kampfmanover](Kampfmanover.md)
 
 - [Waffen](waffen/Waffen.md)
+
+<!-- pdf-exclude:end -->
 
 ---
 
