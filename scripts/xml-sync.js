@@ -6,6 +6,7 @@ const crypto = require('node:crypto');
 const { parseDatabase, updateEntry } = require('./xml-database');
 const { extractVaultRules, buildCandidateIndex, findCandidates } = require('./xml-rule-map.cjs');
 const { reviewRules, validateResponse, DEFAULT_MODEL, PROMPT_VERSION } = require('./xml-deepseek');
+const { validateSnapshot, matchWeapons } = require('./xml-sheet-weapons');
 
 const root = path.resolve(__dirname, '..');
 const xmlPath = path.join(root, 'integration/heldensoftware/nenneke_regeln.xml');
@@ -13,6 +14,7 @@ const mapPath = path.join(root, 'integration/heldensoftware/rule-mapping.json');
 const reportDir = path.join(root, 'build/xml-sync');
 const reportPath = path.join(reportDir, 'report.md');
 const cachePath = path.join(reportDir, 'review-cache.json');
+const weaponSnapshotPath = path.join(root, 'integration/weapon-sheet/weapons.json');
 const supported = new Set(['Vorteil', 'Fertigkeit', 'Talent', 'Waffe', 'ÜbernatürlicheFertigkeit', 'Regel']);
 const oneLine = text => String(text ?? '').replace(/[\r\n]+/g, ' ').replace(/\|/g, '\\|').trim();
 const keyOf = x => `${x.type}\u0000${x.name}`;
@@ -74,7 +76,32 @@ function weaponChanges(source, entry) {
   const wm = /^([+-]?\d+)\s*\/\s*([+-]?\d+)$/.exec(f.wm || '');
   if (wm) { compare('wm', +wm[1]); compare('wmVt', +wm[2]); }
   else if (entry.fields.fk === '1' && /^[+-]?\d+$/.test(f.wm || '')) compare('wm', Number(f.wm));
+  if (f.lz && f.lz !== 'x') {
+    if (/^\d+$/.test(f.lz)) compare('lz', Number(f.lz));
+  }
+  if (typeof f.eigenschaften === 'string' && typeof entry.text === 'string') {
+    const properties = f.eigenschaften.split(';').map(s => s.trim()).filter(Boolean);
+    if (f.lz === 'x' && !properties.some(p => /^ladezeit(?:\s*\(|$)/iu.test(p))) properties.push('Ladezeit');
+    const text = properties.join(', ');
+    if (entry.text !== text) result.push({field:'text', before:entry.text, after:text});
+  }
   return result;
+}
+
+function weaponFieldIssues(source, entry) {
+  const f = source.fields, issues = [];
+  if (!/^(\d+)[Ww](\d+)(?:\s*([+-])\s*(\d+))?$/.test(f.tp || '')) issues.push('TP nicht übertragbar');
+  if (!/^\d+$/.test(f.rw || '')) issues.push('RW nicht übertragbar');
+  if (!/^\d+$/.test(f.haerte || '')) issues.push('Härte nicht übertragbar');
+  if (!/^([+-]?\d+)\s*\/\s*([+-]?\d+)$/.test(f.wm || '') &&
+      !(entry.fields.fk === '1' && /^[+-]?\d+$/.test(f.wm || ''))) issues.push('WM nicht übertragbar');
+  if (f.lz && f.lz !== 'x' && (!/^\d+$/.test(f.lz) || !Object.hasOwn(entry.fields, 'lz'))) issues.push('Ladezeit nicht übertragbar');
+  for (const field of ['würfel', 'würfelSeiten', 'plus', 'rw', 'härte', 'wm']) {
+    if (!Object.hasOwn(entry.fields, field)) issues.push(`XML-Attribut ${field} fehlt`);
+  }
+  if (/^([+-]?\d+)\s*\/\s*([+-]?\d+)$/.test(f.wm || '') && !Object.hasOwn(entry.fields, 'wmVt')) issues.push('XML-Attribut wmVt fehlt');
+  if (typeof entry.text !== 'string') issues.push('Waffeneigenschaften nicht sicher ersetzbar');
+  return issues;
 }
 
 function ruleFieldChanges(source, entry) {
@@ -159,15 +186,54 @@ async function main() {
   let xml = fs.readFileSync(xmlPath, 'utf8');
   const original = xml;
   const entries = parseDatabase(xml).entries;
-  const rules = extractVaultRules(root);
+  const rules = extractVaultRules(root).filter(rule => rule.type !== 'Waffe');
   const mapping = JSON.parse(fs.readFileSync(mapPath, 'utf8'));
-  const found = identify(entries, rules, mapping);
+  const found = identify(entries.filter(entry => entry.type !== 'Waffe'), rules, mapping);
   const report = ['# Sephrasto-Regelabgleich', '',
     `XML-Einträge: ${entries.length}; extrahierte Regelkandidaten: ${rules.length}.`,
     `Zuordnungen: ${found.matched.length}; mögliche Umbenennungen: ${found.renamed.length}; mehrdeutig: ${found.ambiguous.length}; XML ohne eindeutige Regelzuordnung: ${found.missing.length}; Regelkandidaten ohne Zuordnung: ${found.sourceOnly.length}.`,
     '', 'Ein eindeutiger Namensvorschlag ist keine bestätigte Identität. Fehlende Zuordnungen können XML-exklusive oder noch nicht unterstützte Inhalte sein. Änderungen müssen geprüft werden.', '',
     '## Festgestellte Feldabweichungen', ''];
   let countChanged = 0, fieldDifferences = 0, pending = 0;
+  const excludedWeapons = new Set((mapping.excludedXml || []).filter(item => item.type === 'Waffe').map(item => item.name));
+  const weaponEntries = entries.filter(entry => entry.type === 'Waffe' && !excludedWeapons.has(entry.name));
+  if (weaponEntries.length) {
+    try {
+      const snapshot = validateSnapshot(JSON.parse(fs.readFileSync(weaponSnapshotPath, 'utf8')));
+      const weapons = matchWeapons(weaponEntries, snapshot);
+      report.push('', '### Waffen aus geprüftem Sheet-Snapshot', '');
+      for (const {weapon, entry} of weapons.matched) {
+        const source = {fields:weapon};
+        for (const issue of weaponFieldIssues(source, entry)) {
+          report.push(`- Offen: Waffe ${oneLine(entry.name)}, Sheet-Zeile ${weapon.row}: ${issue}.`);
+          pending++;
+        }
+        for (const change of weaponChanges(source, entry)) {
+          fieldDifferences++;
+          report.push(`- **Waffe: ${oneLine(entry.name)}** (Sheet-Zeile ${weapon.row}): ${change.field} ${oneLine(change.before)} → ${oneLine(change.after)}.`);
+          try {
+            const next = updateEntry(xml, {type:'Waffe', name:entry.name, field:change.field, value:change.after});
+            if (next !== xml) { xml = next; countChanged++; }
+          } catch (error) { report.push(`  - Nicht angewendet: ${oneLine(error.message)}`); pending++; }
+        }
+      }
+      for (const item of weapons.ambiguous) {
+        report.push(`- Offen: mehrdeutige Waffen-Zuordnung: ${item.weapons.map(w => `${oneLine(w.name)} (Zeile ${w.row})`).join(', ')} — ${oneLine(item.reason)}.`); pending++;
+      }
+      for (const item of weapons.sheetOnly) {
+        report.push(`- Offen: Sheet-Waffe ${oneLine(item.weapon.name)} (Zeile ${item.weapon.row}): ${oneLine(item.reason)}.`); pending++;
+      }
+      for (const item of weapons.xmlOnly) {
+        report.push(`- Offen: XML-Waffe ${oneLine(item.entry.name)}: ${oneLine(item.reason)}.`); pending++;
+      }
+      for (const item of weapons.skipped) {
+        report.push(`- Offen: ausgelassene Sheet-Zeile ${item.row}, ${oneLine(item.name)}: ${oneLine(item.reason)}.`); pending++;
+      }
+    } catch (error) {
+      report.push(`- Offen: Waffen-Snapshot nicht verfügbar oder ungültig: ${oneLine(error.message)}. Keine Waffenänderungen.`);
+      pending++;
+    }
+  }
   for (const item of found.matched) {
     for (const change of ruleFieldChanges(item.source, item.entry)) {
       fieldDifferences++;
@@ -187,7 +253,6 @@ async function main() {
       ? /\*\*EP-Wert:\*\*\s*([^\n]+)/u.exec(item.source.text)?.[1]?.trim() : null;
     if (epText && Object.hasOwn(item.entry.fields, 'kosten'))
       fields.push(`EP-Wert (Regelwerk: ${oneLine(epText)}; XML: ${oneLine(item.entry.fields.kosten)})`);
-    if (item.entry.type === 'Waffe' && item.entry.text?.trim()) fields.push('Waffeneigenschaften');
     if (!fields.length) continue;
     uncheckedFields++;
     report.push(`- **${oneLine(item.entry.type)}: ${oneLine(item.entry.name)}** — ${fields.join(', ')} (${oneLine(item.source.source)}:${item.source.line}) nicht automatisch abgeglichen.`);
@@ -196,7 +261,7 @@ async function main() {
   report.push('', '## Prüfung freier Texte', '');
   const limited = found.matched.filter(x => x.source.fields?.nameOnly || x.source.fields?.partial);
   for (const item of limited) report.push(`- Offen: **${oneLine(item.entry.type)}: ${oneLine(item.entry.name)}** besitzt keinen vollständigen, eindeutig abgrenzbaren Beschreibungstext.`);
-  const eligible = found.matched.filter(x => !x.source.fields?.nameOnly && !x.source.fields?.partial && typeof x.entry.text === 'string' && (x.entry.type === 'Waffe' ? x.source.fields?.eigenschaften?.trim() : x.source.text.trim()));
+  const eligible = found.matched.filter(x => !x.source.fields?.nameOnly && !x.source.fields?.partial && typeof x.entry.text === 'string' && x.source.text.trim());
   const configuredLimit = Number(process.env.XML_SYNC_LIMIT || 0);
   if (!Number.isInteger(configuredLimit) || configuredLimit < 0) throw new Error('XML_SYNC_LIMIT muss eine nichtnegative ganze Zahl sein.');
   const selected = configuredLimit ? eligible.slice(0, configuredLimit) : eligible;

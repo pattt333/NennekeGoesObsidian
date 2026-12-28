@@ -7,3 +7,9 @@ Die Datei `vault/rules/06_kampf/waffen/Waffen_nach_Talent.md` wird automatisch e
 Aktiviere die Google Sheets API und hinterlege den API-Schlüssel als Repository-Secret `GOOGLE_SHEETS_API_KEY`. Beschränke ihn auf die Sheets API. Das Blatt „Gegenstände“ muss über den Link lesbar sein. Erlaube GitHub Actions das Erstellen von Pull Requests oder hinterlege einen Repository-Token mit Schreibrechten für Contents und Pull Requests als `WEAPON_SYNC_GITHUB_TOKEN`.
 
 Unter Actions → Waffentabellen prüfen lässt sich der Lauf auf main starten. Der Zeitplan steht in `.github/workflows/weapon-sheet.yml` und ist montags um 05:17 UTC eingestellt. Jeder Vorschlag erhält einen eigenen Branch. Prüfe vor dem Merge die Änderungen und Kommentare. Bei mehreren offenen Vorschlägen schließe veraltete PRs. Bei unbrauchbarer Quelle zeigt der Lauf den Fehler. Nach der Korrektur im Sheet erneut starten. Der PDF-Build läuft separat nach dem Merge.
+
+## Weitergabe an die Heldensoftware
+
+Der Waffen-Sync erzeugt aus demselben Abruf einen versionierten Snapshot für den XML-Abgleich und die Markdown-Tabellen. Beide stehen im Waffen-Prüf-PR zur Prüfung bereit. Die Waffeneigenschaften stammen aus Spalte I. Allgemeine Beschreibungen aus BY werden nicht gelesen oder in die XML übernommen.
+
+Nach dem Merge verwendet der XML-Abgleich den freigegebenen Snapshot. Fehlende oder mehrdeutige Zuordnungen und nicht sicher übertragbare Werte erscheinen im Prüfbericht. Bei einem Fehler der gesamten Quelle bleibt der bisherige Stand erhalten. Änderungen an der XML werden separat geprüft. Der XML-Upload nach Nextcloud folgt nach dem Merge der XML-Änderung.

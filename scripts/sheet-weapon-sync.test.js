@@ -12,6 +12,12 @@ test('Talentvarianten, Formelergebnisse, Ladezeit und Fehler im selben Snapshot'
     crew, ['Bögen', 'Defekt', '#REF!', ...crew.slice(3)], ['', '', '0', '', '-', '', '0/0', '10']];
   const result = generate({ values });
   assert.equal(result.report.weapons, 3);
+  assert.equal(result.snapshot.version, 1);
+  assert.deepEqual(result.snapshot.weapons[0], {
+    row: 3, talent: 'Alle Nahkampftalente', name: 'Crew', k: '12', tp: '3W6+2',
+    rw: '1', lz: 'x', wm: '0/0', haerte: '10', eigenschaften: 'Unbekannt; Leicht(2);'
+  });
+  assert.deepEqual(result.snapshot.skipped, result.report.skipped);
   assert.deepEqual(result.report.skipped.map(item => item.row), [6, 7]);
   assert.match(result.markdown, /\*\*Crew \(K12\)\*\* \| 3W6\+2/);
   assert.match(result.markdown, /Crew \(Fernkampf\) \(K12\)/);

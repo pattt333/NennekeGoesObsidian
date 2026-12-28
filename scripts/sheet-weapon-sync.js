@@ -22,6 +22,7 @@ function generate({ values }) {
   }
   const groups = new Map();
   const skipped = [];
+  const profiles = [];
   let weapons = 0;
   for (const [index, raw] of values.entries()) {
     if (index < 2) continue;
@@ -44,6 +45,7 @@ function generate({ values }) {
     if (lz) properties.unshift('Ladezeit: ' + lz);
     const fields = [tp || '-', rw, wm, hardness, properties.join(', ')].map(escapeCell);
     groups.get(group).set(key, '| **' + escapeCell(name) + ' (K' + k + ')** | ' + fields.join(' | ') + ' |');
+    profiles.push({ row: index + 1, talent: group, name, k, tp, rw, lz, wm, haerte: hardness, eigenschaften: modifiers });
     weapons++;
   }
   if (!weapons) throw new Error('Keine verwendbaren Waffenprofile');
@@ -54,12 +56,13 @@ function generate({ values }) {
       '| **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |',
       '| --- | --- | --- | --- | --- | --- |', ...profiles.values(), '');
   }
-  return { markdown: lines.join('\n'), report: { groups: [...groups.keys()], weapons, skipped } };
+  return { markdown: lines.join('\n'), report: { groups: [...groups.keys()], weapons, skipped },
+    snapshot: { version: 1, weapons: profiles, skipped } };
 }
 
 async function main() {
   const { values: options } = parseArgs({ options: {
-    input: { type: 'string' }, output: { type: 'string' }, report: { type: 'string' }
+    input: { type: 'string' }, output: { type: 'string' }, report: { type: 'string' }, snapshot: { type: 'string' }
   } });
   if (!options.output || !options.report) throw new Error('--output und --report erforderlich');
   let data;
@@ -75,10 +78,12 @@ async function main() {
     if (!response.ok) throw new Error('Google Sheets HTTP ' + response.status);
     data = await response.json();
   }
-  const { markdown, report } = generate(data);
+  const { markdown, report, snapshot } = generate(data);
   fs.mkdirSync(path.dirname(options.report), { recursive: true });
+  if (options.snapshot) fs.mkdirSync(path.dirname(options.snapshot), { recursive: true });
   fs.writeFileSync(options.output, markdown);
   fs.writeFileSync(options.report, JSON.stringify(report, null, 2) + '\n');
+  if (options.snapshot) fs.writeFileSync(options.snapshot, JSON.stringify(snapshot, null, 2) + '\n');
 }
 
 module.exports = { generate };

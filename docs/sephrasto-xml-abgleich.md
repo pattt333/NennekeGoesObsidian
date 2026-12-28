@@ -2,6 +2,14 @@
 
 Die Datei `integration/heldensoftware/nenneke_regeln.xml` ist die im Repository gepflegte Sephrasto-XML. Sie wurde unverändert aus der bereitgestellten, funktionierenden Datei übernommen. Einstellungen, Plugins, Skripte und andere nicht betroffene Inhalte bleiben erhalten. Die Markdown-Regeln im Vault sind die Grundlage für Regeländerungen.
 
+## Waffen aus Google Sheets
+
+Für Waffen ist der im Repository geprüfte Snapshot des Blatts `Gegenstände` die Quelle. Er stammt aus demselben Abruf der Spalten A–I wie die Markdown-Tabellen. Spalte I enthält die Waffeneigenschaften. Sie werden im bisherigen Text des `<Waffe>`-Elements abgeglichen. Die allgemeinen Beschreibungen aus BY bleiben unberücksichtigt. Für die Übernahme der Eigenschaften ist keine KI nötig.
+
+Nach dem Merge des Waffen-Prüf-PRs vergleicht der XML-Workflow den freigegebenen Snapshot mit den vorhandenen Waffen. Name, Talent und Varianten dienen der Zuordnung. Abweichende Bezeichnungen können über eine ausdrückliche Zuordnung geklärt werden. Fehlende oder mehrdeutige Zuordnungen sowie nicht übertragbare Werte stehen im Prüfbericht. Der betroffene XML-Eintrag oder das betroffene Feld bleibt erhalten. Bei einem fehlenden oder beschädigten Snapshot werden keine Waffenwerte geleert.
+
+Neue und nicht mehr zugeordnete Einträge werden zur Prüfung gemeldet. Die automatische Übernahme legt keine Waffen an und löscht keine. Änderungen an der XML erscheinen im separaten XML-Prüf-PR. Nach dessen Merge wird die XML wie bisher nach Nextcloud hochgeladen. Die übrigen Regeltypen behalten ihren bisherigen Abgleich.
+
 Der XML-Abgleich sucht zu Regelstellen passende XML-Einträge und dokumentiert Abweichungen sowie unklare oder noch nicht geprüfte Stellen. Sein Bericht ist eine Arbeitshilfe: Ein eindeutiger Namensvorschlag ist keine bestätigte Identität. Er ersetzt die inhaltliche Prüfung der vorgeschlagenen Änderungen nicht. Der Vollabgleich wird erneut ausgeführt, sodass bestehende offene Abweichungen nicht allein wegen unveränderter Markdown-Dateien verschwinden.
 
 Die versionierte Datei `integration/heldensoftware/rule-mapping.json` enthält ausdrücklich festgelegte Zuordnungen und die Regel für Namenskandidaten. Mehrdeutige Zuordnungen, Umbenennungen und XML-Einträge ohne Gegenstück werden gemeldet statt automatisch gelöscht oder umbenannt. Bewusst ausgenommene XML-Einträge können dort unter `excludedXml` mit `type`, `name` und `reason` festgehalten werden; für `excludedRules` kommt die `sourceId` hinzu. Ohne ausdrückliche Begründung wird nichts ausgeschlossen.

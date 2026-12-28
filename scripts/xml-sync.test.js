@@ -124,7 +124,7 @@ test('Abgleich mit simulierter KI erzeugt begrenzte XML-Vorschläge und behält 
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'nenneke-xml-test-'));
   const put = (file, content) => { const p = path.join(dir, file); fs.mkdirSync(path.dirname(p), {recursive:true}); fs.writeFileSync(p, content); };
   try {
-    for (const file of ['xml-sync.js', 'xml-database.js', 'xml-deepseek.js', 'xml-rule-map.cjs'])
+    for (const file of ['xml-sync.js', 'xml-database.js', 'xml-deepseek.js', 'xml-rule-map.cjs', 'xml-sheet-weapons.js'])
       put(`scripts/${file}`, fs.readFileSync(path.join(__dirname, file), 'utf8'));
     const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE xsl:stylesheet [<!ENTITY nbsp "&#160;">]>\n<Datenbank>\n<Einstellung name="Skript">print(&quot;unverändert&quot;)</Einstellung>\n<Vorteil name="Glück" kosten="10">Alt</Vorteil>\n</Datenbank>\n`;
     put('integration/heldensoftware/nenneke_regeln.xml', xml);
@@ -143,5 +143,39 @@ test('Abgleich mit simulierter KI erzeugt begrenzte XML-Vorschläge und behält 
     const report = fs.readFileSync(path.join(dir, 'build/xml-sync/report.md'), 'utf8');
     assert.match(report, /Regeltext geändert/);
     assert.doesNotMatch(report, /Keine automatisiert erkannten Abweichungen\.[\s\S]*Festgestellte Feldabweichungen/);
+  } finally { fs.rmSync(dir, {recursive:true, force:true}); }
+});
+
+test('Sheet-Waffen werden ohne KI abgeglichen und bei fehlendem Snapshot erhalten', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'nenneke-sheet-xml-test-'));
+  const put = (file, content) => { const p = path.join(dir, file); fs.mkdirSync(path.dirname(p), {recursive:true}); fs.writeFileSync(p, content); };
+  try {
+    for (const file of ['xml-sync.js', 'xml-database.js', 'xml-deepseek.js', 'xml-rule-map.cjs', 'xml-sheet-weapons.js'])
+      put(`scripts/${file}`, fs.readFileSync(path.join(__dirname, file), 'utf8'));
+    const xml = '<Datenbank>\n<Waffe name="Bogen &amp; Pfeil" talent="Bögen" würfel="1" würfelSeiten="6" plus="0" rw="2" wm="0" wmVt="0" härte="8" fk="1">Alt</Waffe>\n<Waffe name="Faust" talent="Unbewaffnet" würfel="1" würfelSeiten="6" plus="0" rw="0" wm="0" wmVt="0" härte="5" fk="0">Alt</Waffe>\n<Einstellung name="Skript">unverändert</Einstellung>\n</Datenbank>';
+    const xmlFile = 'integration/heldensoftware/nenneke_regeln.xml';
+    put(xmlFile, xml);
+    put('vault/rules/.keep', '');
+    put('integration/heldensoftware/rule-mapping.json', '{}');
+    put('mock-fetch.cjs', `globalThis.fetch = async () => { throw new Error('Unerwartete KI-Anfrage'); };`);
+    const args = ['-r', path.join(dir, 'mock-fetch.cjs'), path.join(dir, 'scripts/xml-sync.js')];
+    const env = {...process.env, DEEPSEEK_API_KEY:'test', XML_SYNC_DRY_RUN:'0', XML_SYNC_LIMIT:'0'};
+    const run = () => spawnSync(process.execPath, args, {encoding:'utf8', env});
+    const readXml = () => fs.readFileSync(path.join(dir, xmlFile), 'utf8');
+    const readReport = () => fs.readFileSync(path.join(dir, 'build/xml-sync/report.md'), 'utf8');
+    assert.equal(run().status, 2);
+    assert.equal(readXml(), xml);
+    assert.match(readReport(), /Waffen-Snapshot nicht verfügbar oder ungültig/);
+    const profile = {row:3, name:'Bogen & Pfeil', talent:'Bögen', k:'10', tp:'2W6+3', rw:'4', lz:'', wm:'-2', haerte:'9', eigenschaften:'A & B; <selten>'};
+    const fist = {...profile, row:4, name:'Faust', talent:'Unbewaffnet', tp:'1W6', rw:'0', wm:'0/0', haerte:'5', eigenschaften:''};
+    put('integration/weapon-sheet/weapons.json', JSON.stringify({version:1, weapons:[profile, fist], skipped:[]}));
+    const result = run();
+    assert.equal(result.status, 0, result.stderr + readReport());
+    const changed = readXml();
+    assert.match(changed, /würfel="2" würfelSeiten="6" plus="3" rw="4" wm="-2"/);
+    assert.match(changed, /härte="9" fk="1">A &amp; B, &lt;selten&gt;<\/Waffe>/);
+    assert.match(changed, /härte="5" fk="0"><\/Waffe>/);
+    assert.match(changed, /<Einstellung name="Skript">unverändert<\/Einstellung>/);
+    assert.doesNotMatch(readReport(), /Unerwartete KI-Anfrage/);
   } finally { fs.rmSync(dir, {recursive:true, force:true}); }
 });
