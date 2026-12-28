@@ -39,6 +39,8 @@ Nutze Überschriften in der Reihenfolge #, ## und bei Bedarf ###. Tabellen bleib
 
 Im PDF erhält jede Markdown-Tabelle automatisch ein vollständiges, dezentes Raster: alle Zeilen und Spalten sind durch feine graue Linien getrennt. Dafür ist keine besondere Markdown-Syntax nötig; Obsidian und Docsify zeigen die Tabelle weiterhin mit ihrer eigenen Darstellung.
 
+Das PDF verwendet A4. Tabellen können über Seiten umbrechen und ihre Kopfzeile wiederholen; sie erhalten bei Bedarf bis auf ungefähr 1 cm Seitenrand Platz. Tabellen mit den Spalten `Waffenname`, `TP`, `RW`, `WM`, `Härte` und `Eigenschaften` bekommen automatisch breitere Textspalten. Sehr breite Tabellen oder einzelne extrem lange Inhalte sollten nach der PDF-Erstellung weiterhin visuell geprüft werden.
+
 Regelboxen, Beispiele und Hinweise verwenden eine klare Zwischenüberschrift:
 
 ~~~markdown

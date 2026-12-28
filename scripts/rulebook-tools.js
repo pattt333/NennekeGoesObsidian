@@ -11,6 +11,8 @@ const { spawnSync } = require("child_process");
 const ROOT = path.resolve(__dirname, "..");
 const VAULT = path.join(ROOT, "vault");
 const HEALTH_SEGMENT_FILTER = path.join(ROOT, "scripts", "health-segment-tables.lua");
+const WEAPON_TABLE_FILTER = path.join(ROOT, "scripts", "pdf-weapon-tables.lua");
+const PDF_LAYOUT_METADATA = path.join(ROOT, "scripts", "pdf-layout.yaml");
 const PDF_TYPOGRAPHY_FILTER = path.join(ROOT, "scripts", "pdf-typography.lua");
 const RULE_EXAMPLE_FILTER = path.join(ROOT, "scripts", "pdf-rule-examples.lua");
 const EXTRA_PDF_SPACING = "```{=typst}\n#v(0.85em)\n```";
@@ -261,6 +263,27 @@ function resolveConfiguredBook(root = ROOT) {
   return { config, files: resolveBookTree(entrypoint, VAULT) };
 }
 
+function normalizeTableStarts(content) {
+  const lines = content.split(/\r?\n/);
+  const output = [];
+  let fence = null;
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    const marker = /^ {0,3}(`{3,}|~{3,})/.exec(line);
+    if (marker) {
+      if (!fence) fence = { char: marker[1][0], length: marker[1].length };
+      else if (marker[1][0] === fence.char && marker[1].length >= fence.length) fence = null;
+      output.push(line);
+      continue;
+    }
+    if (!fence && /^ {0,3}\|.*\|\s*$/.test(line) &&
+        /^ {0,3}\|\s*:?-{3,}/.test(lines[i + 1] || "") &&
+        output.length && output[output.length - 1].trim()) output.push("");
+    output.push(line);
+  }
+  return output.join("\n");
+}
+
 function preserveIntentionalPdfSpacing(content) {
   const lines = content.split(/\r?\n/);
   const output = [];
@@ -311,13 +334,13 @@ function buildPdf(root = ROOT) {
       chapterBreakPending = true;
       continue;
     }
-    const content = preserveIntentionalPdfSpacing(splitFrontmatter(fs.readFileSync(file, "utf8")).body
+    const content = preserveIntentionalPdfSpacing(normalizeTableStarts(splitFrontmatter(fs.readFileSync(file, "utf8")).body
       .replace(EMBED_RE, "")
       .replace(/<!--[\s\S]*?-->/g, "")
       .replace(/^\*\*Regelbuchnavigation:\*\*.*$/gm, "")
       .replace(/(?:\r?\n\s*---\s*)+$/g, "")
       .replace(/^(\*\*[^*\r\n]+:\*\*)\r?\n(?=-\s)/gm, "$1\n\n")
-      .trim());
+      .trim()));
     if (!content) continue;
     if (chapterBreakPending) {
       parts.push("\`\`\`{=typst}\n#pagebreak()\n\`\`\`");
@@ -330,7 +353,7 @@ function buildPdf(root = ROOT) {
   const output = path.resolve(root, config.output);
   fs.writeFileSync(intermediate, combined, "utf8");
   fs.mkdirSync(path.dirname(output), { recursive: true });
-  const result = spawnSync("pandoc", [intermediate, "--from=markdown+raw_html", "--lua-filter", PDF_TYPOGRAPHY_FILTER, "--lua-filter", HEALTH_SEGMENT_FILTER, "--lua-filter", RULE_EXAMPLE_FILTER, "--output", output, "--toc", "--number-sections", "--top-level-division=chapter", `--pdf-engine=${config.pdfEngine}`, "--metadata", `title=${config.title}`, "--metadata", "lang=de-DE"], { cwd: root, encoding: "utf8" });
+  const result = spawnSync("pandoc", [intermediate, "--from=markdown+raw_html", "--metadata-file", PDF_LAYOUT_METADATA, "--lua-filter", PDF_TYPOGRAPHY_FILTER, "--lua-filter", WEAPON_TABLE_FILTER, "--lua-filter", HEALTH_SEGMENT_FILTER, "--lua-filter", RULE_EXAMPLE_FILTER, "--output", output, "--toc", "--number-sections", "--top-level-division=chapter", `--pdf-engine=${config.pdfEngine}`, "--metadata", `title=${config.title}`, "--metadata", "lang=de-DE"], { cwd: root, encoding: "utf8" });
   if (result.error) throw new Error(`Could not run pandoc: ${result.error.message}`);
   if (result.status !== 0) throw new Error(result.stderr || "Pandoc PDF build failed.");
   return { output, files };
@@ -405,6 +428,24 @@ function selfTest() {
   if (segmentFilter.status !== 0) throw new Error(segmentFilter.stderr || "Health segment filter test failed.");
   assert.match(segmentFilter.stdout, /fill: rgb\("#f89883"\)/);
   assert.match(segmentFilter.stdout, /fill: rgb\("#80fa99"\)/);
+  const weaponFilter = spawnSync("pandoc", ["--from=markdown+raw_html", "--to=typst", "--standalone", "--metadata-file", PDF_LAYOUT_METADATA, "--lua-filter", PDF_TYPOGRAPHY_FILTER, "--lua-filter", WEAPON_TABLE_FILTER], {
+    input: "| **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |\n| --- | --- | --- | --- | --- | --- |\n| **Probe** | 1W6 | 0 | 0/0 | 8 | [A](a),[B](b) |\n",
+    encoding: "utf8",
+  });
+  if (weaponFilter.error) throw new Error(`Could not run weapon table filter test: ${weaponFilter.error.message}`);
+  if (weaponFilter.status !== 0) throw new Error(weaponFilter.stderr || "Weapon table filter test failed.");
+  assert.match(weaponFilter.stdout, /columns: \(24%, 10%, 7%, 8%, 8%, 43%\)/);
+  assert.match(weaponFilter.stdout, /#show figure\.where\(kind: table\): it => block\(width: 100% \+ 4\.35cm, breakable: true\)/);
+  assert.match(weaponFilter.stdout, /paper: "a4"/);
+  assert.match(weaponFilter.stdout, /x: 1\.25in/);
+  assert.match(weaponFilter.stdout, /\[A\],\s+#link\("b"\)\[B\]/);
+  assert.strictEqual(normalizeTableStarts("Text\n| A | B |\n| --- | --- |\n| 1 | 2 |"), "Text\n\n| A | B |\n| --- | --- |\n| 1 | 2 |");
+  const fencedTable = "```\nText\n| A | B |\n| --- | --- |\n```";
+  assert.strictEqual(normalizeTableStarts(fencedTable), fencedTable);
+  const largeWeapons = fs.readFileSync(path.join(VAULT, "rules/06_kampf/waffen/Grosse_Waffen.md"), "utf8");
+  const largeWeaponFilter = spawnSync("pandoc", ["--from=markdown+raw_html", "--to=typst", "--lua-filter", WEAPON_TABLE_FILTER], {input: normalizeTableStarts(largeWeapons), encoding:"utf8"});
+  if (largeWeaponFilter.error || largeWeaponFilter.status !== 0) throw new Error(largeWeaponFilter.stderr || largeWeaponFilter.error?.message || "Large weapon table test failed.");
+  assert.strictEqual((largeWeaponFilter.stdout.match(/columns: \(24%, 10%, 7%, 8%, 8%, 43%\)/g) || []).length, 4);
   assert.strictEqual(preserveIntentionalPdfSpacing("Erster Absatz\n\nZweiter Absatz"), "Erster Absatz\n\nZweiter Absatz");
   assert.strictEqual(preserveIntentionalPdfSpacing("Erster Absatz\n\n\nZweiter Absatz"), `Erster Absatz\n\n${EXTRA_PDF_SPACING}\n\nZweiter Absatz`);
   const fencedCode = "```\nErste Zeile\n\n\nZweite Zeile\n```\n\nDanach";
@@ -432,4 +473,4 @@ function main() {
 
 if (require.main === module) main();
 
-module.exports = { assignIds, buildPdf, exportRag, resolveBookTree, validateLinks, validateMetadata };
+module.exports = { assignIds, buildPdf, exportRag, normalizeTableStarts, resolveBookTree, validateLinks, validateMetadata };
