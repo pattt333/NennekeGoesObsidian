@@ -16,6 +16,8 @@ Kampfvorteile kann jeder Charakter erlernen, der die nötigen Voraussetzungen da
 
 Allgemeine Kampfvorteile haben meist mehrere Eigenschaftsvoraussetzungen. Die anderen Kampfvorteile beziehen sich jeweils auf eine der acht Eigenschaften und besitzen auf ihrer höchsten Stufe meist legendäre Effekte.
 
+<!-- pdf-exclude:start -->
+
 - [KV CH](kampf_vorteile/KV_CH.md)
 
 - [KV FF](kampf_vorteile/KV_FF.md)
@@ -51,6 +53,8 @@ Allgemeine Kampfvorteile haben meist mehrere Eigenschaftsvoraussetzungen. Die an
 - [SCHILDWACHE](kampf_vorteile/SCHILDWACHE.md)
 
 - [RITTER](kampf_vorteile/RITTER.md)
+
+<!-- pdf-exclude:end -->
 
 
 

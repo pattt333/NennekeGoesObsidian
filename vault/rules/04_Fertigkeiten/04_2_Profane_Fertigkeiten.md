@@ -15,6 +15,8 @@ Profane Fertigkeiten können von jedem Charakter genutzt werden. Abgesehen von d
 
 Die Fertigkeiten werden grundsätzlich beschrieben und die jeweiligen Anwendungsgebiete werden aufgelistet.
 
+<!-- pdf-exclude:start -->
+
 - [Arkane Kunste](Profane_Fertigkeiten/Arkane_Kunste.md)
 
 - [Athletik](Profane_Fertigkeiten/Athletik.md)
@@ -46,6 +48,8 @@ Die Fertigkeiten werden grundsätzlich beschrieben und die jeweiligen Anwendungs
 - [Strassenkunde](Profane_Fertigkeiten/Strassenkunde.md)
 
 - [Uberleben](Profane_Fertigkeiten/Uberleben.md)
+
+<!-- pdf-exclude:end -->
 
 
 ---

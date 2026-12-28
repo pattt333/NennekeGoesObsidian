@@ -13,6 +13,8 @@ tags:
 
 Allgemeine Vorteile sind von jedem Helden erwerbbar. Sie besitzten keine Voraussetzungen (außer der Vorteil hat mehrere Stufen, dann ist die jeweils vorhergehende Stufe die Voraussetzung), die ein Held erfüllen muss.
 
+<!-- pdf-exclude:start -->
+
 - [AV Angepasst](allgemeine_vorteile/AV_Angepasst.md)
 
 - [AV BesondererBesitz](allgemeine_vorteile/AV_BesondererBesitz.md)
@@ -54,6 +56,8 @@ Allgemeine Vorteile sind von jedem Helden erwerbbar. Sie besitzten keine Vorauss
 - [AV Zauberer](allgemeine_vorteile/AV_Zauberer.md)
 
 - [AV Zwergennase](allgemeine_vorteile/AV_Zwergennase.md)
+
+<!-- pdf-exclude:end -->
 
 
 ---

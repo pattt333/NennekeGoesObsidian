@@ -70,6 +70,8 @@ Mit Vorteilen und Nachteilen kann der Spieler seinem Charakter mehr Tiefe verlei
 
 **EP-Wert:** Hier werden die Kosten für den Vorteil in EP angegebenen.
 
+<!-- pdf-exclude:start -->
+
 - [001 Allgemeine Vorteile](001_Allgemeine_Vorteile.md)
 
 - [002 ProfaneVorteile](002_ProfaneVorteile.md)
@@ -77,6 +79,8 @@ Mit Vorteilen und Nachteilen kann der Spieler seinem Charakter mehr Tiefe verlei
 - [003 Kampfovrteile](003_Kampfovrteile.md)
 
 - [006 Kampfstile](006_Kampfstile.md)
+
+<!-- pdf-exclude:end -->
 
 ---
 

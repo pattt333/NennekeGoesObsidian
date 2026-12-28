@@ -23,6 +23,8 @@ Das Wechseln des Kampfstils kostet eine Aktion Bereit machen. Jeder Kampfstil be
 
 Mit der vierten Stufe eines Kampfstils erreicht dein Charakter die Meisterschaft dieses Stils. Jeder Kampfstil besitzt vier feste Stufen; auch die vierte Stufe verleiht ausschließlich den in der jeweiligen Tabelle angegebenen festen Vorteil.
 
+<!-- pdf-exclude:start -->
+
 - [Beidhandiger Kampf](kampstile/Beidhandiger_Kampf.md)
 
 - [Kraftvoller Kampf](kampstile/Kraftvoller_Kampf.md)
@@ -38,6 +40,8 @@ Mit der vierten Stufe eines Kampfstils erreicht dein Charakter die Meisterschaft
 - [Schusswaffenkampf](kampstile/Schusswaffenkampf.md)
 
 - [Wurfwaffenkampf](kampstile/Wurfwaffenkampf.md)
+
+<!-- pdf-exclude:end -->
 
 
 ---

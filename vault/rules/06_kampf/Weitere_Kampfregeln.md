@@ -25,7 +25,11 @@ Stacks an Furcht sind kumulativ. Ein Charakter kann maximal 5 Stacks Furcht besi
 
 Furcht kann manche zur Flucht bewegen.
 
+<!-- pdf-exclude:start -->
+
 - [Kommandos](Kommandos.md)
+
+<!-- pdf-exclude:end -->
 
 <a id="subsec-untypischekampfaktionen"></a>
 

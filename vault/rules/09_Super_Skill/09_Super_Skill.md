@@ -95,6 +95,8 @@ Durch den unterschiedlichen Ursprung dieser Energien sind diese auch nicht mit e
 
 Regeltechnisch werden diese beiden Energien unter dem Begriff Übernatürliche Fähigkeiten zusammengefasst. Alle Anwender egal ob Zauberer oder Geweihter erhalten Zugang zu dem abgeleiteten Attribut Energie (Eng). Die Vorteile Zauberer und Geweihter bestimmen jeweils, über die verfügbaren übernatürlichen Fertigkeiten und wie schnell sich diese Energie regeneriert.
 
+<!-- pdf-exclude:start -->
+
 - [super skills](super_skills.md)
 
 - [Energie](Energie.md)
@@ -108,6 +110,8 @@ Regeltechnisch werden diese beiden Energien unter dem Begriff Übernatürliche F
 - [Beschwoerungen](Beschwoerungen.md)
 
 - [Super Vorteile](Super_Vorteile/Super_Vorteile.md)
+
+<!-- pdf-exclude:end -->
 
 ---
 

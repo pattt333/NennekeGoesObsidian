@@ -35,6 +35,8 @@ Bevor alle Manöver aufgelistet werden, die dein Held einsetzen kann bzw. lernen
 
 **EP-Wert:** der EP-Wert des Manövers, falls vorhanden
 
+<!-- pdf-exclude:start -->
+
 - [Basismanover](kampfmanover/Basismanover.md)
 
 - [Nahkmapfspezialmanover](kampfmanover/Nahkmapfspezialmanover.md)
@@ -42,6 +44,8 @@ Bevor alle Manöver aufgelistet werden, die dein Held einsetzen kann bzw. lernen
 - [Fernkampf Basismanover](kampfmanover/Fernkampf_Basismanover.md)
 
 - [Fernkampf Spezialmanover](kampfmanover/Fernkampf_Spezialmanover.md)
+
+<!-- pdf-exclude:end -->
 
 
 ---

@@ -13,6 +13,8 @@ tags:
 
 Diese Vorteile unterstützen deinen Charakter bei körperlichen und geistigen Herausforderungen abseits von Kämpfen. Sie setzen keine anderen Vorteile voraus, du kannst also z.B. Eindrucksvoll II erwerben, ohne Eindrucksvoll I gekauft zu haben.
 
+<!-- pdf-exclude:start -->
+
 - [PV CH](profane_vorteile/PV_CH.md)
 
 - [PV FF](profane_vorteile/PV_FF.md)
@@ -28,6 +30,8 @@ Diese Vorteile unterstützen deinen Charakter bei körperlichen und geistigen He
 - [PV KO](profane_vorteile/PV_KO.md)
 
 - [PV MU](profane_vorteile/PV_MU.md)
+
+<!-- pdf-exclude:end -->
 
 
 ---

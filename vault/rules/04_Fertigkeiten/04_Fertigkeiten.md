@@ -37,11 +37,15 @@ Fertigkeiten setzen sich aus verwandten Bereichen zusammen, von denen dein Chara
 | Fertigkeitsproben | Basiswert + Fertigkeitswert |
 | Eigenschaftsproben | Eigenschaftswert*2 |
 
+<!-- pdf-exclude:start -->
+
 - [04 1 Kampffertgikeiten](04_1_Kampffertgikeiten.md)
 
 - [04 2 Profane Fertigkeiten](04_2_Profane_Fertigkeiten.md)
 
 - [04 3 Freie Fertigkeiten](04_3_Freie_Fertigkeiten.md)
+
+<!-- pdf-exclude:end -->
 
 **Beispiele für freie Fertigkeiten**
 | **Sprachen** | Garethi, Tulamidya, Thorwalsch, Isdira, Rogolan, Bosparano, Orkisch |

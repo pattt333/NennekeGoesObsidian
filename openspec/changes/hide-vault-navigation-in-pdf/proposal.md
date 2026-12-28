@@ -5,7 +5,7 @@ Navigationslisten für den Vault werden als lose Aufzählungen im PDF ausgegeben
 ## What Changes
 
 - Eindeutig markierte Vault-Navigationsbereiche beim PDF-Build ausblenden, in Obsidian und Docsify aber erhalten.
-- Die Kapitel-Navigation im Kampf entsprechend markieren und den Schreibstandard dokumentieren.
+- Reine Kapitel-Navigation in allen eingebundenen Regelnotizen markieren, wenn die verlinkten Abschnitte im Buch enthalten sind; den Schreibstandard dokumentieren.
 
 ## Capabilities
 

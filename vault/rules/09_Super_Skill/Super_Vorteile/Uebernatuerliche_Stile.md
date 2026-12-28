@@ -17,6 +17,8 @@ Die erste Stufe eines Stiles ermöglicht es bestimmt viele übernatürliche Fert
 
 Auf der letzten Stufe darfst du eine dir zur Verfügung stehende Übernatürliche Fertigkeit wählen. Diese Fertigkeit kann absofort ohne zusätzliche Erschwernis eine Modifikation erhalten, also zB eine Stufe Hohe Qualität.
 
+<!-- pdf-exclude:start -->
+
 - [artefakt](super_stile/artefakt.md)
 
 - [beherrschung](super_stile/beherrschung.md)
@@ -28,6 +30,8 @@ Auf der letzten Stufe darfst du eine dir zur Verfügung stehende Übernatürlich
 - [kampf](super_stile/kampf.md)
 
 - [akoluth](super_stile/akoluth.md)
+
+<!-- pdf-exclude:end -->
 
 
 ---
