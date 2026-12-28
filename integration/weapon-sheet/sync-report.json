@@ -26,12 +26,6 @@
     "Zweihandhiebwaffen",
     "Zweihandklingenwaffen"
   ],
-  "weapons": 176,
-  "skipped": [
-    {
-      "row": 149,
-      "name": "Jagdhund",
-      "reason": "Name innerhalb der Talentgruppe doppelt"
-    }
-  ]
+  "weapons": 177,
+  "skipped": []
 }
