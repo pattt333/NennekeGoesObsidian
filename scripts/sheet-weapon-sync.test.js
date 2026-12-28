@@ -20,8 +20,8 @@ test('Talentvarianten, Formelergebnisse, Ladezeit und Fehler im selben Snapshot'
   });
   assert.deepEqual(result.snapshot.skipped, result.report.skipped);
   assert.deepEqual(result.report.skipped.map(item => item.row), [6, 7]);
-  assert.match(result.markdown, /\*\*Crew \(K12\)\*\* \| 3W6\+2/);
-  assert.match(result.markdown, /Crew \(Fernkampf\) \(K12\)/);
+  assert.match(result.markdown, /\*\*Crew\*\* \| 12 \| 3W6\+2/);
+  assert.match(result.markdown, /\*\*Crew \(Fernkampf\)\*\* \| 12 \|/);
   assert.match(result.markdown, /Ladezeit: x, Unbekannt, Leicht\(2\)/);
   assert.deepEqual(generate({ values }), result);
 });

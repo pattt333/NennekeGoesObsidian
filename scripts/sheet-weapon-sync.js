@@ -43,8 +43,8 @@ function generate({ values, skills }) {
     if (!groups.has(group)) groups.set(group, new Map());
     const properties = modifiers.split(';').map(item => item.trim()).filter(Boolean);
     if (lz) properties.unshift('Ladezeit: ' + lz);
-    const fields = [tp || '-', rw, wm, hardness, properties.join(', ')].map(escapeCell);
-    groups.get(group).set(key, '| **' + escapeCell(name) + ' (K' + k + ')** | ' + fields.join(' | ') + ' |');
+    const fields = [k, tp || '-', rw, wm, hardness, properties.join(', ')].map(escapeCell);
+    groups.get(group).set(key, '| **' + escapeCell(name) + '** | ' + fields.join(' | ') + ' |');
     const skill = String(skills?.[index]?.[0] ?? '').trim();
     const xmlExcluded = !skill || /\/|\bpassend(?:e|er|es)?\b/iu.test(skill);
     profiles.push({ row: index + 1, talent: group, name, k, tp, rw, lz, wm, haerte: hardness, eigenschaften: modifiers,
@@ -56,8 +56,8 @@ function generate({ values, skills }) {
   for (const [group, profiles] of groups) {
     const anchor = createHash('sha256').update(group.normalize('NFC')).digest('hex').slice(0, 16);
     lines.push('<a id="talent-' + anchor + '"></a>', '', '### ' + escapeCell(group), '',
-      '| **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |',
-      '| --- | --- | --- | --- | --- | --- |', ...profiles.values(), '');
+      '| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |',
+      '| --- | --- | --- | --- | --- | --- | --- |', ...profiles.values(), '');
   }
   return { markdown: lines.join('\n'), report: { groups: [...groups.keys()], weapons, skipped },
     snapshot: { version: 1, weapons: profiles, skipped } };
