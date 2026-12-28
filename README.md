@@ -33,4 +33,4 @@ npm run serve
 
 ## Für Mitwirkende
 
-Markdown im Verzeichnis [vault/](vault/) ist die alleinige Quelle des Regelbuchs. Den Schreibstandard, IDs, Querverweise und den PDF-Build beschreibt die [Autor*innenanleitung](docs/MARKDOWN_AUTHORING.md). Laufende Pflege- und Prüfhinweise stehen in [docs/MAINTENANCE.md](docs/MAINTENANCE.md).
+Markdown im Verzeichnis [vault/](vault/) ist die Grundlage des Regelbuch-Builds. Die Waffentabellen werden aus Google Sheets erzeugt und über einen Pull Request geprüft; die Einrichtung beschreibt die [Anleitung zum Waffen-Sync](docs/WEAPON_SHEET.md). Den Schreibstandard, IDs, Querverweise und den PDF-Build beschreibt die [Autor*innenanleitung](docs/MARKDOWN_AUTHORING.md). Laufende Pflege- und Prüfhinweise stehen in [docs/MAINTENANCE.md](docs/MAINTENANCE.md).

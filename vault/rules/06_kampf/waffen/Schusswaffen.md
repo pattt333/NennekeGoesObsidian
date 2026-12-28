@@ -11,28 +11,7 @@ tags:
 
 ### Schusswaffen
 
-| **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
-| --- | --- | --- | --- | --- | --- |
-| **Blasrohre** |  |  |  |  |  |
-| **Blasrohr** | 1W6 | 16 | 0 | 3 | [Leicht(8)](Waffeneigenschaften.md#wf-leicht), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Waffengifte: Giftstufe +4, Dauer +1 Intervall, Pfeil |
-| **Bögen** |  |  |  |  |  |
-| **Elfenbogen** | 2W6+3 | 64 | 0 | 3 | [Leicht(1)](Waffeneigenschaften.md#wf-leicht), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Pfeil |
-| **Kompositbogen** | 2W6+2 | 32 | 0 | 3 | [Leicht(2)](Waffeneigenschaften.md#wf-leicht), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Pfeil |
-| **Kriegsbogen** | 3W6 | 32 | 0 | 3 | [Leicht(3)](Waffeneigenschaften.md#wf-leicht), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Nicht für Reiter, Pfeil |
-| **Kurzbogen** | 2W6+1 | 16 | 0 | 3 | [Leicht(1)](Waffeneigenschaften.md#wf-leicht), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Pfeil |
-| **Langbogen** | 2W6+3 | 64 | 0 | 3 | [Leicht(2)](Waffeneigenschaften.md#wf-leicht), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), Nicht für Reiter, [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Pfeil |
-| **Orkischer Reiterbogen** | 2W6+3 | 16 | 0 | 4 | [Leicht(1)](Waffeneigenschaften.md#wf-leicht), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Pfeil |
-| **Armbrüste** |  |  |  |  |  |
-| **Arbalette** | 3W6+2 | 32 | 4 | 5 | [Ladezeit](Waffeneigenschaften.md#wf-ladezeit), [Niederwerfen(-4)](../kampfmanover/Nahkmapfspezialmanover.md#subsubsec-niederwerfen), [Schwer(8)](Waffeneigenschaften.md#wf-schwer), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Kugel |
-| **Arbalone** | 3W6+8 | 64 | 2 | 6 | [Ladezeit](Waffeneigenschaften.md#wf-ladezeit), [Niederwerfen(-8)](../kampfmanover/Nahkmapfspezialmanover.md#subsubsec-niederwerfen), [Schwer(12)](Waffeneigenschaften.md#wf-schwer), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), Nicht für Reiter, [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Kugel |
-| **Balestra** | 3W6 | 32 | 0 | 4 | [Niederwerfen](../kampfmanover/Nahkmapfspezialmanover.md#subsubsec-niederwerfen), [Schwer(4)](Waffeneigenschaften.md#wf-schwer), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Kugel |
-| **Balestrina** | 2W6+3 | 8 | 0 | 4 | [Schwer(2)](Waffeneigenschaften.md#wf-schwer), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Kugel |
-| **Balläster** | 2W6+5 | 32 | 0 | 4 | [Schwer(4)](Waffeneigenschaften.md#wf-schwer), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Kugel |
-| **Eisenwalder** | 2W6+3 | 8 | 0 | 4 | [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Ladezeit für Magazinwechsel](Waffeneigenschaften.md#wf-ladezeit)/Magazin(10), [Leicht(4) für 10 Schuss aus Magazin](Waffeneigenschaften.md#wf-leicht), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Bolzen |
-| **Handarmbrust** | 2W6+2 | 8 | 0 | 4 | [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe),Bolzen |
-| **Leichte Armbrust** | 3W6 | 32 | 0 | 4 | [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Bolzen |
-| **Windenarmbrust** | 4W6+2 | 64 | 4 | 5 | [Ladezeit](Waffeneigenschaften.md#wf-ladezeit), [Zweihändig](Waffeneigenschaften.md#wf-zweihandig), [Schwer(8)](Waffeneigenschaften.md#wf-schwer), [Schusswaffe](Waffeneigenschaften.md#wf-schusswaffe), Bolzen |
-
+Die aktuellen Profile stehen in den [Waffentabellen nach Talent](Waffen_nach_Talent.md).
 
 ---
 

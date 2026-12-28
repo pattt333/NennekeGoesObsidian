@@ -1,0 +1,25 @@
+'use strict';
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { generate } = require('./sheet-weapon-sync');
+
+const header = ['Kampffertigkeit(Anwendungsgebiet)', 'Name', '#', 'TP', 'RW', 'LZ', 'AT/PA', 'Härte', 'Modifikatoren'];
+const crew = ['Alle Nahkampftalente', 'Crew', '12', '3W6+2', '1', 'x', '0/0', '10', 'Unbekannt; Leicht(2);'];
+
+test('Talentvarianten, Formelergebnisse, Ladezeit und Fehler im selben Snapshot', () => {
+  const values = [[], header, crew, ['Bögen', 'Crew', ...crew.slice(2)], ['Bögen', 'Crew (Fernkampf)', ...crew.slice(2)],
+    crew, ['Bögen', 'Defekt', '#REF!', ...crew.slice(3)], ['', '', '0', '', '-', '', '0/0', '10']];
+  const result = generate({ values });
+  assert.equal(result.report.weapons, 3);
+  assert.deepEqual(result.report.skipped.map(item => item.row), [6, 7]);
+  assert.match(result.markdown, /\*\*Crew \(K12\)\*\* \| 3W6\+2/);
+  assert.match(result.markdown, /Crew \(Fernkampf\) \(K12\)/);
+  assert.match(result.markdown, /Ladezeit: x, Unbekannt, Leicht\(2\)/);
+  assert.deepEqual(generate({ values }), result);
+});
+
+test('Leere und falsch beschriftete Quellen scheitern vor der Ausgabe', () => {
+  assert.throws(() => generate({ values: [[], header] }), /Keine verwendbaren/);
+  assert.throws(() => generate({ values: [[], header.slice(1), crew] }), /Tabellenkopf/);
+});
