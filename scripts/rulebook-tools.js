@@ -15,6 +15,7 @@ const WEAPON_TABLE_FILTER = path.join(ROOT, "scripts", "pdf-weapon-tables.lua");
 const PDF_LAYOUT_METADATA = path.join(ROOT, "scripts", "pdf-layout.yaml");
 const PDF_TYPOGRAPHY_FILTER = path.join(ROOT, "scripts", "pdf-typography.lua");
 const RULE_EXAMPLE_FILTER = path.join(ROOT, "scripts", "pdf-rule-examples.lua");
+const HTML_TABLE_FILTER = path.join(ROOT, "scripts", "pdf-html-tables.lua");
 const EXTRA_PDF_SPACING = "```{=typst}\n#v(0.85em)\n```";
 const ADDRESSABLE_ROOTS = [path.join(VAULT, "rules"), path.join(VAULT, "grundideen-des-regeldesigns.md")];
 const EXTERNAL_LINK = /^(?:[a-z][a-z0-9+.-]*:|#)/i;
@@ -182,12 +183,31 @@ function validateLinks(vault = VAULT) {
         if (resolved === undefined) failures.push({ file, target: match[1], kind });
       }
     }
+    for (const segment of splitHtmlTableBlocks(content)) {
+      if (!segment.table) continue;
+      const anchors = /<a\b(?:"[^"]*"|'[^']*'|[^'">])*?\s+href\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+))/giu;
+      for (const match of segment.text.matchAll(anchors)) {
+        const target = decodeHtmlAttribute(match[1] ?? match[2] ?? match[3]);
+        linkCount += 1;
+        if (resolveTarget(target, file, vault) === undefined) failures.push({ file, target, kind: 'HTML' });
+      }
+    }
   }
   if (failures.length) {
     const details = failures.map(({ file, target, kind }) => `${path.relative(vault, file)}: ${kind} link ${target}`).join("\n");
     throw new Error(`Broken rulebook links:\n${details}`);
   }
   return linkCount;
+}
+
+function decodeHtmlAttribute(value) {
+  return value.replace(/&(?:amp|quot|apos|lt|gt|#\d+|#x[\da-f]+);/giu, entity => {
+    const names = { '&amp;': '&', '&quot;': '"', '&apos;': "'", '&lt;': '<', '&gt;': '>' };
+    const lower = entity.toLowerCase();
+    if (names[lower]) return names[lower];
+    const n = lower.startsWith('&#x') ? parseInt(lower.slice(3, -1), 16) : parseInt(lower.slice(2, -1), 10);
+    return Number.isInteger(n) && n > 0 && n <= 0x10ffff ? String.fromCodePoint(n) : entity;
+  });
 }
 
 function validateMetadata(vault = VAULT) {
@@ -287,10 +307,10 @@ function normalizeTableStarts(content) {
   let fence = null;
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
-    const marker = /^ {0,3}(`{3,}|~{3,})/.exec(line);
+    const marker = /^ {0,3}(`{3,}|~{3,})(.*)$/.exec(line);
     if (marker) {
       if (!fence) fence = { char: marker[1][0], length: marker[1].length };
-      else if (marker[1][0] === fence.char && marker[1].length >= fence.length) fence = null;
+      else if (marker[1][0] === fence.char && marker[1].length >= fence.length && !marker[2].trim()) fence = null;
       output.push(line);
       continue;
     }
@@ -300,6 +320,54 @@ function normalizeTableStarts(content) {
     output.push(line);
   }
   return output.join("\n");
+}
+
+// Only standalone HTML table blocks are imported; fenced Markdown examples stay literal.
+function splitHtmlTableBlocks(content) {
+  const segments = [];
+  let plain = [], table = null, depth = 0, fence = null, comment = false;
+  const flushPlain = () => { if (plain.length) segments.push({ table: false, text: plain.join('\n') }); plain = []; };
+  for (const line of content.split(/\r?\n/)) {
+    if (!table) {
+      const marker = /^ {0,3}(`{3,}|~{3,})(.*)$/.exec(line);
+      if (fence) {
+        plain.push(line);
+        if (marker && marker[1][0] === fence[0] && marker[1].length >= fence.length && !marker[2].trim()) fence = null;
+        continue;
+      }
+      if (marker) { fence = marker[1]; plain.push(line); continue; }
+      if (comment) { plain.push(line); if (line.includes('-->')) comment = false; continue; }
+      if (/^\s*<!--/.test(line)) { plain.push(line); if (!line.includes('-->')) comment = true; continue; }
+      if (!/^ {0,3}<table(?:\s|>|$)/iu.test(line)) { plain.push(line); continue; }
+      flushPlain();
+      table = [];
+    }
+    table.push(line);
+    const tags = /<(\/?)table\b(?:"[^"]*"|'[^']*'|[^'">])*>/giu;
+    const matches = [...table.join('\n').replace(/<!--[\s\S]*?(?:-->|$)/gu, '').matchAll(tags)];
+    depth = 0;
+    for (const match of matches) depth += match[1] ? -1 : 1;
+    if (depth < 0) throw new Error('Ungültige HTML-Tabelle: unerwartetes </table>');
+    if (matches.length && depth === 0) {
+      const last = table[table.length - 1].match(/^(.*<\/table\s*>)(\s*\S[\s\S]*)$/iu);
+      if (last) table[table.length - 1] = last[1];
+      segments.push({ table: true, text: table.join('\n') });
+      table = null;
+      if (last) plain.push(last[2].trimStart());
+    }
+  }
+  if (table) throw new Error('HTML-Tabelle nicht geschlossen: </table> fehlt');
+  flushPlain();
+  return segments;
+}
+
+function prepareHtmlTables(content) {
+  return splitHtmlTableBlocks(content).map(segment => {
+    if (!segment.table) return segment.text;
+    const lengths = [...segment.text.matchAll(/^ {0,3}(~{3,})/gmu)].map(match => match[1].length);
+    const fence = '~'.repeat(Math.max(3, ...lengths.map(length => length + 1)));
+    return `\n${fence}{=html}\n${segment.text}\n${fence}\n`;
+  }).join('\n');
 }
 
 function preserveIntentionalPdfSpacing(content) {
@@ -316,16 +384,16 @@ function preserveIntentionalPdfSpacing(content) {
   };
 
   for (const line of lines) {
-    const fence = line.match(/^\s*(`{3,}|~{3,})/);
+    const fence = line.match(/^\s*(`{3,}|~{3,})(.*)$/);
     if (fenceMarker) {
       output.push(line);
-      if (fence && fence[1][0] === fenceMarker) fenceMarker = null;
+      if (fence && fence[1][0] === fenceMarker[0] && fence[1].length >= fenceMarker.length && !fence[2].trim()) fenceMarker = null;
       continue;
     }
     if (fence) {
       flushBlankLines();
       output.push(line);
-      fenceMarker = fence[1][0];
+      fenceMarker = fence[1];
       continue;
     }
     if (/^\s*$/.test(line)) {
@@ -435,7 +503,7 @@ function buildPdf(root = ROOT) {
     }
     const extracted = extractPdfDesignSection(removeVaultOnlyBlocks(splitFrontmatter(fs.readFileSync(file, "utf8")).body));
     if (extracted.design) designSections.push(extracted.design);
-    const content = preserveIntentionalPdfSpacing(normalizeTableStarts(renderPdfPageBreaks(extracted.content))
+    const content = preserveIntentionalPdfSpacing(normalizeTableStarts(renderPdfPageBreaks(prepareHtmlTables(extracted.content)))
       .replace(EMBED_RE, "")
       .replace(/<!--[\s\S]*?-->/g, "")
       .replace(/^\*\*Regelbuchnavigation:\*\*.*$/gm, "")
@@ -450,14 +518,14 @@ function buildPdf(root = ROOT) {
     parts.push(content);
   }
   if (designSections.length) {
-    parts.push("```{=typst}\n#pagebreak()\n```", "# Anhang: Designprinzipien", ...designSections.map(section => preserveIntentionalPdfSpacing(normalizeTableStarts(renderPdfPageBreaks(section)))));
+    parts.push("```{=typst}\n#pagebreak()\n```", "# Anhang: Designprinzipien", ...designSections.map(section => preserveIntentionalPdfSpacing(normalizeTableStarts(renderPdfPageBreaks(prepareHtmlTables(section))))));
   }
   const combined = ["\`\`\`{=typst}\n#pagebreak()\n\`\`\`", ...parts].join("\n\n\n") + "\n";
   const intermediate = path.join(buildDirectory, "Nenneke.md");
   const output = path.resolve(root, config.output);
   fs.writeFileSync(intermediate, combined, "utf8");
   fs.mkdirSync(path.dirname(output), { recursive: true });
-  const result = spawnSync("pandoc", [intermediate, "--from=markdown+raw_html", "--metadata-file", PDF_LAYOUT_METADATA, "--lua-filter", PDF_TYPOGRAPHY_FILTER, "--lua-filter", WEAPON_TABLE_FILTER, "--lua-filter", HEALTH_SEGMENT_FILTER, "--lua-filter", RULE_EXAMPLE_FILTER, "--output", output, "--toc", "--number-sections", "--top-level-division=chapter", `--pdf-engine=${config.pdfEngine}`, "--metadata", `title=${config.title}`, "--metadata", "lang=de-DE"], { cwd: root, encoding: "utf8" });
+  const result = spawnSync("pandoc", [intermediate, "--from=markdown+raw_html", "--metadata-file", PDF_LAYOUT_METADATA, "--lua-filter", HTML_TABLE_FILTER, "--lua-filter", PDF_TYPOGRAPHY_FILTER, "--lua-filter", WEAPON_TABLE_FILTER, "--lua-filter", HEALTH_SEGMENT_FILTER, "--lua-filter", RULE_EXAMPLE_FILTER, "--output", output, "--toc", "--number-sections", "--top-level-division=chapter", `--pdf-engine=${config.pdfEngine}`, "--metadata", `title=${config.title}`, "--metadata", "lang=de-DE"], { cwd: root, encoding: "utf8" });
   if (result.error) throw new Error(`Could not run pandoc: ${result.error.message}`);
   if (result.status !== 0) throw new Error(result.stderr || "Pandoc PDF build failed.");
   return { output, files };
@@ -552,6 +620,32 @@ function selfTest() {
   assert.match(weaponFilter.stdout, /x: 1\.25in/);
   assert.match(weaponFilter.stdout, /\[A\],\s+#link\("b"\)\[B\]/);
   assert.strictEqual(normalizeTableStarts("Text\n| A | B |\n| --- | --- |\n| 1 | 2 |"), "Text\n\n| A | B |\n| --- | --- |\n| 1 | 2 |");
+  const htmlTable = '<table>\n<thead><tr><th colspan="2">Position</th><th>Kämpfer</th></tr></thead>\n<tbody><tr><td rowspan="2">Hoch</td><td><strong>Mut</strong><br>Vier</td><td><a href="#probe">Probe</a></td></tr>\n<tr><td><a href="https://example.com">Extern</a></td><td><a href="ziel.md#abschnitt">Datei</a></td></tr></tbody>\n</table>';
+  const preparedHtml = prepareHtmlTables(`Vorher\n\n${htmlTable}\n\nNachher`);
+  assert.match(preparedHtml, /~{3,}\{=html\}/);
+  assert.strictEqual(prepareHtmlTables(`\`\`\`html\n${htmlTable}\n\`\`\``), `\`\`\`html\n${htmlTable}\n\`\`\``);
+  assert.throws(() => prepareHtmlTables('<table>\n<tr><td>Text</td></tr>'), /HTML-Tabelle nicht geschlossen/);
+  assert.equal(splitHtmlTableBlocks(`${htmlTable}\n\n${htmlTable}`).filter(item => item.table).length, 2);
+  assert.equal(splitHtmlTableBlocks('<table\n class="probe">\n<tr><td>A</td></tr>\n</table>').filter(item => item.table).length, 1);
+  assert.deepStrictEqual(splitHtmlTableBlocks('<table><tr><td>A</td></tr></table> **Danach**'), [
+    { table: true, text: '<table><tr><td>A</td></tr></table>' }, { table: false, text: '**Danach**' }
+  ]);
+  const htmlNative = spawnSync('pandoc', ['--from=markdown+raw_html', '--to=native', '--lua-filter', HTML_TABLE_FILTER], { input: preparedHtml, encoding: 'utf8' });
+  if (htmlNative.error || htmlNative.status !== 0) throw new Error(htmlNative.stderr || htmlNative.error?.message || 'HTML table import test failed.');
+  assert.match(htmlNative.stdout, /ColSpan 2/);
+  assert.match(htmlNative.stdout, /RowSpan 2/);
+  assert.match(htmlNative.stdout, /Strong/);
+  assert.match(htmlNative.stdout, /LineBreak/);
+  assert.match(htmlNative.stdout, /"#probe"/);
+  assert.match(htmlNative.stdout, /"https:\/\/example\.com"/);
+  assert.match(htmlNative.stdout, /"ziel\.md#abschnitt"/);
+  const htmlTypst = spawnSync('pandoc', ['--from=markdown+raw_html', '--to=typst', '--lua-filter', HTML_TABLE_FILTER, '--lua-filter', PDF_TYPOGRAPHY_FILTER], { input: preparedHtml, encoding: 'utf8' });
+  if (htmlTypst.error || htmlTypst.status !== 0) throw new Error(htmlTypst.stderr || htmlTypst.error?.message || 'HTML table Typst test failed.');
+  assert.match(htmlTypst.stdout, /colspan: 2/);
+  assert.match(htmlTypst.stdout, /rowspan: 2/);
+  assert.match(htmlTypst.stdout, /#link\(<probe>\)/);
+  assert.match(htmlTypst.stdout, /#link\("https:\/\/example\.com"\)/);
+  assert.match(htmlTypst.stdout, /#link\("ziel\.md#abschnitt"\)/);
   assert.match(renderPdfPageBreaks('Vorher\n<!-- pdf-pagebreak -->\nNachher'), /Vorher\n\n```\{=typst\}\n#pagebreak\(\)\n```\n\nNachher/);
   assert.strictEqual(renderPdfPageBreaks('```md\n<!-- pdf-pagebreak -->\n```'), '```md\n<!-- pdf-pagebreak -->\n```');
   assert.strictEqual(renderPdfPageBreaks('Text <!-- pdf-pagebreak --> Text'), 'Text <!-- pdf-pagebreak --> Text');
@@ -595,6 +689,15 @@ function selfTest() {
   assert.strictEqual(preserveIntentionalPdfSpacing("Erster Absatz\n\n\nZweiter Absatz"), `Erster Absatz\n\n${EXTRA_PDF_SPACING}\n\nZweiter Absatz`);
   const fencedCode = "```\nErste Zeile\n\n\nZweite Zeile\n```\n\nDanach";
   assert.strictEqual(preserveIntentionalPdfSpacing(fencedCode), fencedCode);
+  const nestedFenceExample = '````md\n```html\n\n\nBeispiel\n```\n````';
+  assert.strictEqual(preserveIntentionalPdfSpacing(nestedFenceExample), nestedFenceExample);
+  assert.strictEqual(normalizeTableStarts('```md\n```html\nText\n| A | B |\n| --- | --- |\n```'), '```md\n```html\nText\n| A | B |\n| --- | --- |\n```');
+  write('html-link/target.md', '# Ziel\n');
+  write('html-link/target space.md', '# Ziel\n');
+  const htmlLinkFile = write('html-link/source.md', '<table>\n<tr><td><a href="target.md#ziel">Intern</a></td><td><a href=\'target%20space.md\'>Datei</a></td><td><a href="https://example.com">Extern</a></td></tr>\n</table>\n\n```html\n<table><tr><td><a href="beispiel-fehlt.md">Beispiel</a></td></tr></table>\n```\n');
+  assert.doesNotThrow(() => validateLinks(vault));
+  fs.writeFileSync(htmlLinkFile, '<table>\n<tr><td><a href="missing.md">Fehlt</a></td></tr>\n</table>\n');
+  assert.throws(() => validateLinks(vault), /HTML link missing\.md/);
   fs.rmSync(temporary, { recursive: true, force: true });
 }
 
@@ -618,4 +721,4 @@ function main() {
 
 if (require.main === module) main();
 
-module.exports = { assignIds, buildPdf, exportRag, normalizeTableStarts, resolveBookTree, validateLinks, validateMetadata };
+module.exports = { assignIds, buildPdf, exportRag, normalizeTableStarts, prepareHtmlTables, resolveBookTree, validateLinks, validateMetadata };
