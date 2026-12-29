@@ -7,5 +7,6 @@
 ## 2. Prüfung und Bereitstellung
 
 - [x] 2.1 `npm run rulebook:test`, `npm run validate:links`, und strenge OpenSpec-Validierung ausführen; bei neuen oder verschobenen Dateien `npm run validate:orphans`.
-- [ ] 2.2 Diff prüfen, automatisch committen und Branch pushen.
-- [ ] 2.3 PDF-Workflow auf dem Branch manuell starten und das Ergebnis als Artefakt zur Sichtprüfung bereitstellen; Nutzer prüft die Gestaltung.
+- [x] 2.2 Diff prüfen, automatisch committen und Branch pushen.
+- [x] 2.3 PDF-Workflow auf dem Branch manuell starten und das Ergebnis als Artefakt zur Sichtprüfung bereitstellen.
+- [ ] 2.4 Gestaltung und Seitenumbrüche anhand des PDF-Artefakts gemeinsam mit dem Nutzer sichten und gegebenenfalls nachbessern.
