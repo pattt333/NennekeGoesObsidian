@@ -8,36 +8,6 @@ tags:
 
 ## Waffen nach Talent
 
-<a id="talent-a560607583d0e5a0"></a>
-
-### Alchymie + freie Fertigkeiten wie Sappeur etc.
-
-| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Drachenzunge** | 14 | 3W6+2 | 2 | 0/0 | 10 | Hylailer Feuer |
-
-<a id="talent-f256f2445fde6929"></a>
-
-### Alle Nahkampftalente
-
-| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Ungeübte Crew** | 8 | 2W6+0 | 0 | 0/0 | 10 | Zerbrechlich |
-| **Erfahrene Crew** | 10 | 2W6+2 | 0 | 0/0 | 10 | Zerbrechlich |
-| **Abgehärtete Piraten** | 12 | 2W6+3 | 0 | 2/0 | 10 | Zerbrechlich, Unberechenbar, Wendig |
-| **Schwere Seesöldner** | 12 | 2W6+2 | 0 | 0/4 | 10 | Zerbrechlich, Schwer(4) |
-
-<a id="talent-19ba4a19a2181c81"></a>
-
-### Alle Schusswaffentalente + Wurfspeere + Schleudern
-
-| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Ungeübte Crew (Fernkampf)** | 8 | 2W6+0 | 1 | 0/0 | 10 | Zerbrechlich |
-| **Erfahrene Crew (Fernkampf)** | 10 | 2W6+2 | 1 | 0/0 | 10 | Zerbrechlich |
-| **Abgehärtete Piraten (Fernkampf)** | 12 | 2W6+2 | 1 | 0/0 | 10 | Zerbrechlich, Leicht(4), Unberechenbar |
-| **Schwere Seesöldner (Fernkampf)** | 12 | 3W6+3 | 1 | 1/0 | 10 | Ladezeit: x, Zerbrechlich |
-
 <a id="talent-95286d2642bde213"></a>
 
 ### Armbrüste
@@ -54,7 +24,7 @@ tags:
 | **Arbalette** | 12 | 3W6+2 | 32 | 4/0 | 5 | Ladezeit: x, Niederwerfen (-4), Schwer(8), Zweihändig |
 | **Gandrasch M1024 (dg)** | 12 | 4W6+2 | 64 | 4/0 | 10 | Ladezeit: x, Schwer(8), Zweihändig |
 | **Windenarmbrust** | 12 | 4W6+2 | 64 | 4/0 | 4 | Ladezeit: x, Schwer(8), Zweihändig |
-| **Arbalone** | 14 | 3W6+8 | 64 | 2/0 | 6 | Ladezeit: x, Niederwerfen(-8), Nicht für Reiter, Schwer(12), Stationär |
+| **Arbalone** | 14 | 3W6+8 | 64 | 2/0 | 6 | Ladezeit: x, Niederwerfen(-8), Schwer(12), Stationär |
 
 <a id="talent-d8334d32f895a87c"></a>
 
@@ -74,8 +44,8 @@ tags:
 | **Elfenbogen** | 10 | 2W6+3 | 64 | 0/0 | 3 | Leicht(1), Zweihändig |
 | **Kompositbogen** | 10 | 2W6+2 | 32 | 0/0 | 3 | Leicht(2), Zweihändig |
 | **Orkischer Reiterbogen** | 10 | 2W6+3 | 16 | 0/0 | 4 | Leicht(1), Zweihändig |
-| **Langbogen** | 11 | 2W6+3 | 64 | 0/0 | 3 | Nicht für Reiter, Leicht(2), Zweihändig |
-| **Kriegsbogen** | 13 | 3W6+0 | 32 | 0/0 | 3 | Nicht für Reiter, Leicht(3), Zweihändig |
+| **Langbogen** | 11 | 2W6+3 | 64 | 0/0 | 3 | Leicht(2), Zweihändig |
+| **Kriegsbogen** | 13 | 3W6+0 | 32 | 0/0 | 3 | Leicht(3), Zweihändig |
 
 <a id="talent-474ca96be7b4a65b"></a>
 
@@ -101,7 +71,7 @@ tags:
 | **Basiliskenzunge** | 8 | 2W6+0 | 0 | 0/0 | 7 |  |
 | **Dolch** | 8 | 1W6+2 | 0 | 0/0 | 9 | Messerstecherei |
 | **Drachenzahn** | 10 | 1W6+3 | 0 | 0/0 | 11 | Leicht(1), Messerstecherei |
-| **Hakendolch** | 10 | 1W6+3 | 0 | 0/2 | 12 | Binden -1, Parierwaffe, Stumpf |
+| **Hakendolch** | 10 | 1W6+3 | 0 | 0/2 | 12 | Binden(-1), Parierwaffe, Stumpf |
 | **Langdolch** | 10 | 1W6+3 | 0 | 0/0 | 10 | Parierwaffe, Messerstecherei, Wendig |
 | **Linkhand** | 10 | 1W6+2 | 0 | 0/2 | 10 | Parierwaffe, Messerstecherei |
 | **Borndorn (als Dolch)** | 12 | 1W6+4 | 0 | 0/0 | 10 | Leicht(2), Messerstecherei |
@@ -124,7 +94,7 @@ tags:
 | **Streitaxt** | 10 | 2W6+1 | 1 | 0/0 | 8 | Kopflastig, Schwer(2) |
 | **Streitkolben** | 10 | 2W6+0 | 1 | 0/0 | 8 | Kopflastig, Rüstungsbrechend, Schwer(2), Stumpf |
 | **Brabakbengel** | 12 | 2W6+1 | 1 | 0/0 | 8 | Kopflastig, Rüstungsbrechend |
-| **Palmviper** | 12 | 2W6+0 | 4 | 0/0 | 10 | Umklammern −4, Phalanx, Fernkampfoption, Unberechenbar |
+| **Palmviper** | 12 | 2W6+0 | 1 | 0/0 | 10 | Umklammern(-4), Fernkampfoption, Unberechenbar |
 | **Rabenschnabel** | 12 | 2W6+3 | 1 | 0/0 | 9 | Rüstungsbrechend |
 | **Ochsenherde** | 13 | 5W6+0 | 1 | -2/-2 | 8 | Einschüchternd(2), Kopflastig, Schwer(8), Unberechenbar |
 | **Axtpistole** | 12 | 2W6+1 | 0 | 0/-2 | 10 | Fernkampfoption, Rüstungsbrechend, Messerstecherei |
@@ -206,12 +176,12 @@ tags:
 
 | **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Improvisiserte Feuerwaffe** | 0 | 3W6+0 | 16 | -4/0 | 10 | Ladezeit: x, Improvisiert, Nicht für Reiter, Feuerwaffe, Zerbrechlich, Zweihändig |
-| **Doppelläufer** | 10 | 3W6+1 | 16 | 0/0 | 10 | Ladezeit: x, Ladezeit für Magazinwechsel/Magazin(2), Leicht(2) für 2 Schuss aus Magazin, Nicht für Reiter, Feuerwaffe, Zweihändig |
+| **Improvisiserte Feuerwaffe** | 0 | 3W6+0 | 16 | -4/0 | 10 | Ladezeit: x, Improvisiert, Feuerwaffe, Zerbrechlich, Zweihändig |
+| **Doppelläufer** | 10 | 3W6+1 | 16 | 0/0 | 10 | Ladezeit: x, Ladezeit für Magazinwechsel/Magazin(2), Leicht(2) für 2 Schuss aus Magazin, Feuerwaffe, Zweihändig |
 | **Dragoner-Karabiner** | 10 | 2W6+4 | 32 | 0/0 | 10 | Ladezeit: x, Leicht(4), Feuerwaffe, Zweihändig |
-| **Feuerlanze** | 10 | 3W6+3 | 16 | 0/0 | 10 | Ladezeit: x, Nicht für Reiter, Feuerwaffe, Phalanx, Zweihändig |
-| **Musketon** | 10 | 3W6+0 | 32 | 0/0 | 10 | Ladezeit: x, Gezielter Schuss, Nicht für Reiter, Feuerwaffe, Zweihändig |
-| **Musketonflinte** | 12 | 7W3+0 | 8 | 0/0 | 10 | Ladezeit: x, Kegelförmiger Flächenangriff, Nicht für Reiter, Feuerwaffe, Schwer(4), Zweihändig |
+| **Feuerlanze** | 10 | 3W6+3 | 16 | 0/0 | 10 | Ladezeit: x, Feuerwaffe, Phalanx, Zweihändig |
+| **Musketon** | 10 | 3W6+0 | 32 | 0/0 | 10 | Ladezeit: x, Gezielter Schuss, Feuerwaffe, Zweihändig |
+| **Musketonflinte** | 12 | 7W3+0 | 8 | 0/0 | 10 | Ladezeit: x, Kegelförmiger Flächenangriff, Feuerwaffe, Schwer(4), Zweihändig |
 | **Jagdrohr** | 14 | 2W6+4 | 64 | 1/0 | 10 | Ladezeit: x, Scharfschuss (-4), Feuerwaffe, Rüstungsbrechend, Schwer(4), Zweihändig |
 
 <a id="talent-b8545720b4d759a7"></a>
@@ -221,35 +191,6 @@ tags:
 | **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Kriegslanze** | 14 | 3W6+2 | 2 | 0/0 | 5 | Niederwerfen |
-
-<a id="talent-32d45417285e63c4"></a>
-
-### Mechanik + Armbrüste + freie Fertigkeiten wie Sappeur etc.
-
-| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Hornisse** | 8 | 2W6+0 | 2 | 0/0 | 10 |  |
-| **Ballista** | 10 | 2W6+2 | 3 | 0/0 | 10 |  |
-| **Rotze** | 10 | 2W6+0 | 4 | 0/0 | 10 | Leicht(2) |
-| **Skorpion (Aal)** | 10 | 2W6+2 | 4 | 0/0 | 10 |  |
-| **Onager** | 12 | 3W6+1 | 3 | 0/0 | 10 | Schwer(2) |
-| **Zyklop** | 14 | 4W6+4 | 5 | 0/0 | 10 | Ladezeit: x, Schwer(4) |
-
-<a id="talent-36a6314bd6a1162b"></a>
-
-### Passender defensiv einsetzbarer Zauber
-
-| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Schiffsmagier (defensiv)** | 14 | 2W6+2 | 3 | 0/4 | 10 | Zerbrechlich |
-
-<a id="talent-c91d2e56f124f273"></a>
-
-### Passender offensiv einsetzbarer Zauber
-
-| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Schiffsmagier (offensiv)** | 14 | 2W6+2 | 3 | 4/0 | 10 | Zerbrechlich |
 
 <a id="talent-0f7cf07b30d7e9e9"></a>
 
@@ -269,9 +210,9 @@ tags:
 
 | **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Stabschleuder** | 8 | 2W6+1 | 16 | 0/0 | 4 | Nicht für Reiter, Schwer(1) |
+| **Stabschleuder** | 8 | 2W6+1 | 16 | 0/0 | 4 | Schwer(1) |
 | **Schleuder** | 10 | 2W6+0 | 8 | 0/0 | 3 | Leicht(2) |
-| **Speerschleuder** | 10 | 2W6+3 | 32 | 0/0 | 5 | Nicht für Reiter, Schwer(1) |
+| **Speerschleuder** | 10 | 2W6+3 | 32 | 0/0 | 5 | Schwer(1) |
 
 <a id="talent-df29e15cbf98eff3"></a>
 
@@ -299,22 +240,29 @@ tags:
 | **Wurmspieß** | 12 | 3W6+2 | 2 | -1/-1 | 8 | Phalanx, Rüstungsbrechend, Zweihändig |
 | **Zweililie** | 12 | 2W6+2 | 1 | 2/1 | 5 | Wendig, Zweihändig |
 
-<a id="talent-d9609c949e931a29"></a>
+<a id="talent-1931700587f9d531"></a>
 
-### Tiere
+### Reiten
 
 | **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Reitpferd** | 8 | 2W6+0 | 1 | -2/-2 | 7 | Reittier |
-| **Reittier** | 8 | 2W6+0 | 1 | -2/-2 | 7 | Umklammern(6), Reittier |
-| **Jagdhund** | 10 | 2W6+0 | 0 | 0/0 | 6 |  |
+| **Reitpferd** | 8 | 2W6+0 | 1 | -2/-2 | 7 | Niederwerfen, Reittier |
+| **Reittier** | 8 | 2W6+0 | 1 | -2/-2 | 7 | Niederwerfen, Reittier |
+| **Kriegspferd** | 18 | 2W6+2 | 1 | 2/2 | 8 | Reittier |
+
+<a id="talent-bff6e9dd8c6dd12d"></a>
+
+### Tierkunde
+
+| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Jagdhund** | 10 | 2W6+0 | 0 | 0/0 | 6 | Umklammern() |
 | **Jagdhund (Fernkampf)** | 10 | 2W6+0 | 8 | 0/0 | 16 |  |
 | **Jagdvogel** | 10 | 2W6+0 | 16 | 0/0 | 14 | Schwer(2) |
 | **Kriegshund** | 12 | 3W6+1 | 1 | 0/-2 | 8 | kein Malus als Nebenwaffe, Einschüchternd(4), Schwer(2), Unberechenbar |
-| **Kriegshund (fernkampf)** | 12 | 3W6+0 | 4 | 0/0 | 18 | Einschüchternd(4), Rüstungsbrechend, Schwer(6), Unberechenbar |
+| **Kriegshund (Fernkampf)** | 12 | 3W6+0 | 4 | 0/0 | 18 | Einschüchternd(4), Rüstungsbrechend, Schwer(6), Unberechenbar |
 | **Kriegsvogel** | 12 | 3W6+1 | 32 | 0/0 | 14 | Einschüchternd(2), Unberechenbar |
 | **Wachhund** | 12 | 2W6+0 | 1 | -3/2 | 8 | Einschüchternd(1), Schmerzend(1), Wendig |
-| **Kriegspferd** | 18 | 2W6+2 | 1 | 2/2 | 8 | Reittier |
 
 <a id="talent-60f849aa3a374694"></a>
 
@@ -342,7 +290,7 @@ tags:
 | **Kriegshammer** | 10 | 3W6+1 | 1 | -1/-2 | 9 | Kopflastig, Rüstungsbrechend, Schwer(2), Stumpf, Zweihändig |
 | **Langaxt** | 10 | 3W6+0 | 1 | -1/-1 | 9 | Kopflastig, Rüstungsbrechend, Schwer(2), Zweihändig |
 | **Felsspalter** | 12 | 3W6+1 | 1 | 0/-2 | 11 | Kopflastig, Leicht(1), Zweihändig |
-| **Orknase (zweihand)** | 12 | 3W6+1 | 1 | 0/0 | 9 | Kopflastig, Schwer(2), Zweihändig |
+| **Orknase (zweihändig)** | 12 | 3W6+1 | 1 | 0/0 | 9 | Kopflastig, Schwer(2), Zweihändig |
 | **Warunker Hammer** | 12 | 2W6+3 | 2 | 0/0 | 8 | Kopflastig, Rüstungsbrechend, Zweihändig |
 
 <a id="talent-08950f9b82c23b6c"></a>
