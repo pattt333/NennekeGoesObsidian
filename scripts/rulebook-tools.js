@@ -458,13 +458,13 @@ function selfTest() {
   assert.match(segmentFilter.stdout, /fill: rgb\("#f89883"\)/);
   assert.match(segmentFilter.stdout, /fill: rgb\("#80fa99"\)/);
   const weaponFilter = spawnSync("pandoc", ["--from=markdown+raw_html", "--to=typst", "--standalone", "--metadata-file", PDF_LAYOUT_METADATA, "--lua-filter", PDF_TYPOGRAPHY_FILTER, "--lua-filter", WEAPON_TABLE_FILTER], {
-    input: "| **Waffenname** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |\n| --- | --- | --- | --- | --- | --- |\n| **Probe** | 1W6 | 0 | 0/0 | 8 | [A](a),[B](b) |\n",
+    input: "| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |\n| --- | --- | --- | --- | --- | --- | --- |\n| **Probe** | 12 | 1W6 | 0 | 0/0 | 8 | [A](a),[B](b) |\n",
     encoding: "utf8",
   });
   if (weaponFilter.error) throw new Error(`Could not run weapon table filter test: ${weaponFilter.error.message}`);
   if (weaponFilter.status !== 0) throw new Error(weaponFilter.stderr || "Weapon table filter test failed.");
-  assert.match(weaponFilter.stdout, /columns: \(24%, 10%, 7%, 8%, 8%, 43%\)/);
-  assert.match(weaponFilter.stdout, /#show figure\.where\(kind: table\): it => block\(width: 100% \+ 4\.35cm, breakable: true\)/);
+  assert.match(weaponFilter.stdout, /columns: \(22%, 6%, 10%, 6%, 8%, 8%, 40%\)/);
+  assert.match(weaponFilter.stdout, /#show figure\.where\(kind: table\): it => block\(width: 100%, breakable: true, above: 2em, below: 1\.2em, inset: \(left: -1\.175cm, right: -1\.175cm\)\)/);
   assert.match(weaponFilter.stdout, /paper: "a4"/);
   assert.match(weaponFilter.stdout, /x: 1\.25in/);
   assert.match(weaponFilter.stdout, /\[A\],\s+#link\("b"\)\[B\]/);
@@ -485,7 +485,7 @@ function selfTest() {
   const largeWeapons = fs.readFileSync(path.join(VAULT, "rules/06_kampf/waffen/Waffen_nach_Talent.md"), "utf8");
   const largeWeaponFilter = spawnSync("pandoc", ["--from=markdown+raw_html", "--to=typst", "--lua-filter", WEAPON_TABLE_FILTER], {input: normalizeTableStarts(largeWeapons), encoding:"utf8"});
   if (largeWeaponFilter.error || largeWeaponFilter.status !== 0) throw new Error(largeWeaponFilter.stderr || largeWeaponFilter.error?.message || "Large weapon table test failed.");
-  assert.ok((largeWeaponFilter.stdout.match(/columns: \(24%, 10%, 7%, 8%, 8%, 43%\)/g) || []).length > 0);
+  assert.ok((largeWeaponFilter.stdout.match(/columns: \(22%, 6%, 10%, 6%, 8%, 8%, 40%\)/g) || []).length > 0);
   assert.strictEqual(preserveIntentionalPdfSpacing("Erster Absatz\n\nZweiter Absatz"), "Erster Absatz\n\nZweiter Absatz");
   assert.strictEqual(preserveIntentionalPdfSpacing("Erster Absatz\n\n\nZweiter Absatz"), `Erster Absatz\n\n${EXTRA_PDF_SPACING}\n\nZweiter Absatz`);
   const fencedCode = "```\nErste Zeile\n\n\nZweite Zeile\n```\n\nDanach";
