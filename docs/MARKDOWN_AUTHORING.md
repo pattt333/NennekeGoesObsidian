@@ -82,6 +82,20 @@ Zweiter Absatz mit bewusst größerem Abstand im PDF.
 
 Diese Abstände bleiben Teil der Markdown-Quelle; sie werden weder beim PDF-Build noch durch Validierungswerkzeuge entfernt. Innerhalb von Codeblöcken bleiben Leerzeilen immer unverändert und sind keine Layout-Anweisung.
 
+## PDF-Seitenumbruch
+
+Für einen gezielten Seitenumbruch setze den folgenden Kommentar als eigene Zeile zwischen zwei Absätze:
+
+~~~markdown
+Text vor dem Umbruch.
+
+<!-- pdf-pagebreak -->
+
+## Überschrift auf der neuen Seite
+~~~
+
+Der Kommentar ist in der Obsidian-Leseansicht unsichtbar und erzeugt nur im PDF einen festen Seitenumbruch. Setze ihn außerhalb von Tabellen und Codeblöcken. Hauptkapitel beginnen bereits automatisch auf einer neuen Seite; dort ist die Markierung nicht nötig. Nach größeren Textänderungen sollten manuelle Umbrüche erneut überprüft werden.
+
 ## Gesundheitssegmenttabellen
 
 Die Segmenttabellen in [Gesundheit](../vault/rules/05_Gesundheit.md) verwenden in ihren Kopfzellen semantische HTML-Spans. Sie bleiben normale Markdown-Tabellen; nur die Bezeichnungen der farbigen Bereiche erhalten eine Klasse:

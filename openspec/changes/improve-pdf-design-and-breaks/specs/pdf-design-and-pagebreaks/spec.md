@@ -25,3 +25,14 @@ Eine manuell gestartete GitHub Action SHALL das PDF vom ausgewählten Branch als
 #### Scenario: Manuelle Branch-Vorschau
 - **WHEN** der PDF-Workflow manuell für den Testbranch gestartet wird
 - **THEN** ist nach erfolgreichem Build ein herunterladbares PDF-Artefakt verfügbar
+
+### Requirement: Manueller PDF-Seitenumbruch
+Der PDF-Build SHALL den alleinstehenden Markdown-Kommentar `<!-- pdf-pagebreak -->` außerhalb von Codeblöcken und ausgeblendeten Bereichen in einen festen Seitenumbruch umwandeln. Der Kommentar SHALL in der Obsidian-Leseansicht unsichtbar bleiben.
+
+#### Scenario: Umbruch zwischen Absätzen
+- **WHEN** eine Regelnotiz den Kommentar zwischen zwei Textabschnitten enthält
+- **THEN** beginnt der folgende Text im PDF auf einer neuen Seite
+
+#### Scenario: Beispiel innerhalb eines Codeblocks
+- **WHEN** der Kommentar als Beispiel innerhalb eines Codeblocks steht
+- **THEN** wird daraus kein Seitenumbruch erzeugt

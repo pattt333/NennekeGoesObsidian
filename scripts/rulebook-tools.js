@@ -350,6 +350,34 @@ function removeVaultOnlyBlocks(content) {
   return output.join("\n");
 }
 
+function renderPdfPageBreaks(content) {
+  const output = [];
+  let fence = null;
+  let afterBreak = false;
+  for (const line of content.split(/\r?\n/)) {
+    if (afterBreak && !line.trim()) {
+      afterBreak = false;
+      continue;
+    }
+    afterBreak = false;
+    const marker = /^ {0,3}(`{3,}|~{3,})(.*)$/.exec(line);
+    if (fence) {
+      output.push(line);
+      if (marker && marker[1][0] === fence[0] && marker[1].length >= fence.length && !marker[2].trim()) fence = null;
+    } else if (marker) {
+      fence = marker[1];
+      output.push(line);
+    } else if (line.trim() === '<!-- pdf-pagebreak -->') {
+      if (output.length && output[output.length - 1].trim()) output.push('');
+      output.push('```{=typst}', '#pagebreak()', '```', '');
+      afterBreak = true;
+    } else {
+      output.push(line);
+    }
+  }
+  return output.join('\n');
+}
+
 function extractPdfDesignSection(content) {
   const start = '<!-- pdf-design:start -->';
   const end = '<!-- pdf-design:end -->';
@@ -384,7 +412,7 @@ function buildPdf(root = ROOT) {
     }
     const extracted = extractPdfDesignSection(removeVaultOnlyBlocks(splitFrontmatter(fs.readFileSync(file, "utf8")).body));
     if (extracted.design) designSections.push(extracted.design);
-    const content = preserveIntentionalPdfSpacing(normalizeTableStarts(extracted.content)
+    const content = preserveIntentionalPdfSpacing(normalizeTableStarts(renderPdfPageBreaks(extracted.content))
       .replace(EMBED_RE, "")
       .replace(/<!--[\s\S]*?-->/g, "")
       .replace(/^\*\*Regelbuchnavigation:\*\*.*$/gm, "")
@@ -399,7 +427,7 @@ function buildPdf(root = ROOT) {
     parts.push(content);
   }
   if (designSections.length) {
-    parts.push("```{=typst}\n#pagebreak()\n```", "# Anhang: Designprinzipien", ...designSections.map(section => preserveIntentionalPdfSpacing(normalizeTableStarts(section))));
+    parts.push("```{=typst}\n#pagebreak()\n```", "# Anhang: Designprinzipien", ...designSections.map(section => preserveIntentionalPdfSpacing(normalizeTableStarts(renderPdfPageBreaks(section)))));
   }
   const combined = ["\`\`\`{=typst}\n#pagebreak()\n\`\`\`", ...parts].join("\n\n\n") + "\n";
   const intermediate = path.join(buildDirectory, "Nenneke.md");
@@ -493,6 +521,11 @@ function selfTest() {
   assert.match(weaponFilter.stdout, /x: 1\.25in/);
   assert.match(weaponFilter.stdout, /\[A\],\s+#link\("b"\)\[B\]/);
   assert.strictEqual(normalizeTableStarts("Text\n| A | B |\n| --- | --- |\n| 1 | 2 |"), "Text\n\n| A | B |\n| --- | --- |\n| 1 | 2 |");
+  assert.match(renderPdfPageBreaks('Vorher\n<!-- pdf-pagebreak -->\nNachher'), /Vorher\n\n```\{=typst\}\n#pagebreak\(\)\n```\n\nNachher/);
+  assert.strictEqual(renderPdfPageBreaks('```md\n<!-- pdf-pagebreak -->\n```'), '```md\n<!-- pdf-pagebreak -->\n```');
+  assert.strictEqual(renderPdfPageBreaks('Text <!-- pdf-pagebreak --> Text'), 'Text <!-- pdf-pagebreak --> Text');
+  assert.strictEqual(renderPdfPageBreaks(removeVaultOnlyBlocks('<!-- pdf-exclude:start -->\n<!-- pdf-pagebreak -->\n<!-- pdf-exclude:end -->\nText')), 'Text');
+  assert.strictEqual(renderPdfPageBreaks('Vorher\n\n<!-- pdf-pagebreak -->\n\nNachher'), renderPdfPageBreaks('Vorher\n<!-- pdf-pagebreak -->\nNachher'));
   const design = extractPdfDesignSection('# Kapitel\n\n<!-- pdf-design:start -->\n\n## Designprinzipien\n\n### Ziel\n\nRegelidee\n\n<!-- pdf-design:end -->\n\n## Spielregel\n\nRegeltext');
   assert.throws(() => extractPdfDesignSection('<!-- pdf-design:start -->\nText'), /Ungültige pdf-design/);
   assert.strictEqual(design.design, '## Kapitel\n\n### Ziel\n\nRegelidee');
