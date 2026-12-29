@@ -7,5 +7,5 @@
 ## 2. Prüfung und Bereitstellung
 
 - [x] 2.1 `npm run rulebook:test`, `npm run validate:links` und strenge OpenSpec-Validierung durchführen; bei neuen oder verschobenen Vault-Dateien `npm run validate:orphans`, Docsify-Vorschau bei Präsentationsänderung.
-- [ ] 2.2 Repräsentatives PDF prüfen, Diff prüfen und nach bestandenen Prüfungen automatisch committen und auf den Testbranch pushen.
-- [ ] 2.3 GitHub-PDF-Build zur Sichtprüfung bereitstellen; bestehende Nutzeränderungen nicht committen.
+- [x] 2.2 Repräsentatives PDF prüfen, Diff prüfen und nach bestandenen Prüfungen automatisch committen und auf den Testbranch pushen.
+- [x] 2.3 GitHub-PDF-Build zur Sichtprüfung bereitstellen; bestehende Nutzeränderungen nicht committen.
