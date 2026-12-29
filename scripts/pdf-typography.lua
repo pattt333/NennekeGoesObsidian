@@ -1,3 +1,9 @@
+function RawInline(inline)
+  if inline.format == "html" and inline.text:lower():match("^<br%s*/?>$") then
+    return pandoc.LineBreak()
+  end
+end
+
 local function keep_short_row(row)
   for _, cell in ipairs(row.cells) do
     if cell.row_span ~= 1 or #pandoc.utils.stringify(cell.contents) > 300 then return end

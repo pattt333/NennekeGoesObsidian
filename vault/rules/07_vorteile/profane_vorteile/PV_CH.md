@@ -13,14 +13,10 @@ tags:
 
 | **Voraussetzung** | **CH** |
 | --- | --- |
-| **Attribut 4** |  |
-| **20EP** | **Eindrucksvoll I** Proben auf Autorität, Beeinflussung und Diplomatie sind außerhalb des Kampfes um +1 erleichtert. |
-| **Attribut 6** |  |
-| **40EP** | **Eindrucksvoll II** Proben auf Autorität, Beeinflussung und Diplomatie sind außerhalb des Kampfes um +1 erleichtert. Bei Proben auf Autorität, Beeinflussung und Diplomatie gelten Patzer als gewöhnlich misslungen. |
-| **Attribut 8** |  |
-| **60EP** | **Soziale Anpassungsfähigkeit** Proben auf Autorität, Beeinflussung und Diplomatie zählen außerhalb des Kampfes schon ab einer 19 als kritischer Erfolg. |
-| **Attribut 10** |  |
-| **80EP** | **Starke Aura** Bei Proben auf Autorität, Beeinflussung und Diplomatie kannst du bei einer gelungenen CH-Probe gg. Selbstbeherrschung (Willenskraft) deines Gegenübers, die Probe wiederholen. Außerhalb des Kampfes. |
+| **Attribut 4**<br>**20EP** | **Eindrucksvoll I** Proben auf Autorität, Beeinflussung und Diplomatie sind außerhalb des Kampfes um +1 erleichtert. |
+| **Attribut 6**<br>**40EP** | **Eindrucksvoll II** Proben auf Autorität, Beeinflussung und Diplomatie sind außerhalb des Kampfes um +1 erleichtert. Bei Proben auf Autorität, Beeinflussung und Diplomatie gelten Patzer als gewöhnlich misslungen. |
+| **Attribut 8**<br>**60EP** | **Soziale Anpassungsfähigkeit** Proben auf Autorität, Beeinflussung und Diplomatie zählen außerhalb des Kampfes schon ab einer 19 als kritischer Erfolg. |
+| **Attribut 10**<br>**80EP** | **Starke Aura** Bei Proben auf Autorität, Beeinflussung und Diplomatie kannst du bei einer gelungenen CH-Probe gg. Selbstbeherrschung (Willenskraft) deines Gegenübers, die Probe wiederholen. Außerhalb des Kampfes. |
 
 
 ---

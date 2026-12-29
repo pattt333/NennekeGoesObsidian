@@ -11,6 +11,7 @@ function normalizeName(name) {
 
 function markdownText(text) {
   return text.replace(/\[([^\]]+)\]\([^\n]*?\)/gu, '$1')
+    .replace(/<br\s*\/?>/giu, ' ')
     .replace(/\*\*/gu, '').replace(/<[^>]*>/gu, '').trim();
 }
 
@@ -129,6 +130,7 @@ function extractBenefits(doc) {
 function extractWeapons(doc) {
   const out = [];
   let category = '';
+  let separateK = false;
   const talentTables = doc.source.endsWith('/Waffen_nach_Talent.md');
   doc.lines.forEach((line, index) => {
     if (talentTables) {
@@ -142,11 +144,16 @@ function extractWeapons(doc) {
     if (!first) return;
     const weapon = /^(.*?)\s*\(K(\d+(?:[,.]\d+)?)\)$/u.exec(first[1]);
     if (cells.slice(1).every(v => !v)) { category = first[1]; return; }
-    if (/^Waffenname$/iu.test(first[1])) return;
+    if (/^Waffenname$/iu.test(first[1])) {
+      separateK = /^K$/iu.test(markdownText(cells[1]));
+      return;
+    }
     const name = weapon ? weapon[1] : first[1];
+    const offset = separateK ? 1 : 0;
+    const k = separateK && /^\d+(?:[,.]\d+)?$/u.test(cells[1]) ? Number(cells[1].replace(',', '.')) : null;
     out.push(entry(doc, 'Waffe', name, null, index + 1, line, {
-      k: weapon ? Number(weapon[2].replace(',', '.')) : null, kategorie: category, tp: cells[1], rw: cells[2],
-      wm: cells[3], haerte: cells[4], eigenschaften: markdownText(cells[5])
+      k: weapon ? Number(weapon[2].replace(',', '.')) : k, kategorie: category, tp: cells[1 + offset], rw: cells[2 + offset],
+      wm: cells[3 + offset], haerte: cells[4 + offset], eigenschaften: markdownText(cells[5 + offset])
     }));
   });
   return out;

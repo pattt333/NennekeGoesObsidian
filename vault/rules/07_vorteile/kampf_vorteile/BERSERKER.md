@@ -12,8 +12,7 @@ tags:
 | **Voraussetzung** | **Vorteil** |
 | --- | --- |
 | **120EP** | **Stürmische Wut** Bei einem kritischen Treffer verursachst du immer vollen Waffenschaden. |
-| **60EP** |  |
-| **Sturmangriff** | **Verbesserter Sturmangriff** Beim Manöver Sturmangriff, kannst du deine volle GS als Schaden addieren, statt deiner GS/2. |
+| **60EP**<br>**Sturmangriff** | **Verbesserter Sturmangriff** Beim Manöver Sturmangriff, kannst du deine volle GS als Schaden addieren, statt deiner GS/2. |
 | **60EP** | **Einmannarmee** Du erhälst Zugang zum Manöver [Einmannarmee](../../06_kampf/kampfmanover/Nahkmapfspezialmanover.md#subsubsec-einmannarmee) |
 | **40EP** | **Ausweiden** Ermöglicht das Manöver [Ausweiden](../../06_kampf/kampfmanover/Nahkmapfspezialmanover.md#subsubsec-ausweiden). |
 

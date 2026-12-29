@@ -499,6 +499,11 @@ function selfTest() {
   assert.match(design.content, /## Spielregel\n\nRegeltext/);
   assert.doesNotMatch(design.content, /Regelidee|Designprinzipien/);
   assert.match(weaponFilter.stdout, /#block\(breakable: false\)/);
+  const multilineCell = spawnSync('pandoc', ['--from=markdown+raw_html', '--to=typst', '--lua-filter', PDF_TYPOGRAPHY_FILTER], {
+    input: '| Voraus | Vorteil |\n| --- | --- |\n| Attribut 6<br>Zauberer I<br>40 EP | Flexible Magie |\n', encoding: 'utf8'
+  });
+  if (multilineCell.error || multilineCell.status !== 0) throw new Error(multilineCell.stderr || multilineCell.error?.message || 'Table line break test failed.');
+  assert.match(multilineCell.stdout, /Attribut 6\s+\\\s+Zauberer I\s+\\\s+40 EP/);
   const vaultOnly = "Regeltext\n\n<!-- pdf-exclude:start -->\n\n- [Navigation](ziel.md)\n\n<!-- pdf-exclude:end -->\n\n- Reguläre Liste";
   assert.strictEqual(removeVaultOnlyBlocks(vaultOnly), "Regeltext\n\n- Reguläre Liste");
   assert.throws(() => removeVaultOnlyBlocks("<!-- pdf-exclude:start -->\nText"), /nicht geschlossen/);

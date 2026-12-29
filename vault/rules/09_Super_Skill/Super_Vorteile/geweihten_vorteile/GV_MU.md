@@ -9,18 +9,10 @@ tags:
 
 | **Voraussetzung** | **MU** |
 | --- | --- |
-| **Attribut 4** |  |
-| **Geweihter I** |  |
-| **20EP** | **Verseuchung erspüren** Mit einer Probe Sinnesschärfe (16) kannst du die Anwesenheit, Stärke und grobe Richtung von Dämonischer Verseuchung oder dunkler Magie (grundsätzlich Magie der Fertigkeit Dämonisch, vllt aber auch Magie, die mit fremd Blut gewirkt wurde) erfahren. Hohe Qualität hat folgende Auswirkungen: Anwesenheit, Stärke und grobe Richtung Bei Anwesenheit von verschiedener Dämonischer Verseuchung oder Magie kannst du einzelne Anstralstränge aus machen Wie mächtig ist die Magie/Verseuchung? Woher kommt die Magie/Verseuchung? Wird sie durch einen Zauberer, Lebenskraft, dämonisches Wirken oder Kraftlinien gespeist? Du kannst mit Stufen Hohe Qualität auch die Reichweite des Vorteils erhöhen. (Sollte fair gehandhabt werden) |
-| **Attribut 6** |  |
-| **Geweihter I** |  |
-| **40EP** | **Gesegnete Waffe** Waffen in deiner Hand verursachen immer geweihten Schaden. Waffen, die bereits geweihten Schaden verursachen, erhalten +1W6TP gegen unheilige Wesen (Daimonide, Dämonen, Untote). |
-| **Attribut 8** |  |
-| **Geweihter I** |  |
-| **60EP** | **Stärke des Glaubens** Angriffe von unheiligen Wesen verursachen LAW weniger Schaden. |
-| **Attribut 10** |  |
-| **Geweihter I** |  |
-| **80EP** | **Streiter der Schöpfung** Alle Proben im Kampf gegen unheilige Wesen sind um +2 erleichtert, Liturgien und Mirakelfertigkeiten sogar um weitere +4. |
+| **Attribut 4**<br>**Geweihter I**<br>**20EP** | **Verseuchung erspüren** Mit einer Probe Sinnesschärfe (16) kannst du die Anwesenheit, Stärke und grobe Richtung von Dämonischer Verseuchung oder dunkler Magie (grundsätzlich Magie der Fertigkeit Dämonisch, vllt aber auch Magie, die mit fremd Blut gewirkt wurde) erfahren. Hohe Qualität hat folgende Auswirkungen: Anwesenheit, Stärke und grobe Richtung Bei Anwesenheit von verschiedener Dämonischer Verseuchung oder Magie kannst du einzelne Anstralstränge aus machen Wie mächtig ist die Magie/Verseuchung? Woher kommt die Magie/Verseuchung? Wird sie durch einen Zauberer, Lebenskraft, dämonisches Wirken oder Kraftlinien gespeist? Du kannst mit Stufen Hohe Qualität auch die Reichweite des Vorteils erhöhen. (Sollte fair gehandhabt werden) |
+| **Attribut 6**<br>**Geweihter I**<br>**40EP** | **Gesegnete Waffe** Waffen in deiner Hand verursachen immer geweihten Schaden. Waffen, die bereits geweihten Schaden verursachen, erhalten +1W6TP gegen unheilige Wesen (Daimonide, Dämonen, Untote). |
+| **Attribut 8**<br>**Geweihter I**<br>**60EP** | **Stärke des Glaubens** Angriffe von unheiligen Wesen verursachen LAW weniger Schaden. |
+| **Attribut 10**<br>**Geweihter I**<br>**80EP** | **Streiter der Schöpfung** Alle Proben im Kampf gegen unheilige Wesen sind um +2 erleichtert, Liturgien und Mirakelfertigkeiten sogar um weitere +4. |
 
 
 ---
