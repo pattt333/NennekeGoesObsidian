@@ -350,7 +350,7 @@ function removeVaultOnlyBlocks(content) {
   return output.join("\n");
 }
 
-function preparePdfDesignSections(content) {
+function extractPdfDesignSection(content) {
   const start = '<!-- pdf-design:start -->';
   const end = '<!-- pdf-design:end -->';
   const starts = content.split(start).length - 1;
@@ -358,7 +358,14 @@ function preparePdfDesignSections(content) {
   if (starts !== ends || starts > 1 || (starts && content.indexOf(start) > content.indexOf(end))) {
     throw new Error('Ungültige pdf-design-Markierungen');
   }
-  return content.replace(start, '::: {.pdf-design-principles}').replace(end, ':::');
+  if (!starts) return { content, design: null };
+  const first = content.indexOf(start), last = content.indexOf(end);
+  const section = content.slice(first + start.length, last).trim();
+  if (!/^## Designprinzipien\s*(?:\r?\n)/.test(section)) throw new Error('pdf-design-Bereich benötigt Überschrift Designprinzipien');
+  const title = content.match(/^#\s+(.+)$/m)?.[1]?.trim();
+  if (!title) throw new Error('pdf-design-Bereich benötigt eine Kapitelüberschrift');
+  const design = `## ${title}\n\n${section.replace(/^## Designprinzipien\s*(?:\r?\n)+/, '')}`.trim();
+  return { content: content.slice(0, first) + content.slice(last + end.length), design };
 }
 
 function buildPdf(root = ROOT) {
@@ -367,6 +374,7 @@ function buildPdf(root = ROOT) {
   const buildDirectory = path.join(root, "build");
   fs.mkdirSync(buildDirectory, { recursive: true });
   const parts = [];
+  const designSections = [];
   let chapterBreakPending = false;
   for (const file of files) {
     const relative = path.relative(VAULT, file);
@@ -374,19 +382,24 @@ function buildPdf(root = ROOT) {
       chapterBreakPending = true;
       continue;
     }
-    const content = preserveIntentionalPdfSpacing(normalizeTableStarts(preparePdfDesignSections(removeVaultOnlyBlocks(splitFrontmatter(fs.readFileSync(file, "utf8")).body))
+    const extracted = extractPdfDesignSection(removeVaultOnlyBlocks(splitFrontmatter(fs.readFileSync(file, "utf8")).body));
+    if (extracted.design) designSections.push(extracted.design);
+    const content = preserveIntentionalPdfSpacing(normalizeTableStarts(extracted.content)
       .replace(EMBED_RE, "")
       .replace(/<!--[\s\S]*?-->/g, "")
       .replace(/^\*\*Regelbuchnavigation:\*\*.*$/gm, "")
       .replace(/(?:\r?\n\s*---\s*)+$/g, "")
       .replace(/^(\*\*[^*\r\n]+:\*\*)\r?\n(?=-\s)/gm, "$1\n\n")
-      .trim()));
+      .trim());
     if (!content) continue;
     if (chapterBreakPending) {
       parts.push("\`\`\`{=typst}\n#pagebreak()\n\`\`\`");
       chapterBreakPending = false;
     }
     parts.push(content);
+  }
+  if (designSections.length) {
+    parts.push("```{=typst}\n#pagebreak()\n```", "# Anhang: Designprinzipien", ...designSections.map(section => preserveIntentionalPdfSpacing(normalizeTableStarts(section))));
   }
   const combined = ["\`\`\`{=typst}\n#pagebreak()\n\`\`\`", ...parts].join("\n\n\n") + "\n";
   const intermediate = path.join(buildDirectory, "Nenneke.md");
@@ -480,15 +493,11 @@ function selfTest() {
   assert.match(weaponFilter.stdout, /x: 1\.25in/);
   assert.match(weaponFilter.stdout, /\[A\],\s+#link\("b"\)\[B\]/);
   assert.strictEqual(normalizeTableStarts("Text\n| A | B |\n| --- | --- |\n| 1 | 2 |"), "Text\n\n| A | B |\n| --- | --- |\n| 1 | 2 |");
-  const design = preparePdfDesignSections('<!-- pdf-design:start -->\n\n## Designprinzipien\n\n### Ziel\n\nRegelidee\n\n<!-- pdf-design:end -->\n\n## Spielregel\n\nRegeltext');
-  assert.throws(() => preparePdfDesignSections('<!-- pdf-design:start -->\nText'), /Ungültige pdf-design/);
-  const designFilter = spawnSync('pandoc', ['--from=markdown+raw_html', '--to=typst', '--lua-filter', PDF_TYPOGRAPHY_FILTER], { input: design, encoding: 'utf8' });
-  if (designFilter.error || designFilter.status !== 0) throw new Error(designFilter.stderr || designFilter.error?.message || 'Design filter test failed.');
-  assert.match(designFilter.stdout, /fill: rgb\("#f1f3f5"\)/);
-  assert.match(designFilter.stdout, /#strong\[Designprinzipien\]/);
-  assert.match(designFilter.stdout, /#strong\[Ziel\]/);
-  assert.match(designFilter.stdout, /=+ Spielregel/);
-  assert.doesNotMatch(designFilter.stdout, /=+ Designprinzipien/);
+  const design = extractPdfDesignSection('# Kapitel\n\n<!-- pdf-design:start -->\n\n## Designprinzipien\n\n### Ziel\n\nRegelidee\n\n<!-- pdf-design:end -->\n\n## Spielregel\n\nRegeltext');
+  assert.throws(() => extractPdfDesignSection('<!-- pdf-design:start -->\nText'), /Ungültige pdf-design/);
+  assert.strictEqual(design.design, '## Kapitel\n\n### Ziel\n\nRegelidee');
+  assert.match(design.content, /## Spielregel\n\nRegeltext/);
+  assert.doesNotMatch(design.content, /Regelidee|Designprinzipien/);
   assert.match(weaponFilter.stdout, /#block\(breakable: false\)/);
   const vaultOnly = "Regeltext\n\n<!-- pdf-exclude:start -->\n\n- [Navigation](ziel.md)\n\n<!-- pdf-exclude:end -->\n\n- Reguläre Liste";
   assert.strictEqual(removeVaultOnlyBlocks(vaultOnly), "Regeltext\n\n- Reguläre Liste");

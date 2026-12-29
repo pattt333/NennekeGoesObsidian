@@ -1,20 +1,3 @@
-function Div(div)
-  if not div.classes:includes("pdf-design-principles") then return nil end
-  local result = pandoc.List({pandoc.RawBlock("typst", [[#block(width: 100%, breakable: true, fill: rgb("#f1f3f5"), inset: 12pt, radius: 3pt)[
-#set block(breakable: true)]])})
-  for _, block in ipairs(div.content) do
-    if block.t == "Header" then
-      result:insert(pandoc.Para({pandoc.Strong(block.content)}))
-    elseif block.t == "BlockQuote" then
-      result:extend(block.content)
-    else
-      result:insert(block)
-    end
-  end
-  result:insert(pandoc.RawBlock("typst", "]"))
-  return result
-end
-
 local function keep_short_row(row)
   for _, cell in ipairs(row.cells) do
     if cell.row_span ~= 1 or #pandoc.utils.stringify(cell.contents) > 300 then return end

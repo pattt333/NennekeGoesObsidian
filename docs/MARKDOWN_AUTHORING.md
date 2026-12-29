@@ -178,7 +178,7 @@ Jede Datei unter vault/book/chapters/ markiert ein Hauptkapitel. Der PDF-Build b
 
 ## Designprinzipien im PDF
 
-In Kapitelnotizen begrenzen `<!-- pdf-design:start -->` und `<!-- pdf-design:end -->` den Abschnitt mit den Designprinzipien. Ergänze weitere Designgedanken innerhalb dieser beiden Kommentare; Regeltext danach gehört außerhalb. In Obsidian bleiben die Kommentare unsichtbar und die vorhandenen Überschriften erhalten. Im PDF wird der Bereich als unnummerierter, mehrseitig umbrechbarer Abschnitt gestaltet. Pro Datei ist höchstens ein solcher Bereich erlaubt; unvollständige Markierungen brechen den PDF-Build ab.
+In Kapitelnotizen begrenzen `<!-- pdf-design:start -->` und `<!-- pdf-design:end -->` den Abschnitt mit den Designprinzipien. Ergänze weitere Designgedanken innerhalb dieser beiden Kommentare; Regeltext danach gehört außerhalb. In Obsidian bleiben die Kommentare unsichtbar und die vorhandenen Überschriften erhalten. Im PDF sammelt der Build die Abschnitte nach Kapiteln geordnet in einem Anhang. Die allgemeine Einleitung zum Regeldesign bleibt am Anfang. Pro Datei ist höchstens ein solcher Bereich erlaubt; unvollständige Markierungen brechen den PDF-Build ab.
 
 ## Zauber und Liturgien für die PDF auswählen
 

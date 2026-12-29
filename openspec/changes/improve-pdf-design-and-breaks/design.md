@@ -4,13 +4,13 @@ Kapitel enthalten unterschiedlich lange Designprinzipien, teils mit Unterübersc
 
 ## Goals / Non-Goals
 
-**Goals:** Abgesetzte, unnummerierte Designabschnitte; weniger unglückliche Umbrüche; reale PDF-Vorschau als Branch-Artefakt.
+**Goals:** Ein nach Kapiteln geordneter Designanhang im PDF; weniger unglückliche Umbrüche; reale PDF-Vorschau als Branch-Artefakt.
 
 **Non-Goals:** Regeländerungen, garantierte feste Seitenzahlen, manuelle Umbruchmarken im ganzen Buch oder Veröffentlichung des Test-PDFs.
 
 ## Decisions
 
-Unauffällige Markierungen in den betroffenen Markdown-Dateien grenzen Designprinzipien eindeutig ab, auch wenn unmittelbar darauf Fließtext folgt. Der PDF-Build wandelt nur diese Bereiche in ein mehrseitig umbrechbares Gestaltungselement um; Überschriften darin werden unnummeriert. Vault-Inhalt und Links bleiben erhalten. Regeln für Tabellenzeilen und Überschriften werden zentral im Typst-Filter gesetzt; lange Inhalte dürfen weiterhin umbrechen, wenn sie nicht auf eine Seite passen. Der bestehende manuell startbare `build.yml`-Workflow stellt das PDF als Artefakt bereit.
+Unauffällige Markierungen in den betroffenen Markdown-Dateien grenzen Designprinzipien eindeutig ab, auch wenn unmittelbar darauf Fließtext folgt. Der PDF-Build sammelt diese Bereiche in Buchreihenfolge und hängt sie nach den Regeln als eigenes Kapitel an. Unterüberschriften bleiben erhalten; die allgemeine Einleitung zum Regeldesign bleibt am Anfang. Vault-Inhalt und Links bleiben erhalten. Regeln für Tabellenzeilen und Überschriften werden zentral im Typst-Filter gesetzt; lange Inhalte dürfen weiterhin umbrechen, wenn sie nicht auf eine Seite passen. Der bestehende manuell startbare `build.yml`-Workflow stellt das PDF als Artefakt bereit.
 
 ## Content and Link Impact
 

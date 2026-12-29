@@ -4,7 +4,7 @@ Designprinzipien sollen im PDF von Spielregeln unterscheidbar bleiben. Seitenumb
 
 ## What Changes
 
-- Designprinzipien erscheinen am Kapitelanfang als unnummerierter, dezent hervorgehobener und mehrseitig umbrechbarer Abschnitt.
+- Die kapitelbezogenen Designprinzipien erscheinen im PDF gesammelt in einem eigenen Anhang; im Vault bleiben sie bei ihren Kapiteln.
 - Der PDF-Build hält Überschriften und Tabellenzeilen möglichst zusammen und verbessert den Umgang mit Absatzumbrüchen, ohne lange Tabellen oder lange Inhalte unteilbar zu machen.
 - Der vorhandene PDF-Workflow wird für eine manuelle Branch-Vorschau verwendet; die Veröffentlichung auf main bleibt unverändert.
 

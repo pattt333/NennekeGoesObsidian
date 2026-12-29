@@ -1,12 +1,12 @@
 ## ADDED Requirements
 
-### Requirement: Designprinzipien als eigener PDF-Abschnitt
-Der PDF-Build SHALL markierte Designprinzipien mit vollständigem Text am jeweiligen Kapitelanfang optisch hervorheben und ohne Kapitel- oder Unterkapitelnummern darstellen. Lange Abschnitte SHALL über Seiten umbrechen können.
+### Requirement: Designprinzipien als eigener PDF-Anhang
+Der PDF-Build SHALL markierte kapitelbezogene Designprinzipien mit vollständigem Text in einem eigenen Anhang nach den Regeln sammeln und nach Herkunftskapitel gliedern. Die ursprünglichen Vault-Dateien SHALL ihre Designprinzipien behalten.
 
 #### Scenario: Kapitel mit mehreren Designthemen
 - **WHEN** ein Kapitel mehrere Design-Zwischenüberschriften enthält
-- **THEN** erscheinen diese als unnummerierte Bestandteile des Designabschnitts und nicht als reguläre Regelkapitel
-- **AND** unmittelbar nach dem markierten Bereich folgender Regeltext bleibt außerhalb des Designabschnitts
+- **THEN** erscheinen diese im Anhang unter dem zugehörigen Kapitel und nicht am Anfang des Regelkapitels
+- **AND** unmittelbar nach dem markierten Bereich folgender Regeltext bleibt im Regelkapitel
 
 ### Requirement: Lesbare Seitenumbrüche
 Der PDF-Build SHALL Tabellen über Seiten umbrechen lassen und kurze zusammengehörige Tabellenzeilen und Überschriften mit ihrem Inhalt möglichst zusammenhalten. Überlange Inhalte SHALL weiterhin vollständig darstellbar sein.
