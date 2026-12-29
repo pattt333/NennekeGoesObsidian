@@ -8,36 +8,6 @@ tags:
 
 ## Waffen nach Talent
 
-<a id="talent-a560607583d0e5a0"></a>
-
-### Alchymie + freie Fertigkeiten wie Sappeur etc.
-
-| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Drachenzunge** | 14 | 3W6+2 | 2 | 0/0 | 10 | Hylailer Feuer |
-
-<a id="talent-f256f2445fde6929"></a>
-
-### Alle Nahkampftalente
-
-| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Ungeübte Crew** | 8 | 2W6+0 | 0 | 0/0 | 10 | Zerbrechlich |
-| **Erfahrene Crew** | 10 | 2W6+2 | 0 | 0/0 | 10 | Zerbrechlich |
-| **Abgehärtete Piraten** | 12 | 2W6+3 | 0 | 2/0 | 10 | Zerbrechlich, Unberechenbar, Wendig |
-| **Schwere Seesöldner** | 12 | 2W6+2 | 0 | 0/4 | 10 | Zerbrechlich, Schwer(4) |
-
-<a id="talent-19ba4a19a2181c81"></a>
-
-### Alle Schusswaffentalente + Wurfspeere + Schleudern
-
-| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Ungeübte Crew (Fernkampf)** | 8 | 2W6+0 | 1 | 0/0 | 10 | Zerbrechlich |
-| **Erfahrene Crew (Fernkampf)** | 10 | 2W6+2 | 1 | 0/0 | 10 | Zerbrechlich |
-| **Abgehärtete Piraten (Fernkampf)** | 12 | 2W6+2 | 1 | 0/0 | 10 | Zerbrechlich, Leicht(4), Unberechenbar |
-| **Schwere Seesöldner (Fernkampf)** | 12 | 3W6+3 | 1 | 1/0 | 10 | Ladezeit: x, Zerbrechlich |
-
 <a id="talent-95286d2642bde213"></a>
 
 ### Armbrüste
@@ -222,35 +192,6 @@ tags:
 | --- | --- | --- | --- | --- | --- | --- |
 | **Kriegslanze** | 14 | 3W6+2 | 2 | 0/0 | 5 | Niederwerfen |
 
-<a id="talent-32d45417285e63c4"></a>
-
-### Mechanik + Armbrüste + freie Fertigkeiten wie Sappeur etc.
-
-| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Hornisse** | 8 | 2W6+0 | 2 | 0/0 | 10 |  |
-| **Ballista** | 10 | 2W6+2 | 3 | 0/0 | 10 |  |
-| **Rotze** | 10 | 2W6+0 | 4 | 0/0 | 10 | Leicht(2) |
-| **Skorpion (Aal)** | 10 | 2W6+2 | 4 | 0/0 | 10 |  |
-| **Onager** | 12 | 3W6+1 | 3 | 0/0 | 10 | Schwer(2) |
-| **Zyklop** | 14 | 4W6+4 | 5 | 0/0 | 10 | Ladezeit: x, Schwer(4) |
-
-<a id="talent-36a6314bd6a1162b"></a>
-
-### Passender defensiv einsetzbarer Zauber
-
-| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Schiffsmagier (defensiv)** | 14 | 2W6+2 | 3 | 0/4 | 10 | Zerbrechlich |
-
-<a id="talent-c91d2e56f124f273"></a>
-
-### Passender offensiv einsetzbarer Zauber
-
-| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Schiffsmagier (offensiv)** | 14 | 2W6+2 | 3 | 4/0 | 10 | Zerbrechlich |
-
 <a id="talent-0f7cf07b30d7e9e9"></a>
 
 ### Schilde
@@ -299,19 +240,26 @@ tags:
 | **Wurmspieß** | 12 | 3W6+2 | 2 | -1/-1 | 8 | Phalanx, Rüstungsbrechend, Zweihändig |
 | **Zweililie** | 12 | 2W6+2 | 1 | 2/1 | 5 | Wendig, Zweihändig |
 
+<a id="talent-1931700587f9d531"></a>
+
+### Reiten
+
+| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Reitpferd** | 8 | 2W6+0 | 1 | -2/-2 | 7 | Reittier |
+| **Reittier** | 8 | 2W6+0 | 1 | -2/-2 | 7 | Umklammern(6), Reittier |
+
 <a id="talent-d9609c949e931a29"></a>
 
 ### Tiere
 
 | **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Reitpferd** | 8 | 2W6+0 | 1 | -2/-2 | 7 | Reittier |
-| **Reittier** | 8 | 2W6+0 | 1 | -2/-2 | 7 | Umklammern(6), Reittier |
 | **Jagdhund** | 10 | 2W6+0 | 0 | 0/0 | 6 |  |
 | **Jagdhund (Fernkampf)** | 10 | 2W6+0 | 8 | 0/0 | 16 |  |
 | **Jagdvogel** | 10 | 2W6+0 | 16 | 0/0 | 14 | Schwer(2) |
 | **Kriegshund** | 12 | 3W6+1 | 1 | 0/-2 | 8 | kein Malus als Nebenwaffe, Einschüchternd(4), Schwer(2), Unberechenbar |
-| **Kriegshund (fernkampf)** | 12 | 3W6+0 | 4 | 0/0 | 18 | Einschüchternd(4), Rüstungsbrechend, Schwer(6), Unberechenbar |
+| **Kriegshund (Fernkampf)** | 12 | 3W6+0 | 4 | 0/0 | 18 | Einschüchternd(4), Rüstungsbrechend, Schwer(6), Unberechenbar |
 | **Kriegsvogel** | 12 | 3W6+1 | 32 | 0/0 | 14 | Einschüchternd(2), Unberechenbar |
 | **Wachhund** | 12 | 2W6+0 | 1 | -3/2 | 8 | Einschüchternd(1), Schmerzend(1), Wendig |
 | **Kriegspferd** | 18 | 2W6+2 | 1 | 2/2 | 8 | Reittier |
@@ -342,7 +290,7 @@ tags:
 | **Kriegshammer** | 10 | 3W6+1 | 1 | -1/-2 | 9 | Kopflastig, Rüstungsbrechend, Schwer(2), Stumpf, Zweihändig |
 | **Langaxt** | 10 | 3W6+0 | 1 | -1/-1 | 9 | Kopflastig, Rüstungsbrechend, Schwer(2), Zweihändig |
 | **Felsspalter** | 12 | 3W6+1 | 1 | 0/-2 | 11 | Kopflastig, Leicht(1), Zweihändig |
-| **Orknase (zweihand)** | 12 | 3W6+1 | 1 | 0/0 | 9 | Kopflastig, Schwer(2), Zweihändig |
+| **Orknase (zweihändig)** | 12 | 3W6+1 | 1 | 0/0 | 9 | Kopflastig, Schwer(2), Zweihändig |
 | **Warunker Hammer** | 12 | 2W6+3 | 2 | 0/0 | 8 | Kopflastig, Rüstungsbrechend, Zweihändig |
 
 <a id="talent-08950f9b82c23b6c"></a>

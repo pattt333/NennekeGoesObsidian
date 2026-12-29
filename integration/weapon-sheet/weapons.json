@@ -3,132 +3,6 @@
   "weapons": [
     {
       "row": 3,
-      "talent": "Alchymie + freie Fertigkeiten wie Sappeur etc.",
-      "name": "Drachenzunge",
-      "k": "14",
-      "tp": "3W6+2",
-      "rw": "2",
-      "lz": "",
-      "wm": "0/0",
-      "haerte": "10",
-      "eigenschaften": "Hylailer Feuer;",
-      "skill": "Arkane Künste / passende freie Fertigkeit",
-      "xmlExcluded": true
-    },
-    {
-      "row": 4,
-      "talent": "Alle Nahkampftalente",
-      "name": "Ungeübte Crew",
-      "k": "8",
-      "tp": "2W6+0",
-      "rw": "0",
-      "lz": "",
-      "wm": "0/0",
-      "haerte": "10",
-      "eigenschaften": "Zerbrechlich;",
-      "skill": "Passende Nahkampffertigkeit",
-      "xmlExcluded": true
-    },
-    {
-      "row": 5,
-      "talent": "Alle Nahkampftalente",
-      "name": "Erfahrene Crew",
-      "k": "10",
-      "tp": "2W6+2",
-      "rw": "0",
-      "lz": "",
-      "wm": "0/0",
-      "haerte": "10",
-      "eigenschaften": "Zerbrechlich;",
-      "skill": "Passende Nahkampffertigkeit",
-      "xmlExcluded": true
-    },
-    {
-      "row": 6,
-      "talent": "Alle Nahkampftalente",
-      "name": "Abgehärtete Piraten",
-      "k": "12",
-      "tp": "2W6+3",
-      "rw": "0",
-      "lz": "",
-      "wm": "2/0",
-      "haerte": "10",
-      "eigenschaften": "Zerbrechlich; Unberechenbar; Wendig;",
-      "skill": "Passende Nahkampffertigkeit",
-      "xmlExcluded": true
-    },
-    {
-      "row": 7,
-      "talent": "Alle Nahkampftalente",
-      "name": "Schwere Seesöldner",
-      "k": "12",
-      "tp": "2W6+2",
-      "rw": "0",
-      "lz": "",
-      "wm": "0/4",
-      "haerte": "10",
-      "eigenschaften": "Zerbrechlich; Schwer(4);",
-      "skill": "Passende Nahkampffertigkeit",
-      "xmlExcluded": true
-    },
-    {
-      "row": 8,
-      "talent": "Alle Schusswaffentalente + Wurfspeere + Schleudern",
-      "name": "Ungeübte Crew (Fernkampf)",
-      "k": "8",
-      "tp": "2W6+0",
-      "rw": "1",
-      "lz": "",
-      "wm": "0/0",
-      "haerte": "10",
-      "eigenschaften": "Zerbrechlich;",
-      "skill": "Schusswaffen / Wurfwaffen",
-      "xmlExcluded": true
-    },
-    {
-      "row": 9,
-      "talent": "Alle Schusswaffentalente + Wurfspeere + Schleudern",
-      "name": "Erfahrene Crew (Fernkampf)",
-      "k": "10",
-      "tp": "2W6+2",
-      "rw": "1",
-      "lz": "",
-      "wm": "0/0",
-      "haerte": "10",
-      "eigenschaften": "Zerbrechlich;",
-      "skill": "Schusswaffen / Wurfwaffen",
-      "xmlExcluded": true
-    },
-    {
-      "row": 10,
-      "talent": "Alle Schusswaffentalente + Wurfspeere + Schleudern",
-      "name": "Abgehärtete Piraten (Fernkampf)",
-      "k": "12",
-      "tp": "2W6+2",
-      "rw": "1",
-      "lz": "",
-      "wm": "0/0",
-      "haerte": "10",
-      "eigenschaften": "Zerbrechlich; Leicht(4); Unberechenbar;",
-      "skill": "Schusswaffen / Wurfwaffen",
-      "xmlExcluded": true
-    },
-    {
-      "row": 11,
-      "talent": "Alle Schusswaffentalente + Wurfspeere + Schleudern",
-      "name": "Schwere Seesöldner (Fernkampf)",
-      "k": "12",
-      "tp": "3W6+3",
-      "rw": "1",
-      "lz": "x",
-      "wm": "1/0",
-      "haerte": "10",
-      "eigenschaften": "Zerbrechlich;",
-      "skill": "Schusswaffen / Wurfwaffen",
-      "xmlExcluded": true
-    },
-    {
-      "row": 12,
       "talent": "Armbrüste",
       "name": "Balestra",
       "k": "10",
@@ -141,7 +15,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 13,
+      "row": 4,
       "talent": "Armbrüste",
       "name": "Balestrina",
       "k": "10",
@@ -154,7 +28,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 14,
+      "row": 5,
       "talent": "Armbrüste",
       "name": "Balläster",
       "k": "10",
@@ -167,7 +41,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 15,
+      "row": 6,
       "talent": "Armbrüste",
       "name": "Eisenwalder",
       "k": "10",
@@ -180,7 +54,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 16,
+      "row": 7,
       "talent": "Armbrüste",
       "name": "Gandrasch M1024 (eg)",
       "k": "10",
@@ -193,7 +67,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 17,
+      "row": 8,
       "talent": "Armbrüste",
       "name": "Handarmbrust",
       "k": "10",
@@ -206,7 +80,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 18,
+      "row": 9,
       "talent": "Armbrüste",
       "name": "Leichte Armbrust",
       "k": "10",
@@ -219,7 +93,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 19,
+      "row": 10,
       "talent": "Armbrüste",
       "name": "Arbalette",
       "k": "12",
@@ -232,7 +106,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 20,
+      "row": 11,
       "talent": "Armbrüste",
       "name": "Gandrasch M1024 (dg)",
       "k": "12",
@@ -245,7 +119,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 21,
+      "row": 12,
       "talent": "Armbrüste",
       "name": "Windenarmbrust",
       "k": "12",
@@ -258,7 +132,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 22,
+      "row": 13,
       "talent": "Armbrüste",
       "name": "Arbalone",
       "k": "14",
@@ -271,7 +145,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 23,
+      "row": 14,
       "talent": "Blasrohre",
       "name": "Blasrohr",
       "k": "13",
@@ -284,7 +158,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 24,
+      "row": 15,
       "talent": "Bögen",
       "name": "Kurzbogen",
       "k": "8",
@@ -297,7 +171,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 25,
+      "row": 16,
       "talent": "Bögen",
       "name": "Elfenbogen",
       "k": "10",
@@ -310,7 +184,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 26,
+      "row": 17,
       "talent": "Bögen",
       "name": "Kompositbogen",
       "k": "10",
@@ -323,7 +197,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 27,
+      "row": 18,
       "talent": "Bögen",
       "name": "Orkischer Reiterbogen",
       "k": "10",
@@ -336,7 +210,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 28,
+      "row": 19,
       "talent": "Bögen",
       "name": "Langbogen",
       "k": "11",
@@ -349,7 +223,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 29,
+      "row": 20,
       "talent": "Bögen",
       "name": "Kriegsbogen",
       "k": "13",
@@ -362,7 +236,7 @@
       "skill": "Schusswaffen"
     },
     {
-      "row": 30,
+      "row": 21,
       "talent": "Diskusse",
       "name": "Improvisierter Diskus",
       "k": "0",
@@ -375,7 +249,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 31,
+      "row": 22,
       "talent": "Diskusse",
       "name": "Diskus",
       "k": "8",
@@ -388,7 +262,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 32,
+      "row": 23,
       "talent": "Diskusse",
       "name": "Jagddiskus",
       "k": "10",
@@ -401,7 +275,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 33,
+      "row": 24,
       "talent": "Diskusse",
       "name": "Kampfdiskus",
       "k": "12",
@@ -414,7 +288,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 34,
+      "row": 25,
       "talent": "Dolche",
       "name": "Improvisierter Dolch",
       "k": "0",
@@ -427,7 +301,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 35,
+      "row": 26,
       "talent": "Dolche",
       "name": "Bock (Parierwaffe)",
       "k": "6",
@@ -440,7 +314,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 36,
+      "row": 27,
       "talent": "Dolche",
       "name": "Buckler (Parierwaffe)",
       "k": "6",
@@ -453,7 +327,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 37,
+      "row": 28,
       "talent": "Dolche",
       "name": "Mengbilar",
       "k": "6",
@@ -466,7 +340,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 38,
+      "row": 29,
       "talent": "Dolche",
       "name": "Basiliskenzunge",
       "k": "8",
@@ -479,7 +353,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 39,
+      "row": 30,
       "talent": "Dolche",
       "name": "Dolch",
       "k": "8",
@@ -492,7 +366,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 40,
+      "row": 31,
       "talent": "Dolche",
       "name": "Drachenzahn",
       "k": "10",
@@ -505,7 +379,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 41,
+      "row": 32,
       "talent": "Dolche",
       "name": "Hakendolch",
       "k": "10",
@@ -518,7 +392,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 42,
+      "row": 33,
       "talent": "Dolche",
       "name": "Langdolch",
       "k": "10",
@@ -531,7 +405,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 43,
+      "row": 34,
       "talent": "Dolche",
       "name": "Linkhand",
       "k": "10",
@@ -544,7 +418,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 44,
+      "row": 35,
       "talent": "Dolche",
       "name": "Borndorn (als Dolch)",
       "k": "12",
@@ -557,7 +431,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 45,
+      "row": 36,
       "talent": "Dolche",
       "name": "Scheibendolch",
       "k": "12",
@@ -570,7 +444,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 46,
+      "row": 37,
       "talent": "Einhandhiebwaffen",
       "name": "Keule",
       "k": "0",
@@ -583,7 +457,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 47,
+      "row": 38,
       "talent": "Einhandhiebwaffen",
       "name": "Haumesser",
       "k": "8",
@@ -596,7 +470,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 48,
+      "row": 39,
       "talent": "Einhandhiebwaffen",
       "name": "Magierstab kurz",
       "k": "9",
@@ -609,7 +483,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 49,
+      "row": 40,
       "talent": "Einhandhiebwaffen",
       "name": "Lindwurmschläger",
       "k": "10",
@@ -622,7 +496,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 50,
+      "row": 41,
       "talent": "Einhandhiebwaffen",
       "name": "Morgenstern",
       "k": "10",
@@ -635,7 +509,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 51,
+      "row": 42,
       "talent": "Einhandhiebwaffen",
       "name": "Ogerschelle",
       "k": "10",
@@ -648,7 +522,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 52,
+      "row": 43,
       "talent": "Einhandhiebwaffen",
       "name": "Skraja",
       "k": "10",
@@ -661,7 +535,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 53,
+      "row": 44,
       "talent": "Einhandhiebwaffen",
       "name": "Sonnenzepter",
       "k": "10",
@@ -674,7 +548,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 54,
+      "row": 45,
       "talent": "Einhandhiebwaffen",
       "name": "Streitaxt",
       "k": "10",
@@ -687,7 +561,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 55,
+      "row": 46,
       "talent": "Einhandhiebwaffen",
       "name": "Streitkolben",
       "k": "10",
@@ -700,7 +574,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 56,
+      "row": 47,
       "talent": "Einhandhiebwaffen",
       "name": "Brabakbengel",
       "k": "12",
@@ -713,7 +587,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 57,
+      "row": 48,
       "talent": "Einhandhiebwaffen",
       "name": "Palmviper",
       "k": "12",
@@ -726,7 +600,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 58,
+      "row": 49,
       "talent": "Einhandhiebwaffen",
       "name": "Rabenschnabel",
       "k": "12",
@@ -739,7 +613,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 59,
+      "row": 50,
       "talent": "Einhandhiebwaffen",
       "name": "Ochsenherde",
       "k": "13",
@@ -752,7 +626,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 60,
+      "row": 51,
       "talent": "Einhandhiebwaffen",
       "name": "Axtpistole",
       "k": "12",
@@ -765,7 +639,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 61,
+      "row": 52,
       "talent": "Einhandklingenwaffen",
       "name": "Improvisierte Einhandklingenwaffe",
       "k": "0",
@@ -778,7 +652,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 62,
+      "row": 53,
       "talent": "Einhandklingenwaffen",
       "name": "Turnierschwert",
       "k": "6",
@@ -791,7 +665,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 63,
+      "row": 54,
       "talent": "Einhandklingenwaffen",
       "name": "Amazonensäbel",
       "k": "10",
@@ -804,7 +678,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 64,
+      "row": 55,
       "talent": "Einhandklingenwaffen",
       "name": "Barbarenschwert",
       "k": "10",
@@ -817,7 +691,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 65,
+      "row": 56,
       "talent": "Einhandklingenwaffen",
       "name": "Breitschwert",
       "k": "10",
@@ -830,7 +704,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 66,
+      "row": 57,
       "talent": "Einhandklingenwaffen",
       "name": "Entermesser",
       "k": "10",
@@ -843,7 +717,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 67,
+      "row": 58,
       "talent": "Einhandklingenwaffen",
       "name": "Khunchomer",
       "k": "12",
@@ -856,7 +730,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 68,
+      "row": 59,
       "talent": "Einhandklingenwaffen",
       "name": "Kurzschwert",
       "k": "10",
@@ -869,7 +743,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 69,
+      "row": 60,
       "talent": "Einhandklingenwaffen",
       "name": "Säbel",
       "k": "10",
@@ -882,7 +756,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 70,
+      "row": 61,
       "talent": "Einhandklingenwaffen",
       "name": "Schwert (Standard aller Waffen)",
       "k": "10",
@@ -895,7 +769,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 71,
+      "row": 62,
       "talent": "Einhandklingenwaffen",
       "name": "Degen",
       "k": "12",
@@ -908,7 +782,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 72,
+      "row": 63,
       "talent": "Einhandklingenwaffen",
       "name": "Nachtwind",
       "k": "12",
@@ -921,7 +795,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 73,
+      "row": 64,
       "talent": "Einhandklingenwaffen",
       "name": "Panzerstecher",
       "k": "12",
@@ -934,7 +808,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 74,
+      "row": 65,
       "talent": "Einhandklingenwaffen",
       "name": "Rapier",
       "k": "12",
@@ -947,7 +821,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 75,
+      "row": 66,
       "talent": "Einhandklingenwaffen",
       "name": "Sklaventod",
       "k": "12",
@@ -960,7 +834,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 76,
+      "row": 67,
       "talent": "Einhandklingenwaffen",
       "name": "Wolfsmesser",
       "k": "12",
@@ -973,7 +847,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 77,
+      "row": 68,
       "talent": "Handgemengewaffen",
       "name": "Unbewaffnet",
       "k": "2,5",
@@ -986,7 +860,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 78,
+      "row": 69,
       "talent": "Handgemengewaffen",
       "name": "Kriegsfächer",
       "k": "8",
@@ -999,7 +873,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 79,
+      "row": 70,
       "talent": "Handgemengewaffen",
       "name": "Panzerarm",
       "k": "10",
@@ -1012,7 +886,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 80,
+      "row": 71,
       "talent": "Handgemengewaffen",
       "name": "Schlagring",
       "k": "10",
@@ -1025,7 +899,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 81,
+      "row": 72,
       "talent": "Handgemengewaffen",
       "name": "Faustrohr",
       "k": "12",
@@ -1038,7 +912,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 82,
+      "row": 73,
       "talent": "Handgemengewaffen",
       "name": "Veteranenhand",
       "k": "12",
@@ -1051,7 +925,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 83,
+      "row": 74,
       "talent": "Kurze Wurfwaffen",
       "name": "Improvisierte Wurfwaffe",
       "k": "0",
@@ -1064,7 +938,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 84,
+      "row": 75,
       "talent": "Kurze Wurfwaffen",
       "name": "Fledermaus",
       "k": "2",
@@ -1077,7 +951,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 85,
+      "row": 76,
       "talent": "Kurze Wurfwaffen",
       "name": "Lasso",
       "k": "3",
@@ -1090,7 +964,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 86,
+      "row": 77,
       "talent": "Kurze Wurfwaffen",
       "name": "Schweres Wurfnetz",
       "k": "4",
@@ -1103,7 +977,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 87,
+      "row": 78,
       "talent": "Kurze Wurfwaffen",
       "name": "Wurfnetz",
       "k": "7",
@@ -1116,7 +990,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 88,
+      "row": 79,
       "talent": "Kurze Wurfwaffen",
       "name": "Dolch (Wurfwaffe)",
       "k": "8",
@@ -1129,7 +1003,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 89,
+      "row": 80,
       "talent": "Kurze Wurfwaffen",
       "name": "Wurfmesser",
       "k": "8",
@@ -1142,7 +1016,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 90,
+      "row": 81,
       "talent": "Kurze Wurfwaffen",
       "name": "Kettenkugel",
       "k": "10",
@@ -1155,7 +1029,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 91,
+      "row": 82,
       "talent": "Kurze Wurfwaffen",
       "name": "Peitsche",
       "k": "10",
@@ -1168,7 +1042,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 92,
+      "row": 83,
       "talent": "Kurze Wurfwaffen",
       "name": "Wurfbeil",
       "k": "10",
@@ -1181,7 +1055,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 93,
+      "row": 84,
       "talent": "Kurze Wurfwaffen",
       "name": "Wurfdolch, -scheibe",
       "k": "10",
@@ -1194,7 +1068,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 94,
+      "row": 85,
       "talent": "Kurze Wurfwaffen",
       "name": "Wurfkeule",
       "k": "10",
@@ -1207,7 +1081,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 95,
+      "row": 86,
       "talent": "Kurze Wurfwaffen",
       "name": "Borndorn (Wurfwaffe)",
       "k": "12",
@@ -1220,7 +1094,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 96,
+      "row": 87,
       "talent": "Kurze Wurfwaffen",
       "name": "Schneidzahn",
       "k": "12",
@@ -1233,7 +1107,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 97,
+      "row": 88,
       "talent": "Kurze Wurfwaffen",
       "name": "Granatapfel",
       "k": "14",
@@ -1246,7 +1120,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 98,
+      "row": 89,
       "talent": "Kurze Wurfwaffen",
       "name": "Palmviper (Kurze Wurfwaffen)",
       "k": "12",
@@ -1259,7 +1133,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 99,
+      "row": 90,
       "talent": "Kurzfeuerwaffen",
       "name": "Axtpistole",
       "k": "12",
@@ -1272,7 +1146,7 @@
       "skill": "Feuerwaffen"
     },
     {
-      "row": 100,
+      "row": 91,
       "talent": "Kurzfeuerwaffen",
       "name": "Faustrohr",
       "k": "12",
@@ -1285,7 +1159,7 @@
       "skill": "Feuerwaffen"
     },
     {
-      "row": 101,
+      "row": 92,
       "talent": "Kurzfeuerwaffen",
       "name": "Duellpistole",
       "k": "10",
@@ -1298,7 +1172,7 @@
       "skill": "Feuerwaffen"
     },
     {
-      "row": 102,
+      "row": 93,
       "talent": "Kurzfeuerwaffen",
       "name": "Piratenwumme",
       "k": "11",
@@ -1311,7 +1185,7 @@
       "skill": "Feuerwaffen"
     },
     {
-      "row": 103,
+      "row": 94,
       "talent": "Kurzfeuerwaffen",
       "name": "Drachenpistole",
       "k": "12",
@@ -1324,7 +1198,7 @@
       "skill": "Feuerwaffen"
     },
     {
-      "row": 104,
+      "row": 95,
       "talent": "Langfeuerwaffen",
       "name": "Improvisiserte Feuerwaffe",
       "k": "0",
@@ -1337,7 +1211,7 @@
       "skill": "Feuerwaffen"
     },
     {
-      "row": 105,
+      "row": 96,
       "talent": "Langfeuerwaffen",
       "name": "Doppelläufer",
       "k": "10",
@@ -1350,7 +1224,7 @@
       "skill": "Feuerwaffen"
     },
     {
-      "row": 106,
+      "row": 97,
       "talent": "Langfeuerwaffen",
       "name": "Dragoner-Karabiner",
       "k": "10",
@@ -1363,7 +1237,7 @@
       "skill": "Feuerwaffen"
     },
     {
-      "row": 107,
+      "row": 98,
       "talent": "Langfeuerwaffen",
       "name": "Feuerlanze",
       "k": "10",
@@ -1376,7 +1250,7 @@
       "skill": "Feuerwaffen"
     },
     {
-      "row": 108,
+      "row": 99,
       "talent": "Langfeuerwaffen",
       "name": "Musketon",
       "k": "10",
@@ -1389,7 +1263,7 @@
       "skill": "Feuerwaffen"
     },
     {
-      "row": 109,
+      "row": 100,
       "talent": "Langfeuerwaffen",
       "name": "Musketonflinte",
       "k": "12",
@@ -1402,7 +1276,7 @@
       "skill": "Feuerwaffen"
     },
     {
-      "row": 110,
+      "row": 101,
       "talent": "Langfeuerwaffen",
       "name": "Jagdrohr",
       "k": "14",
@@ -1415,7 +1289,7 @@
       "skill": "Feuerwaffen"
     },
     {
-      "row": 111,
+      "row": 102,
       "talent": "Lanzenreiten",
       "name": "Kriegslanze",
       "k": "14",
@@ -1428,119 +1302,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 112,
-      "talent": "Mechanik + Armbrüste + freie Fertigkeiten wie Sappeur etc.",
-      "name": "Hornisse",
-      "k": "8",
-      "tp": "2W6+0",
-      "rw": "2",
-      "lz": "",
-      "wm": "0/0",
-      "haerte": "10",
-      "eigenschaften": "",
-      "skill": "Handwerk / Schusswaffen / passende freie Fertigkeit",
-      "xmlExcluded": true
-    },
-    {
-      "row": 113,
-      "talent": "Mechanik + Armbrüste + freie Fertigkeiten wie Sappeur etc.",
-      "name": "Ballista",
-      "k": "10",
-      "tp": "2W6+2",
-      "rw": "3",
-      "lz": "",
-      "wm": "0/0",
-      "haerte": "10",
-      "eigenschaften": "",
-      "skill": "Handwerk / Schusswaffen / passende freie Fertigkeit",
-      "xmlExcluded": true
-    },
-    {
-      "row": 114,
-      "talent": "Mechanik + Armbrüste + freie Fertigkeiten wie Sappeur etc.",
-      "name": "Rotze",
-      "k": "10",
-      "tp": "2W6+0",
-      "rw": "4",
-      "lz": "",
-      "wm": "0/0",
-      "haerte": "10",
-      "eigenschaften": "Leicht(2);",
-      "skill": "Handwerk / Schusswaffen / passende freie Fertigkeit",
-      "xmlExcluded": true
-    },
-    {
-      "row": 115,
-      "talent": "Mechanik + Armbrüste + freie Fertigkeiten wie Sappeur etc.",
-      "name": "Skorpion (Aal)",
-      "k": "10",
-      "tp": "2W6+2",
-      "rw": "4",
-      "lz": "",
-      "wm": "0/0",
-      "haerte": "10",
-      "eigenschaften": "",
-      "skill": "Handwerk / Schusswaffen / passende freie Fertigkeit",
-      "xmlExcluded": true
-    },
-    {
-      "row": 116,
-      "talent": "Mechanik + Armbrüste + freie Fertigkeiten wie Sappeur etc.",
-      "name": "Onager",
-      "k": "12",
-      "tp": "3W6+1",
-      "rw": "3",
-      "lz": "",
-      "wm": "0/0",
-      "haerte": "10",
-      "eigenschaften": "Schwer(2);",
-      "skill": "Handwerk / Schusswaffen / passende freie Fertigkeit",
-      "xmlExcluded": true
-    },
-    {
-      "row": 117,
-      "talent": "Mechanik + Armbrüste + freie Fertigkeiten wie Sappeur etc.",
-      "name": "Zyklop",
-      "k": "14",
-      "tp": "4W6+4",
-      "rw": "5",
-      "lz": "x",
-      "wm": "0/0",
-      "haerte": "10",
-      "eigenschaften": "Schwer(4);",
-      "skill": "Handwerk / Schusswaffen / passende freie Fertigkeit",
-      "xmlExcluded": true
-    },
-    {
-      "row": 118,
-      "talent": "Passender defensiv einsetzbarer Zauber",
-      "name": "Schiffsmagier (defensiv)",
-      "k": "14",
-      "tp": "2W6+2",
-      "rw": "3",
-      "lz": "",
-      "wm": "0/4",
-      "haerte": "10",
-      "eigenschaften": "Zerbrechlich;",
-      "skill": "Passende Zauberfertigkeit",
-      "xmlExcluded": true
-    },
-    {
-      "row": 119,
-      "talent": "Passender offensiv einsetzbarer Zauber",
-      "name": "Schiffsmagier (offensiv)",
-      "k": "14",
-      "tp": "2W6+2",
-      "rw": "3",
-      "lz": "",
-      "wm": "4/0",
-      "haerte": "10",
-      "eigenschaften": "Zerbrechlich;",
-      "skill": "Passende Zauberfertigkeit",
-      "xmlExcluded": true
-    },
-    {
-      "row": 120,
+      "row": 103,
       "talent": "Schilde",
       "name": "Improvisierter Schild",
       "k": "0",
@@ -1553,7 +1315,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 121,
+      "row": 104,
       "talent": "Schilde",
       "name": "Turmschild",
       "k": "3",
@@ -1566,7 +1328,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 122,
+      "row": 105,
       "talent": "Schilde",
       "name": "Holzschild",
       "k": "6",
@@ -1579,7 +1341,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 123,
+      "row": 106,
       "talent": "Schilde",
       "name": "Lederschild",
       "k": "6",
@@ -1592,7 +1354,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 124,
+      "row": 107,
       "talent": "Schilde",
       "name": "Großschild",
       "k": "9",
@@ -1605,7 +1367,7 @@
       "skill": "Handgemenge"
     },
     {
-      "row": 125,
+      "row": 108,
       "talent": "Schleudern",
       "name": "Stabschleuder",
       "k": "8",
@@ -1618,7 +1380,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 126,
+      "row": 109,
       "talent": "Schleudern",
       "name": "Schleuder",
       "k": "10",
@@ -1631,7 +1393,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 127,
+      "row": 110,
       "talent": "Schleudern",
       "name": "Speerschleuder",
       "k": "10",
@@ -1644,7 +1406,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 128,
+      "row": 111,
       "talent": "Stangenwaffen",
       "name": "Holzspeer",
       "k": "0",
@@ -1657,7 +1419,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 129,
+      "row": 112,
       "talent": "Stangenwaffen",
       "name": "Sturmsense",
       "k": "8",
@@ -1670,7 +1432,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 130,
+      "row": 113,
       "talent": "Stangenwaffen",
       "name": "Magierstab",
       "k": "9",
@@ -1683,7 +1445,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 131,
+      "row": 114,
       "talent": "Stangenwaffen",
       "name": "Dschadra (als Speer)",
       "k": "10",
@@ -1696,7 +1458,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 132,
+      "row": 115,
       "talent": "Stangenwaffen",
       "name": "Efferdbart",
       "k": "10",
@@ -1709,7 +1471,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 133,
+      "row": 116,
       "talent": "Stangenwaffen",
       "name": "Feuerlanze",
       "k": "10",
@@ -1722,7 +1484,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 134,
+      "row": 117,
       "talent": "Stangenwaffen",
       "name": "Hellebarde",
       "k": "10",
@@ -1735,7 +1497,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 135,
+      "row": 118,
       "talent": "Stangenwaffen",
       "name": "Jagdspieß",
       "k": "10",
@@ -1748,7 +1510,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 136,
+      "row": 119,
       "talent": "Stangenwaffen",
       "name": "Kampfstab",
       "k": "10",
@@ -1761,7 +1523,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 137,
+      "row": 120,
       "talent": "Stangenwaffen",
       "name": "Pike",
       "k": "10",
@@ -1774,7 +1536,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 138,
+      "row": 121,
       "talent": "Stangenwaffen",
       "name": "Schnitter",
       "k": "10",
@@ -1787,7 +1549,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 139,
+      "row": 122,
       "talent": "Stangenwaffen",
       "name": "Speer",
       "k": "10",
@@ -1800,7 +1562,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 140,
+      "row": 123,
       "talent": "Stangenwaffen",
       "name": "Drachentöter",
       "k": "12",
@@ -1813,7 +1575,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 141,
+      "row": 124,
       "talent": "Stangenwaffen",
       "name": "Korspieß",
       "k": "12",
@@ -1826,7 +1588,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 142,
+      "row": 125,
       "talent": "Stangenwaffen",
       "name": "Pailos",
       "k": "12",
@@ -1839,7 +1601,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 143,
+      "row": 126,
       "talent": "Stangenwaffen",
       "name": "Partisane",
       "k": "12",
@@ -1852,7 +1614,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 144,
+      "row": 127,
       "talent": "Stangenwaffen",
       "name": "Stoßspeer",
       "k": "12",
@@ -1865,7 +1627,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 145,
+      "row": 128,
       "talent": "Stangenwaffen",
       "name": "Wurmspieß",
       "k": "12",
@@ -1878,7 +1640,7 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 146,
+      "row": 129,
       "talent": "Stangenwaffen",
       "name": "Zweililie",
       "k": "12",
@@ -1891,8 +1653,8 @@
       "skill": "Stangenwaffen"
     },
     {
-      "row": 147,
-      "talent": "Tiere",
+      "row": 130,
+      "talent": "Reiten",
       "name": "Reitpferd",
       "k": "8",
       "tp": "2W6+0",
@@ -1904,8 +1666,8 @@
       "skill": "Fortbewegungsmittel"
     },
     {
-      "row": 148,
-      "talent": "Tiere",
+      "row": 131,
+      "talent": "Reiten",
       "name": "Reittier",
       "k": "8",
       "tp": "2W6+0",
@@ -1917,7 +1679,7 @@
       "skill": "Fortbewegungsmittel"
     },
     {
-      "row": 149,
+      "row": 132,
       "talent": "Tiere",
       "name": "Jagdhund",
       "k": "10",
@@ -1930,7 +1692,7 @@
       "skill": "Derekunde"
     },
     {
-      "row": 150,
+      "row": 133,
       "talent": "Tiere",
       "name": "Jagdhund (Fernkampf)",
       "k": "10",
@@ -1943,7 +1705,7 @@
       "skill": "Derekunde"
     },
     {
-      "row": 151,
+      "row": 134,
       "talent": "Tiere",
       "name": "Jagdvogel",
       "k": "10",
@@ -1956,7 +1718,7 @@
       "skill": "Derekunde"
     },
     {
-      "row": 152,
+      "row": 135,
       "talent": "Tiere",
       "name": "Kriegshund",
       "k": "12",
@@ -1969,9 +1731,9 @@
       "skill": "Derekunde"
     },
     {
-      "row": 153,
+      "row": 136,
       "talent": "Tiere",
-      "name": "Kriegshund (fernkampf)",
+      "name": "Kriegshund (Fernkampf)",
       "k": "12",
       "tp": "3W6+0",
       "rw": "4",
@@ -1982,7 +1744,7 @@
       "skill": "Derekunde"
     },
     {
-      "row": 154,
+      "row": 137,
       "talent": "Tiere",
       "name": "Kriegsvogel",
       "k": "12",
@@ -1995,7 +1757,7 @@
       "skill": "Derekunde"
     },
     {
-      "row": 155,
+      "row": 138,
       "talent": "Tiere",
       "name": "Wachhund",
       "k": "12",
@@ -2008,7 +1770,7 @@
       "skill": "Derekunde"
     },
     {
-      "row": 156,
+      "row": 139,
       "talent": "Tiere",
       "name": "Kriegspferd",
       "k": "18",
@@ -2021,7 +1783,7 @@
       "skill": "Fortbewegungsmittel"
     },
     {
-      "row": 157,
+      "row": 140,
       "talent": "Wurfspeere",
       "name": "Holzspeer (Wurfwaffe)",
       "k": "0",
@@ -2034,7 +1796,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 158,
+      "row": 141,
       "talent": "Wurfspeere",
       "name": "Dschadra (Wurfwaffe)",
       "k": "10",
@@ -2047,7 +1809,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 159,
+      "row": 142,
       "talent": "Wurfspeere",
       "name": "Speer (Wurfwaffe)",
       "k": "10",
@@ -2060,7 +1822,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 160,
+      "row": 143,
       "talent": "Wurfspeere",
       "name": "Efferdbart (Wurfwaffe)",
       "k": "12",
@@ -2073,7 +1835,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 161,
+      "row": 144,
       "talent": "Wurfspeere",
       "name": "Wurfspeer",
       "k": "12",
@@ -2086,7 +1848,7 @@
       "skill": "Wurfwaffen"
     },
     {
-      "row": 162,
+      "row": 145,
       "talent": "Zweihandhiebwaffen",
       "name": "Improvisierte Zweihandhiebwaffe",
       "k": "0",
@@ -2099,7 +1861,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 163,
+      "row": 146,
       "talent": "Zweihandhiebwaffen",
       "name": "Kriegsflegel",
       "k": "8",
@@ -2112,7 +1874,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 164,
+      "row": 147,
       "talent": "Zweihandhiebwaffen",
       "name": "Magierstab mit Kristallkugel",
       "k": "8",
@@ -2125,7 +1887,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 165,
+      "row": 148,
       "talent": "Zweihandhiebwaffen",
       "name": "Barbarenstreitaxt",
       "k": "10",
@@ -2138,7 +1900,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 166,
+      "row": 149,
       "talent": "Zweihandhiebwaffen",
       "name": "Echsische Axt",
       "k": "10",
@@ -2151,7 +1913,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 167,
+      "row": 150,
       "talent": "Zweihandhiebwaffen",
       "name": "Kriegshammer",
       "k": "10",
@@ -2164,7 +1926,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 168,
+      "row": 151,
       "talent": "Zweihandhiebwaffen",
       "name": "Langaxt",
       "k": "10",
@@ -2177,7 +1939,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 169,
+      "row": 152,
       "talent": "Zweihandhiebwaffen",
       "name": "Felsspalter",
       "k": "12",
@@ -2190,9 +1952,9 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 170,
+      "row": 153,
       "talent": "Zweihandhiebwaffen",
-      "name": "Orknase (zweihand)",
+      "name": "Orknase (zweihändig)",
       "k": "12",
       "tp": "3W6+1",
       "rw": "1",
@@ -2203,7 +1965,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 171,
+      "row": 154,
       "talent": "Zweihandhiebwaffen",
       "name": "Warunker Hammer",
       "k": "12",
@@ -2216,7 +1978,7 @@
       "skill": "Hiebwaffen"
     },
     {
-      "row": 172,
+      "row": 155,
       "talent": "Zweihandklingenwaffen",
       "name": "Improvisierte Zweihandklingenwaffe",
       "k": "0",
@@ -2229,7 +1991,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 173,
+      "row": 156,
       "talent": "Zweihandklingenwaffen",
       "name": "Anderthalbhänder",
       "k": "10",
@@ -2242,7 +2004,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 174,
+      "row": 157,
       "talent": "Zweihandklingenwaffen",
       "name": "Doppelkhunchomer",
       "k": "10",
@@ -2255,7 +2017,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 175,
+      "row": 158,
       "talent": "Zweihandklingenwaffen",
       "name": "Zweihänder",
       "k": "10",
@@ -2268,7 +2030,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 176,
+      "row": 159,
       "talent": "Zweihandklingenwaffen",
       "name": "Andergaster",
       "k": "12",
@@ -2281,7 +2043,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 177,
+      "row": 160,
       "talent": "Zweihandklingenwaffen",
       "name": "Boronssichel",
       "k": "12",
@@ -2294,7 +2056,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 178,
+      "row": 161,
       "talent": "Zweihandklingenwaffen",
       "name": "Großer Sklaventod",
       "k": "12",
@@ -2307,7 +2069,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 179,
+      "row": 162,
       "talent": "Zweihandklingenwaffen",
       "name": "Tuzakmesser",
       "k": "12",
@@ -2320,7 +2082,7 @@
       "skill": "Klingenwaffen"
     },
     {
-      "row": 180,
+      "row": 163,
       "talent": "Zweihandklingenwaffen",
       "name": "Rondrakamm",
       "k": "14",
