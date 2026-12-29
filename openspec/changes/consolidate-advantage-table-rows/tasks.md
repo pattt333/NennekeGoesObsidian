@@ -6,5 +6,6 @@
 
 ## 2. Testfassung
 
-- [ ] 2.1 Diff prüfen, automatisch committen und auf den Testbranch pushen.
-- [ ] 2.2 PDF über GitHub Actions bauen und Artefakt zur Sichtprüfung bereitstellen.
+- [x] 2.1 Diff prüfen, automatisch committen und auf den Testbranch pushen.
+- [x] 2.2 PDF über GitHub Actions bauen und Artefakt zur Sichtprüfung bereitstellen.
+- [ ] 2.3 Tabellen im PDF und in Obsidian gemeinsam mit dem Nutzer sichten und gegebenenfalls nachbessern.
