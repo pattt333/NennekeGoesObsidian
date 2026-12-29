@@ -23,11 +23,16 @@ Gerade bei größeren Projekten müssen oft Proben auf verschiedene Talente abge
 
 Modifikatoren im Handwerk entstehen vor allem durch besonders hochwertige oder minderwertige Verbrauchsmaterialien und das Werkzeug. Um es schnell und einfach zu halten, sind die benötigten Werkzeuge in Stufen geordnet. Hast du besseres Werkzeug als benötigt, gilt das als gutes Werkzeug. Ein um eine Stufe schlechteres Werkzeug zählt als improvisiert, während mit einem um zwei Stufen zu schlechten Werkzeug keine Proben abgelegt werden können. Die Modifikatoren durch Werkzeuge und Materialien sind kumulativ.
 
-| **Modifikationen im Handwerk** |  |
-| --- | --- |
-| **+4** | hervorragende Materialien (z.B. Endurium) |
-| **+2** | hervorragende Materialien (z.B. Endurium), 1 Stufe besseres Werkzeug |
-| **-4** | hervorragende Materialien (z.B. Endurium), 1 Stufe schlechteres Werkzeug |
+<table>
+  <thead>
+    <tr><th colspan="2"><strong>Modifikationen im Handwerk</strong></th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>+4</strong></td><td>hervorragende Materialien (z.B. Endurium)</td></tr>
+    <tr><td><strong>+2</strong></td><td>hervorragende Materialien (z.B. Endurium), 1 Stufe besseres Werkzeug</td></tr>
+    <tr><td><strong>-4</strong></td><td>hervorragende Materialien (z.B. Endurium), 1 Stufe schlechteres Werkzeug</td></tr>
+  </tbody>
+</table>
 
 > *Isna-Iti verfügt über die passenden Materialien, aber sie muss mit improvisierter Werkzeugen auskommen. Ihre Probe ist daher um –4 erschwert.*
 

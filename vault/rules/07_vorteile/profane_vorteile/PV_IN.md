@@ -13,14 +13,10 @@ tags:
 
 | **Voraussetzung** | **IN** |
 | --- | --- |
-| **Attribut 4** |  |
-| **20EP** | **Vorausschauend I** Proben auf Derekunde, Menschenkenntnis und Sinnesschärfe sind um +1 erleichtert, außerhalb des Kampfes. |
-| **Attribut 6** |  |
-| **40EP** | **Vorausschauend II** Proben auf Derekunde, Menschenkenntnis und Sinnesschärfe sind um +1 erleichtert, außerhalb des Kampfes. Du kannst bei diesen Fertigkeiten nicht mehr Patzen. |
-| **Attribut 8** |  |
-| **60EP** | **Bedächtig** Du wartest in den meisten Fällen einfach ab was so passiert und zur Not bist du immer bereit deinen Verbündeten schnell zur Seite zu stehen. In einer freien Aktion kannst du mit einer Probe IN (24,I) einem Verbündeten einen deiner Schicksalspunkte übertragen. |
-| **Attribut 10** |  |
-| **80EP** | **Empathie** Bei einer Rast als Rast-Talent kannst du mit einer Probe auf Menschenkenntnis(Beruhigen,20,I) alle deine Gefährten beruhigen und inspirieren, bis zur nächsten Rast, können deine Gefährten eine Probe wiederholen, wie beim Einsatz eines Schicksalpunktes. |
+| **Attribut 4**<br>**20EP** | **Vorausschauend I** Proben auf Derekunde, Menschenkenntnis und Sinnesschärfe sind um +1 erleichtert, außerhalb des Kampfes. |
+| **Attribut 6**<br>**40EP** | **Vorausschauend II** Proben auf Derekunde, Menschenkenntnis und Sinnesschärfe sind um +1 erleichtert, außerhalb des Kampfes. Du kannst bei diesen Fertigkeiten nicht mehr Patzen. |
+| **Attribut 8**<br>**60EP** | **Bedächtig** Du wartest in den meisten Fällen einfach ab was so passiert und zur Not bist du immer bereit deinen Verbündeten schnell zur Seite zu stehen. In einer freien Aktion kannst du mit einer Probe IN (24,I) einem Verbündeten einen deiner Schicksalspunkte übertragen. |
+| **Attribut 10**<br>**80EP** | **Empathie** Bei einer Rast als Rast-Talent kannst du mit einer Probe auf Menschenkenntnis(Beruhigen,20,I) alle deine Gefährten beruhigen und inspirieren, bis zur nächsten Rast, können deine Gefährten eine Probe wiederholen, wie beim Einsatz eines Schicksalpunktes. |
 
 
 ---

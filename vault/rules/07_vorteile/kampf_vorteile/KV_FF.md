@@ -11,14 +11,10 @@ tags:
 
 | **Voraussetzung** | **FF** |
 | --- | --- |
-| **Attribut 4** |  |
-| **20EP** | **Ruhige Hand** Du kannst Zielen ein weiteres Mal einsetzen. |
-| **Attribut 6** |  |
-| **40EP** | **Reflexschuss** Im Fernkampf kannst du -4 Abzüge durch Bewegung, Wind oder Größe ignorieren. |
-| **Attribut 8** |  |
-| **60EP** | **Schnellziehen** Erlaubt das Manöver [Schnellschuss](../../06_kampf/kampfmanover/Fernkampf_Spezialmanover.md#subsubsec-schnellschuss) im Fernkampf. Bereit machen wird zu einer einfachen Aktion und ist damit kombinierbar. |
-| **Attribut 10** |  |
-| **80EP** | **Meisterschuss** Erlaubt das Manöver [Meisterschuss](../../06_kampf/kampfmanover/Fernkampf_Spezialmanover.md#subsubsec-meisterschuss). |
+| **Attribut 4**<br>**20EP** | **Ruhige Hand** Du kannst Zielen ein weiteres Mal einsetzen. |
+| **Attribut 6**<br>**40EP** | **Reflexschuss** Im Fernkampf kannst du -4 Abzüge durch Bewegung, Wind oder Größe ignorieren. |
+| **Attribut 8**<br>**60EP** | **Schnellziehen** Erlaubt das Manöver [Schnellschuss](../../06_kampf/kampfmanover/Fernkampf_Spezialmanover.md#subsubsec-schnellschuss) im Fernkampf. Bereit machen wird zu einer einfachen Aktion und ist damit kombinierbar. |
+| **Attribut 10**<br>**80EP** | **Meisterschuss** Erlaubt das Manöver [Meisterschuss](../../06_kampf/kampfmanover/Fernkampf_Spezialmanover.md#subsubsec-meisterschuss). |
 
 
 ---

@@ -11,5 +11,4 @@ tags:
 
 | **Voraussetzung** |  |
 | --- | --- |
-| **Zauberer I/Geweihter I** |  |
-| **20EP** | **Man lernt nie aus** Du kannst eine zusätzliche übernatürliche Fertigkeit wählen, zu der du Zugang erhältst. |
+| **Zauberer I/Geweihter I**<br>**20EP** | **Man lernt nie aus** Du kannst eine zusätzliche übernatürliche Fertigkeit wählen, zu der du Zugang erhältst. |

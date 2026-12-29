@@ -1,3 +1,34 @@
+function RawInline(inline)
+  if inline.format == "html" and inline.text:lower():match("^<br%s*/?>$") then
+    return pandoc.LineBreak()
+  end
+end
+
+local function keep_short_row(row)
+  for _, cell in ipairs(row.cells) do
+    if cell.row_span ~= 1 or #pandoc.utils.stringify(cell.contents) > 300 then return end
+  end
+  for _, cell in ipairs(row.cells) do
+    if #cell.contents > 0 then
+      cell.contents:insert(1, pandoc.RawBlock("typst", "#block(breakable: false)["))
+      cell.contents:insert(pandoc.RawBlock("typst", "]"))
+    end
+  end
+end
+
+function Table(tbl)
+  local header = tbl.head.rows[1]
+  if #tbl.colspecs == 2 and header and #header.cells == 2 and
+      pandoc.utils.stringify(header.cells[1].contents):match("^%s*Voraussetzung%s*$") then
+    tbl.colspecs[1] = {"AlignCenter", 0.20}
+    tbl.colspecs[2] = {"AlignLeft", 0.80}
+  end
+  for _, body in ipairs(tbl.bodies) do
+    for _, row in ipairs(body.body) do keep_short_row(row) end
+  end
+  return tbl
+end
+
 function Pandoc(document)
   local typography = pandoc.RawBlock("typst", [[
 #set par(leading: 0.8em, spacing: 1.4em)

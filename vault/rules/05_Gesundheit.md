@@ -9,13 +9,13 @@ tags:
 
 # Gesundheit
 
+<!-- pdf-design:start -->
+
 ## Designprinzipien
 
 ### Verletzungen
 
-Gesundheit soll nicht nur zwischen „kampffähig“ und „kampfunfähig“ unterscheiden.
-
-Mit zunehmenden Verletzungen soll die Leistungsfähigkeit eines Charakters schrittweise sinken.
+Gesundheit soll nicht nur zwischen „kampffähig“ und „kampfunfähig“ unterscheiden. Mit zunehmenden Verletzungen soll die Leistungsfähigkeit eines Charakters schrittweise sinken.
 
 Zusätzlich sollen besonders schwere einzelne Treffer unmittelbare Nachteile verursachen können, sodass ein massiver Treffer auch bei einem ansonsten noch relativ gesunden Charakter spürbar bleibt.
 
@@ -35,9 +35,7 @@ Mehr Schutz soll die Folgen von Schaden reduzieren, dafür aber einen spielerisc
 
 ### Rast und Heilung
 
-Erholung soll über klar definierte Rastphasen abgewickelt werden und nicht davon abhängen, jede einzelne Stunde der Spielwelt zu simulieren.
-
-Rast soll gleichzeitig der gemeinsame Rahmen für Regeneration und längerfristige Tätigkeiten sein.
+Erholung soll über klar definierte Rastphasen abgewickelt werden und nicht davon abhängen, jede einzelne Stunde der Spielwelt zu simulieren. Rast soll gleichzeitig der gemeinsame Rahmen für Regeneration und längerfristige Tätigkeiten sein.
 
 Heilkundige Fähigkeiten sollen Verletzungen nicht durch ein paralleles Gesundheitssystem behandeln, sondern auf bestehende Zustände und Regenerationsmechanismen einwirken.
 
@@ -45,6 +43,8 @@ Heilkundige Fähigkeiten sollen Verletzungen nicht durch ein paralleles Gesundhe
 
 Umwelteinflüsse und andere Schadensquellen sollen soweit möglich bestehende Gesundheitsmechanismen verwenden, statt eigene Folgen zu erfinden.
 
+
+<!-- pdf-design:end -->
 
 Schartige Klingen, heimtückische Gifte oder wilde Schneestürme – in Aventurien geht es häufig um Leben und Tod. Auf den nächsten Seiten erfährst du, wie sich diese Strapazen auf deinen Charakter auswirken und wie er sich wieder erholen kann.
 
@@ -195,6 +195,8 @@ Es gibt Vorteile, die die Anzahl von Rast-Talenten erhöht wodurch du pro Rast m
 
 Pro Rast regeneriert ein Charakter LAW an LeP. Besitzt er Energie, gelten deren Regenerationswerte aus den jeweiligen Energievorteilen.
 
+<!-- pdf-pagebreak -->
+
 <a id="sec-heilkunde"></a>
 
 ## Heilkunde
@@ -220,6 +222,8 @@ Darauf folgen heilungsfördernde Maßnahmen, wodurch der Patient während einer 
 ## Übernatürliche Heilung
 
 Heiltränke, Balsam und Wundsegen - übernatürliche Heilung hat viele Gesichter. Trotzdem wirkt sie immer auf eine von zwei Arten: Entweder der heilende Effekt stärkt und beschleunigt die natürliche Regeneration und heilt direkt LeP, wie etwa der Zauber Ruhe Körper. Oder der Effekt greift von außen in den Körper ein, wie der Balsam. Ein solcher Effekt bringt eine gewisse Anzahl an LeP zurück.
+
+<!-- pdf-pagebreak -->
 
 <a id="sec-schadensquellen"></a>
 

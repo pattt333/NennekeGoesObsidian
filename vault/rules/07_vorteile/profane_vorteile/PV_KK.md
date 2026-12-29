@@ -13,14 +13,10 @@ tags:
 
 | **Voraussetzung** | **KK** |
 | --- | --- |
-| **Attribut 4** |  |
-| **20EP** | **Zerstörerisch I** Proben zum Zerstören oder Durchbrechen sind um +4 erleichtert. |
-| **Attribut 6** |  |
-| **40EP** | **Zerstörerisch II** Proben zum Zerstören oder Durchbrechen sind nochmals um +4 erleichtert. Erlaubt die Kampfsonderfertigkeit Hammerschlag gegen Gegenstände. Bei waffenlosen Angriffen gegen Gegenstände verletzt der Held sich nicht. |
-| **Attribut 8** |  |
-| **60EP** | **Muskelprotz** Autorität (Einschüchtern)-Proben sind um +2 erleichtert und es können ohne zusätzliche Erschwernisse bis zu 4 Gegner eingeschüchtert werden und die Grunddauer erhöht sich auf 4KR. Durch Stufen Hohe Qualität können wie gehabt die Zahl der eingeschüchterten Gegner verdoppelt (dann auf 8, 16, 32, …) oder die Dauer um +2 KR erhöht werden. |
-| **Attribut 10** |  |
-| **80EP** | **Adrenalinschub** Der Held kann sich eine Probe auf eine körperliche Tätigkeit (z.B. Schmieden, Laufen, Nahkampfangriff) um +4 Punkte erleichtern. Anschließend erhält er 2 Stacks Erschöpfung. |
+| **Attribut 4**<br>**20EP** | **Zerstörerisch I** Proben zum Zerstören oder Durchbrechen sind um +4 erleichtert. |
+| **Attribut 6**<br>**40EP** | **Zerstörerisch II** Proben zum Zerstören oder Durchbrechen sind nochmals um +4 erleichtert. Erlaubt die Kampfsonderfertigkeit Hammerschlag gegen Gegenstände. Bei waffenlosen Angriffen gegen Gegenstände verletzt der Held sich nicht. |
+| **Attribut 8**<br>**60EP** | **Muskelprotz** Autorität (Einschüchtern)-Proben sind um +2 erleichtert und es können ohne zusätzliche Erschwernisse bis zu 4 Gegner eingeschüchtert werden und die Grunddauer erhöht sich auf 4KR. Durch Stufen Hohe Qualität können wie gehabt die Zahl der eingeschüchterten Gegner verdoppelt (dann auf 8, 16, 32, …) oder die Dauer um +2 KR erhöht werden. |
+| **Attribut 10**<br>**80EP** | **Adrenalinschub** Der Held kann sich eine Probe auf eine körperliche Tätigkeit (z.B. Schmieden, Laufen, Nahkampfangriff) um +4 Punkte erleichtern. Anschließend erhält er 2 Stacks Erschöpfung. |
 
 
 ---

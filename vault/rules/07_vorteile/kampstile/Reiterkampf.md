@@ -12,16 +12,10 @@ tags:
 | **Voraussetzung** | **Reiterkampf(GE oder KK)** |
 | --- | --- |
 | **Bedingungen** | **beritten** |
-| **Attribut 4** |  |
-| **20EP** | **Reiterkampf I** +1AT, VT, Waffenschaden |
-| **Attribut 6** |  |
-| **40EP** | **Reiterkampf II** +1AT, VT, Waffenschaden. Dein Reittier ignoriert die üblichen [Erschwernisse für Nebenwaffen](../../06_kampf/Haupt_Nebenwaffen.md#sec-hauptnebenwaffen). Im Reiterkampf ist die BE durch Rüstungen um 1 gesenkt. |
-| **Attribut 8** |  |
-| **60EP** | **Reiterkampf III** +1AT, VT, Waffenschaden. Erlaubt das [Manöver Überrennen](../../06_kampf/kampfmanover/Nahkmapfspezialmanover.md#subsubsec-uberrennen). |
-| **Attribut 10** |  |
-| **zwei weitere Attr.** |  |
-| **auf jeweils 8** |  |
-| **80EP** | **Reiterkampf IV** +1AT, VT, Waffenschaden. Erlaubt das [Manöver Durchbohren](../../06_kampf/kampfmanover/Nahkmapfspezialmanover.md#subsubsec-durchbohren). |
+| **Attribut 4**<br>**20EP** | **Reiterkampf I** +1AT, VT, Waffenschaden |
+| **Attribut 6**<br>**40EP** | **Reiterkampf II** +1AT, VT, Waffenschaden. Dein Reittier ignoriert die üblichen [Erschwernisse für Nebenwaffen](../../06_kampf/Haupt_Nebenwaffen.md#sec-hauptnebenwaffen). Im Reiterkampf ist die BE durch Rüstungen um 1 gesenkt. |
+| **Attribut 8**<br>**60EP** | **Reiterkampf III** +1AT, VT, Waffenschaden. Erlaubt das [Manöver Überrennen](../../06_kampf/kampfmanover/Nahkmapfspezialmanover.md#subsubsec-uberrennen). |
+| **Attribut 10**<br>**zwei weitere Attr.**<br>**auf jeweils 8**<br>**80EP** | **Reiterkampf IV** +1AT, VT, Waffenschaden. Erlaubt das [Manöver Durchbohren](../../06_kampf/kampfmanover/Nahkmapfspezialmanover.md#subsubsec-durchbohren). |
 
 
 ---

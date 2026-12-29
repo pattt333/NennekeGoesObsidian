@@ -11,18 +11,10 @@ tags:
 
 | **Voraussetzung** | **FF** |
 | --- | --- |
-| **Attribut 4** |  |
-| **Zauberer I/Geweihter I** |  |
-| **60EP** | **Reaktivierung** Du kannst wieder aufladbare Artefakte erschaffen und reaktivieren. |
-| **Attribut 6** |  |
-| **Zauberer I/Geweihter I** |  |
-| **20EP** | **Matrixverständnis** Das erste übernatürliche Talent, das bei der Artefakterschaffung misslingt, darf einmal wiederholt werden. Bei Artefaktanalysen erhält der Held einen zusätzlichen Analysegrad, wenn der gewertete Würfel eine 12 oder höher zeigt. |
-| **Attribut 8** |  |
-| **Zauberer I/Geweihter I** |  |
-| **60EP** | **Semipermanenz** Der Held kann semipermanente Artefakte erschaffen. |
-| **Attribut 10** |  |
-| **Zauberer I/Geweihter I** |  |
-| **80EP** | **Meisterlicher Artefakthersteller** Artefakte kosten nur die halbe gebundene Energie. Alle bisher erstellten Artefakte erstatten die Hälfte der gebundenen Energie zurück. |
+| **Attribut 4**<br>**Zauberer I/Geweihter I**<br>**60EP** | **Reaktivierung** Du kannst wieder aufladbare Artefakte erschaffen und reaktivieren. |
+| **Attribut 6**<br>**Zauberer I/Geweihter I**<br>**20EP** | **Matrixverständnis** Das erste übernatürliche Talent, das bei der Artefakterschaffung misslingt, darf einmal wiederholt werden. Bei Artefaktanalysen erhält der Held einen zusätzlichen Analysegrad, wenn der gewertete Würfel eine 12 oder höher zeigt. |
+| **Attribut 8**<br>**Zauberer I/Geweihter I**<br>**60EP** | **Semipermanenz** Der Held kann semipermanente Artefakte erschaffen. |
+| **Attribut 10**<br>**Zauberer I/Geweihter I**<br>**80EP** | **Meisterlicher Artefakthersteller** Artefakte kosten nur die halbe gebundene Energie. Alle bisher erstellten Artefakte erstatten die Hälfte der gebundenen Energie zurück. |
 
 
 ---

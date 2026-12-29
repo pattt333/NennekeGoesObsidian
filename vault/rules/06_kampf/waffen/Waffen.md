@@ -30,6 +30,8 @@ Bei manchen Waffen, wilden Tieren oder Monstrositäten haben schon gewöhnliche 
 > Auf der Flucht wird Hazzim von einem schweren Wurfnetz mit dem Manövereffekt Umklammern (-12) erwischt. Bis er sich befreien kann, sind alle seine Proben um -12 erschwert.
 > Ein großer Troll greift den Helden Armur mit seinen Fäusten an. Die Angriffe des Trolls erhalten automatisch das Manöver Niederwerfen (-6). Sollte Amur nicht eine KK- Probe, die um -4 erschwert ist, gelingen, wird er von den Angriffen des Trolls zu Boden geschmettert.
 
+<!-- pdf-pagebreak -->
+
 <a id="subsec-waffeneigenschaften"></a>
 
 ### Waffeneigenschaften

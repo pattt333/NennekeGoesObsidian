@@ -9,6 +9,8 @@ tags:
 
 # Fertigkeiten
 
+<!-- pdf-design:start -->
+
 ## Designprinzipien
 
 > Fertigkeiten sollen die Kompetenzen eines Charakters in überschaubare, breit einsetzbare Bereiche gliedern.
@@ -23,6 +25,8 @@ tags:
 
 > Tätigkeiten, die für das eigentliche Abenteuerspiel nur selten mechanische Bedeutung besitzen, können über freie Fertigkeiten abstrakter dargestellt werden, statt das reguläre Fertigkeitssystem unnötig zu vergrößern.
 
+
+<!-- pdf-design:end -->
 
 Fertigkeiten sind die wichtigsten Fähigkeiten deines Charakters, auf sie werden die meisten Proben abgelegt. Der Probenwert für Fertigkeiten besteht aus zwei Teilen, dem Basiswert (BW) und dem Fertigkeitswert (FW). Der Basiswert ist der Durchschnitt der drei Attribute, die bei jeder Fertigkeit angegeben sind. Den Fertigkeitswert kannst du im Gegensatz dazu direkt steigern, maximal bis auf das höchste am Basiswert beteiligte Attribut +2. Den Steigerungsfaktor findest du bei der jeweiligen Fertigkeit. Gemeinsam ergeben der Basiswert und der Fertigkeitswert den Probenwert
 

@@ -39,7 +39,12 @@ test('Manöverproben in Überschriften bleiben vom Kandidatennamen getrennt', ()
 test('table benefits and skill talents retain context', () => {
   const shield = one('Vorteil', 'Schildkampf II');
   assert.equal(shield.fields.kosten, 40);
+  assert.match(shield.fields.tableContext, /Attribut 6.*40EP/u);
   assert.match(shield.text, /erste VT in einer KR/u);
+  const magic = one('Vorteil', 'Flexible Magie');
+  assert.equal(magic.fields.kosten, 40);
+  assert.match(magic.fields.tableContext, /Attribut 6 Zauberer I 40EP/u);
+  assert.equal(one('Vorteil', 'Inspirierender Angriff').fields.kosten, 40);
   const talent = one('Talent', 'Alchymie');
   assert.equal(talent.fields.fertigkeit, 'Arkane Künste');
   assert.match(talent.text, /Tränke/u);
@@ -50,6 +55,7 @@ test('table benefits and skill talents retain context', () => {
 
 test('weapon fields and type-specific maneuver names are extracted', () => {
   const weapon = one('Waffe', 'Brabakbengel');
+  assert.equal(weapon.fields.k, 12);
   assert.equal(weapon.fields.tp, '2W6+1');
   assert.equal(weapon.fields.wm, '0/0');
   assert.equal(weapon.fields.kategorie, 'Einhandhiebwaffen');

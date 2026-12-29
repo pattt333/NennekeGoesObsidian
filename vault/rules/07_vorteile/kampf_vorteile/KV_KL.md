@@ -11,14 +11,10 @@ tags:
 
 | **Voraussetzung** | **KL** |
 | --- | --- |
-| **Attribut 4** |  |
-| **20EP** | **Feldsanitäter** Im Kampf ist verringert sich deine INI nur um -2, statt -8. |
-| **Attribut 6** |  |
-| **40EP** | **Deckung suchen** Fernkampfangriffe gegen dich sind um -4 erschwert. Du bist damit schwerer zu treffen und musst dich im besten Fall nicht verteidigen, da der Fernkampfangriff daneben geht. |
-| **Attribut 8** |  |
-| **60EP** | **Gegneranalyse** Ist eine profane Aktion oder Reaktion mit einem Manöver verstärkt, bekommst du +2 auf deine Probe. |
-| **Attribut 10** |  |
-| **80EP** | **Immer einen Schritt voraus** Das Kombinieren von Aktionen ist für dich nicht wie üblich um -4 erschwert, es ist um +2 erleichtert. |
+| **Attribut 4**<br>**20EP** | **Feldsanitäter** Im Kampf ist verringert sich deine INI nur um -2, statt -8. |
+| **Attribut 6**<br>**40EP** | **Deckung suchen** Fernkampfangriffe gegen dich sind um -4 erschwert. Du bist damit schwerer zu treffen und musst dich im besten Fall nicht verteidigen, da der Fernkampfangriff daneben geht. |
+| **Attribut 8**<br>**60EP** | **Gegneranalyse** Ist eine profane Aktion oder Reaktion mit einem Manöver verstärkt, bekommst du +2 auf deine Probe. |
+| **Attribut 10**<br>**80EP** | **Immer einen Schritt voraus** Das Kombinieren von Aktionen ist für dich nicht wie üblich um -4 erschwert, es ist um +2 erleichtert. |
 
 
 ---

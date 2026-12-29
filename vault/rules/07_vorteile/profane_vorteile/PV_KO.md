@@ -13,14 +13,10 @@ tags:
 
 | **Voraussetzung** | **KO** |
 | --- | --- |
-| **Attribut 4** |  |
-| **20EP** | **Abgehärtet I** Proben zur Abwehr oder zum Abwenden gegen/von Gifte und Krankheiten sind um +2 Punkte erleichtert. |
-| **Attribut 6** |  |
-| **40EP** | **Abgehärtet II** Proben zur Abwehr oder zum Abwenden gegen/von Gifte und Krankheiten sind um +2 weitere Punkte erleichtert und Proben auf Selbstbeherrschung (Zähigkeit) gegen Wundschmerzeffekte sind um +2 erleichtert. |
-| **Attribut 8** |  |
-| **60EP** | **Schnelle Heilung** Der Held regeneriert +LAW zusätzliche LeP bei einer Rast. |
-| **Attribut 10** |  |
-| **80EP** | **Unverwüstlich** +5*KO LeP. Wenn du durch LeP-Verlust anfängst zu bluten, bekommst du nur 1 Stack Blutung |
+| **Attribut 4**<br>**20EP** | **Abgehärtet I** Proben zur Abwehr oder zum Abwenden gegen/von Gifte und Krankheiten sind um +2 Punkte erleichtert. |
+| **Attribut 6**<br>**40EP** | **Abgehärtet II** Proben zur Abwehr oder zum Abwenden gegen/von Gifte und Krankheiten sind um +2 weitere Punkte erleichtert und Proben auf Selbstbeherrschung (Zähigkeit) gegen Wundschmerzeffekte sind um +2 erleichtert. |
+| **Attribut 8**<br>**60EP** | **Schnelle Heilung** Der Held regeneriert +LAW zusätzliche LeP bei einer Rast. |
+| **Attribut 10**<br>**80EP** | **Unverwüstlich** +5*KO LeP. Wenn du durch LeP-Verlust anfängst zu bluten, bekommst du nur 1 Stack Blutung |
 
 
 ---

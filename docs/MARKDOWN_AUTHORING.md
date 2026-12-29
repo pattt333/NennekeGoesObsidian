@@ -39,6 +39,25 @@ Nutze Überschriften in der Reihenfolge #, ## und bei Bedarf ###. Tabellen bleib
 
 Im PDF erhält jede Markdown-Tabelle automatisch ein vollständiges, dezentes Raster: alle Zeilen und Spalten sind durch feine graue Linien getrennt. Dafür ist keine besondere Markdown-Syntax nötig; Obsidian und Docsify zeigen die Tabelle weiterhin mit ihrer eigenen Darstellung.
 
+### Verbundene Zellen mit HTML
+
+Wenn eine Tabelle verbundene Zellen benötigt, kann sie direkt als HTML in einer Markdown-Datei stehen. Beginne `<table>` auf einer eigenen Zeile außerhalb von Codeblöcken. `colspan` verbindet Spalten, `rowspan` Zeilen. Ein `<thead>` kennzeichnet Tabellenköpfe, die im PDF beim Seitenumbruch wiederholt werden:
+
+~~~html
+<table>
+  <thead>
+    <tr><th colspan="2">Position</th><th>Kämpfer</th></tr>
+    <tr><th>Situation</th><th>Wert</th><th>Wirkung</th></tr>
+  </thead>
+  <tbody>
+    <tr><td rowspan="2">Erhöht</td><td>+4</td><td><strong>Vorteil</strong></td></tr>
+    <tr><td>+2</td><td><a href="#beispiel">Beispiel</a></td></tr>
+  </tbody>
+</table>
+~~~
+
+Innerhalb der HTML-Tabelle nutze HTML für Formatierung und Verweise, zum Beispiel `<strong>Text</strong>`, `<br>` und `<a href="ziel.md#anker">Text</a>`. Die Linkprüfung kontrolliert relative HTML-Dateilinks wie Markdown-Dateilinks. Reine `#anker` benötigen ein im PDF vorhandenes Ziel, beispielsweise eine Pandoc-Überschriften-ID. Rohe HTML-Anker wie `<a id="...">` werden bisher nicht automatisch zu PDF-Zielen. Relative Dateilinks behalten das bisherige Verhalten der PDF-Links und werden nicht automatisch in interne Sprünge umgewandelt. Markdown-Syntax und Obsidian-Wikilinks innerhalb von HTML-Zellen werden nicht als PDF-Formatierung oder PDF-Link zugesichert. HTML-Beispiele in Codeblöcken bleiben Beispiele. Beliebiges CSS oder JavaScript wird im PDF nicht unterstützt.
+
 Das PDF verwendet A4. Tabellen können über Seiten umbrechen und ihre Kopfzeile wiederholen; sie erhalten bei Bedarf bis auf ungefähr 1 cm Seitenrand Platz. Tabellen mit den Spalten `Waffenname`, `TP`, `RW`, `WM`, `Härte` und `Eigenschaften` bekommen automatisch breitere Textspalten. Sehr breite Tabellen oder einzelne extrem lange Inhalte sollten nach der PDF-Erstellung weiterhin visuell geprüft werden.
 
 Regelboxen, Beispiele und Hinweise verwenden eine klare Zwischenüberschrift:
@@ -81,6 +100,20 @@ Zweiter Absatz mit bewusst größerem Abstand im PDF.
 ~~~
 
 Diese Abstände bleiben Teil der Markdown-Quelle; sie werden weder beim PDF-Build noch durch Validierungswerkzeuge entfernt. Innerhalb von Codeblöcken bleiben Leerzeilen immer unverändert und sind keine Layout-Anweisung.
+
+## PDF-Seitenumbruch
+
+Für einen gezielten Seitenumbruch setze den folgenden Kommentar als eigene Zeile zwischen zwei Absätze:
+
+~~~markdown
+Text vor dem Umbruch.
+
+<!-- pdf-pagebreak -->
+
+## Überschrift auf der neuen Seite
+~~~
+
+Der Kommentar ist in der Obsidian-Leseansicht unsichtbar und erzeugt nur im PDF einen festen Seitenumbruch. Setze ihn außerhalb von Tabellen und Codeblöcken. In einer Kapiteldatei unter `vault/book/chapters/` kann er zwischen zwei `![[...]]`-Einbindungen stehen; dann beginnt die nächste eingebundene Notiz auf einer neuen Seite. Hauptkapitel beginnen bereits automatisch auf einer neuen Seite; dort ist die Markierung nicht nötig. Nach größeren Textänderungen sollten manuelle Umbrüche erneut überprüft werden.
 
 ## Gesundheitssegmenttabellen
 
@@ -175,6 +208,10 @@ npm run rag:export
 Das PDF liegt danach unter build/Nenneke.pdf, der providerneutrale Such-Export unter build/rag/rulebook.jsonl. Beide Dateien sind erzeugte Artefakte und werden nicht eingecheckt.
 
 Jede Datei unter vault/book/chapters/ markiert ein Hauptkapitel. Der PDF-Build beginnt dessen erste eingebundene Regelnotiz automatisch auf einer neuen Seite; die Kapiteldatei selbst benötigt deshalb keine Überschrift.
+
+## Designprinzipien im PDF
+
+In Kapitelnotizen begrenzen `<!-- pdf-design:start -->` und `<!-- pdf-design:end -->` den Abschnitt mit den Designprinzipien. Ergänze weitere Designgedanken innerhalb dieser beiden Kommentare; Regeltext danach gehört außerhalb. In Obsidian bleiben die Kommentare unsichtbar und die vorhandenen Überschriften erhalten. Im PDF sammelt der Build die Abschnitte nach Kapiteln geordnet in einem Anhang. Die allgemeine Einleitung zum Regeldesign bleibt am Anfang. Pro Datei ist höchstens ein solcher Bereich erlaubt; unvollständige Markierungen brechen den PDF-Build ab.
 
 ## Zauber und Liturgien für die PDF auswählen
 

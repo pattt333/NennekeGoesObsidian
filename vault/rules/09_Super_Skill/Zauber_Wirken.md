@@ -28,13 +28,18 @@ Gelingt die Aktion, tritt deren Wirkung ein und du ziehst die verbrauchte Energi
 
 ### Modifikation bei übernatürlichen Aktionen
 
-| **Modifikatoren bei übernatürlichen Aktionen (Beispiele)** |  |  |  |
-| --- | --- | --- | --- |
-| **Untergrund** | **Sicht** |  |  |
-| Unsicherer Untergrund (knietiefes Wasser) | -4 | eingeschränkte Sicht | -4 |
-| Schwieriger Untergrund (hüfttiefes Wasser) | -8 | schlechte Sicht | -8 |
-| Sehr schwieriger Untergrund (unter Wasser) | -12 | sehr schlechte Sicht | -16 |
-| Nahezu unpassierbarer Untergrund | -16 | Dunkelheit | Glückstreffer |
+<table>
+  <thead>
+    <tr><th colspan="4"><strong>Modifikatoren bei übernatürlichen Aktionen (Beispiele)</strong></th></tr>
+  </thead>
+  <tbody>
+    <tr><th colspan="2"><strong>Untergrund</strong></th><th colspan="2"><strong>Sicht</strong></th></tr>
+    <tr><td>Unsicherer Untergrund (knietiefes Wasser)</td><td>-4</td><td>eingeschränkte Sicht</td><td>-4</td></tr>
+    <tr><td>Schwieriger Untergrund (hüfttiefes Wasser)</td><td>-8</td><td>schlechte Sicht</td><td>-8</td></tr>
+    <tr><td>Sehr schwieriger Untergrund (unter Wasser)</td><td>-12</td><td>sehr schlechte Sicht</td><td>-16</td></tr>
+    <tr><td>Nahezu unpassierbarer Untergrund</td><td>-16</td><td>Dunkelheit</td><td>Glückstreffer</td></tr>
+  </tbody>
+</table>
 
 <a id="zauber-spomod"></a>
 
