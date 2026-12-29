@@ -508,7 +508,7 @@ function selfTest() {
     input: '| **Voraussetzung** | **Vorteil** |\n| --- | --- |\n| Attribut 6<br>40 EP | **Probe** Regeltext |\n', encoding: 'utf8'
   });
   if (advantageTable.error || advantageTable.status !== 0) throw new Error(advantageTable.stderr || advantageTable.error?.message || 'Advantage table layout test failed.');
-  assert.match(advantageTable.stdout, /columns: \(25%, 75%\)/);
+  assert.match(advantageTable.stdout, /columns: \(20%, 80%\)/);
   assert.match(advantageTable.stdout, /align: \(center,left,\)/);
   const vaultOnly = "Regeltext\n\n<!-- pdf-exclude:start -->\n\n- [Navigation](ziel.md)\n\n<!-- pdf-exclude:end -->\n\n- Reguläre Liste";
   assert.strictEqual(removeVaultOnlyBlocks(vaultOnly), "Regeltext\n\n- Reguläre Liste");
