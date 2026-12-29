@@ -39,3 +39,15 @@ test('Leere und falsch beschriftete Quellen scheitern vor der Ausgabe', () => {
   assert.throws(() => generate({ values: [[], header] }), /Keine verwendbaren/);
   assert.throws(() => generate({ values: [[], header.slice(1), crew] }), /Tabellenkopf/);
 });
+
+test('Spalte C akzeptiert den neuen K-Wert-Kopf und den bisherigen Kopf', () => {
+  const expected = generate({ values: [[], header, crew] });
+  for (const label of ['K Wert', 'k wert', 'K-Wert']) {
+    const updated = [...header];
+    updated[2] = label;
+    assert.deepEqual(generate({ values: [[], updated, crew] }), expected);
+  }
+  const invalid = [...header];
+  invalid[2] = 'RW';
+  assert.throws(() => generate({ values: [[], invalid, crew] }), /Tabellenkopf/);
+});

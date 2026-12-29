@@ -17,7 +17,10 @@ function escapeCell(value) {
 
 function generate({ values, skills }) {
   if (!Array.isArray(values) || !Array.isArray(values[1]) ||
-      !header.every((field, i) => values[1][i]?.trim() === field)) {
+      !header.every((field, i) => {
+        const actual = String(values[1][i] ?? '').trim();
+        return i === 2 ? /^(?:#|k[\s-]+wert)$/iu.test(actual) : actual === field;
+      })) {
     throw new Error('Ungültiger Tabellenkopf in Gegenstände!A2:I2');
   }
   const groups = new Map();
