@@ -9,6 +9,8 @@ tags:
 
 # Gesundheit
 
+<!-- pdf-design:start -->
+
 ## Designprinzipien
 
 ### Verletzungen
@@ -45,6 +47,8 @@ Heilkundige Fähigkeiten sollen Verletzungen nicht durch ein paralleles Gesundhe
 
 Umwelteinflüsse und andere Schadensquellen sollen soweit möglich bestehende Gesundheitsmechanismen verwenden, statt eigene Folgen zu erfinden.
 
+
+<!-- pdf-design:end -->
 
 Schartige Klingen, heimtückische Gifte oder wilde Schneestürme – in Aventurien geht es häufig um Leben und Tod. Auf den nächsten Seiten erfährst du, wie sich diese Strapazen auf deinen Charakter auswirken und wie er sich wieder erholen kann.
 

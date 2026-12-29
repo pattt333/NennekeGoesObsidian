@@ -350,6 +350,17 @@ function removeVaultOnlyBlocks(content) {
   return output.join("\n");
 }
 
+function preparePdfDesignSections(content) {
+  const start = '<!-- pdf-design:start -->';
+  const end = '<!-- pdf-design:end -->';
+  const starts = content.split(start).length - 1;
+  const ends = content.split(end).length - 1;
+  if (starts !== ends || starts > 1 || (starts && content.indexOf(start) > content.indexOf(end))) {
+    throw new Error('Ungültige pdf-design-Markierungen');
+  }
+  return content.replace(start, '::: {.pdf-design-principles}').replace(end, ':::');
+}
+
 function buildPdf(root = ROOT) {
   const { config, files } = resolveConfiguredBook(root);
   if (!config.output) throw new Error("book.yaml is missing output.file.");
@@ -363,7 +374,7 @@ function buildPdf(root = ROOT) {
       chapterBreakPending = true;
       continue;
     }
-    const content = preserveIntentionalPdfSpacing(normalizeTableStarts(removeVaultOnlyBlocks(splitFrontmatter(fs.readFileSync(file, "utf8")).body)
+    const content = preserveIntentionalPdfSpacing(normalizeTableStarts(preparePdfDesignSections(removeVaultOnlyBlocks(splitFrontmatter(fs.readFileSync(file, "utf8")).body))
       .replace(EMBED_RE, "")
       .replace(/<!--[\s\S]*?-->/g, "")
       .replace(/^\*\*Regelbuchnavigation:\*\*.*$/gm, "")
@@ -469,6 +480,16 @@ function selfTest() {
   assert.match(weaponFilter.stdout, /x: 1\.25in/);
   assert.match(weaponFilter.stdout, /\[A\],\s+#link\("b"\)\[B\]/);
   assert.strictEqual(normalizeTableStarts("Text\n| A | B |\n| --- | --- |\n| 1 | 2 |"), "Text\n\n| A | B |\n| --- | --- |\n| 1 | 2 |");
+  const design = preparePdfDesignSections('<!-- pdf-design:start -->\n\n## Designprinzipien\n\n### Ziel\n\nRegelidee\n\n<!-- pdf-design:end -->\n\n## Spielregel\n\nRegeltext');
+  assert.throws(() => preparePdfDesignSections('<!-- pdf-design:start -->\nText'), /Ungültige pdf-design/);
+  const designFilter = spawnSync('pandoc', ['--from=markdown+raw_html', '--to=typst', '--lua-filter', PDF_TYPOGRAPHY_FILTER], { input: design, encoding: 'utf8' });
+  if (designFilter.error || designFilter.status !== 0) throw new Error(designFilter.stderr || designFilter.error?.message || 'Design filter test failed.');
+  assert.match(designFilter.stdout, /fill: rgb\("#f1f3f5"\)/);
+  assert.match(designFilter.stdout, /#strong\[Designprinzipien\]/);
+  assert.match(designFilter.stdout, /#strong\[Ziel\]/);
+  assert.match(designFilter.stdout, /=+ Spielregel/);
+  assert.doesNotMatch(designFilter.stdout, /=+ Designprinzipien/);
+  assert.match(weaponFilter.stdout, /#block\(breakable: false\)/);
   const vaultOnly = "Regeltext\n\n<!-- pdf-exclude:start -->\n\n- [Navigation](ziel.md)\n\n<!-- pdf-exclude:end -->\n\n- Reguläre Liste";
   assert.strictEqual(removeVaultOnlyBlocks(vaultOnly), "Regeltext\n\n- Reguläre Liste");
   assert.throws(() => removeVaultOnlyBlocks("<!-- pdf-exclude:start -->\nText"), /nicht geschlossen/);

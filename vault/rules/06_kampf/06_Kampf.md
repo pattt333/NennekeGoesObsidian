@@ -9,6 +9,8 @@ tags:
 
 # Kampf
 
+<!-- pdf-design:start -->
+
 ## Designprinzipien
 
 ### Allgemeines
@@ -81,6 +83,8 @@ Waffen sollen sich spielerisch unterscheiden und unterschiedliche taktische Vor-
 
 Diese Unterschiede sollen möglichst durch wiederkehrende Werte und Waffeneigenschaften dargestellt werden, statt für einzelne Waffen jeweils eigene Regeln zu benötigen.
 
+
+<!-- pdf-design:end -->
 
 Der Kampf ist der geläufigste Weg, wie einem Helden Wunden zugefügt werden können, er zu Bluten beginnt oder dem Tod nahekommt. Informationen dazu, wie auch zur Heilung, Rettung, Stabilisierung und zu Trefferzonen und Rüstungsschutz finden sich im Grundlagen-Kapitel Gesundheit.
 

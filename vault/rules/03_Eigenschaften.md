@@ -13,6 +13,8 @@ Wie stark ist er? Wie reagieren andere auf ihre charismatische Aura? Gerät er s
 
 Typische Fragen, die sich ein Abenteurer und ein Spieler oft stellen und im Folgenden beantwortet werden.
 
+<!-- pdf-design:start -->
+
 ## Designprinzipien
 
 Eigenschaften sollen die grundlegenden körperlichen und geistigen Fähigkeiten eines Charakters abbilden und als gemeinsame Basis für Fertigkeiten und zentrale abgeleitete Werte dienen.
@@ -24,6 +26,8 @@ Abgeleitete Werte sollen sich möglichst nachvollziehbar und einheitlich aus Eig
 Eigenschaften und abgeleitete Werte sollen keine eigenständigen Subsysteme erzeugen, sondern andere Regelbereiche wie Proben, Kampf, Gesundheit und übernatürliche Fähigkeiten mit wenigen gemeinsamen Grundwerten versorgen.
 
 Schicksalspunkte stellen mit Absicht eine eigene Ressource für jeden Charakter dar, um sein Schicksal im richtigen Moment zu beeinflussen.
+
+<!-- pdf-design:end -->
 
 <a id="sec-schip"></a>
 

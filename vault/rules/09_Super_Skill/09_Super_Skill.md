@@ -9,6 +9,8 @@ tags:
 
 # Übernatürliche Fähigkeiten
 
+<!-- pdf-design:start -->
+
 ## Designprinzipien
 
 ### Allgemeines
@@ -88,6 +90,8 @@ Ihre Herstellung und Nutzung soll möglichst auf bekannten übernatürlichen Tal
 
 Sie sollen bevorzugt beeinflussen, wie ein Charakter bestehende übernatürliche Mechanismen verwendet – etwa Modifikationen, Energie, Wirkungsdauer, Beschwörungen oder Analyse – statt für jeden Stil ein eigenes Magiesystem zu erzeugen.
 
+
+<!-- pdf-design:end -->
 
 Aventurien ist von Magie durchzogen und Götter gewähren Sterblichen einen Teil ihrer Macht. Doch nur Charaktere mit dem Vorteil Zauberer oder Geweihter können die jeweiligen Energien nutzen.
 
