@@ -15,13 +15,17 @@ Um Artefakte herzustellen benötigt ein Held den Vorteil Energiebindung. Damit k
 
 Ladungsbasierte Artefakte lösen den Spruch ein- oder mehrmals aus, bis alle Ladungen verbraucht sind. Bei einfachen ladungsbasierten Artefakten verfliegt dann die Energie, wohingegen aufladbare Artefakte neu geladen werden können. Semipermanente Artefakte müssen gar nicht aufgeladen werden; sie können den wirkenden Zauber in bestimmten Zeitintervallen auslösen.
 
-| **Ladungsbasiert** | **Semipermanent** |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  | einfach | aufladbar | Monat | Woche | Tag |
-| **Schwierigkeit** | 12 | 16 | 20 | 24 | 28 |
-| **Wirkende Sprüche** | x Lad. | x Lad. | x1 | x2 | x4 |
-| 6|c|Die obige Spalte gibt an wie oft der Spruch erfoglreich gewirkt werden muss |  |  |  |  |  |
-| (und wie vielfach die EN in das Artefakt fließen muss), um als semipermanent zu gelten |  |  |  |  |  |
+<table>
+  <thead>
+    <tr><th rowspan="2"></th><th colspan="2"><strong>Ladungsbasiert</strong></th><th colspan="3"><strong>Semipermanent</strong></th></tr>
+    <tr><th>einfach</th><th>aufladbar</th><th>Monat</th><th>Woche</th><th>Tag</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Schwierigkeit</strong></td><td>12</td><td>16</td><td>20</td><td>24</td><td>28</td></tr>
+    <tr><td><strong>Wirkende Sprüche</strong></td><td>x Lad.</td><td>x Lad.</td><td>x1</td><td>x2</td><td>x4</td></tr>
+    <tr><td colspan="6">Die obige Spalte gibt an wie oft der Spruch erfoglreich gewirkt werden muss (und wie vielfach die EN in das Artefakt fließen muss), um als semipermanent zu gelten</td></tr>
+  </tbody>
+</table>
 
 #### Artefakte herstellen
 
@@ -45,11 +49,16 @@ Bei der Untersuchung von Artefakten, alchemistischen Gebräuen, magischen Wesen 
 
 Mit einer Intensitätsanalyse kannst du die Stärke einer Artefaktstrukturen schnell einschätzen. Wenn dir eine passende Probe (s.u.) gegen eine Schwierigkeit von 12 gelingt, erhältst du je nach erreichtem Analysegrad (AG) Informationen. Gewöhnliche Proben erzielen einen Analysegrad von 1, der mit der Modifikation Mächtige Magie/Liturgie oder Hohe Qualität um je +1 erhöht werden kann. Du kannst auch die Reststrahlung von bereits verflogenen Zaubern oder verschwundenen magischen Wesen analysieren. Dabei sinkt der Analysegrad um –1/–2/–3 für bis zu 1 Minute/Tag/Monat seit der Präsenz der Artefaktstrukturen.
 
-| **Intensitätsanalyse** |  |
-| --- | --- |
-| **Probe** | Odem Arcanum, Oculus, Sicht auf Madas Welt, Analyse (für Alchemika), Pflanzenkunde (mit Blutblatt), Sinnenschärfe (mit Magiegespür) |
-| **Schwierigkeit** | 12 |
-| **Einflüsse** | –1/–2/–3 AG für Reststrahlung nach bis zu 1 Minute/Tag/Monat |
+<table>
+  <thead>
+    <tr><th colspan="2"><strong>Intensitätsanalyse</strong></th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Probe</strong></td><td>Odem Arcanum, Oculus, Sicht auf Madas Welt, Analyse (für Alchemika), Pflanzenkunde (mit Blutblatt), Sinnenschärfe (mit Magiegespür)</td></tr>
+    <tr><td><strong>Schwierigkeit</strong></td><td>12</td></tr>
+    <tr><td><strong>Einflüsse</strong></td><td>–1/–2/–3 AG für Reststrahlung nach bis zu 1 Minute/Tag/Monat</td></tr>
+  </tbody>
+</table>
 
 | **Analysegrad** | **Informationen** |
 | --- | --- |
@@ -71,24 +80,34 @@ Auch in der Strukturanalyse kann der Analysegrad sinken. Besonders komplexe Astr
 
 > *Für die folgende Strukturanalyse nimmt sich der Medizinmann eine zusätzliche Stunde Zeit. Der Zauber ist dadurch um +4 erleichtert und wird gegen eine Schwierigkeit von 16 abgelegt. Sein Zauber mit 2x Mächtiger Magie gelingt, was wegen der fremdartigen Magie einen Analysegrad von 2 (3 – 1) ergibt. Er erfährt – da er weder den Arcanovi noch den Attributo kennt – dass auf dem permanenten Artefakt ein verstärkender Eigenschaftszauber liegt.*
 
-| **Strukturanalyse** |  |
-| --- | --- |
-| **Probe** | Analys, Oculus, Blick der Weberin, Blick ins Geisterreich, Analyse (für Alchemika) |
-| **Schwierigkeit** | 16 |
-| **Modifikator** | +4/6/8/10/12 für 1 Stunde/Tag/Woche/Monat/Jahr Vorbereitung |
-| **Einflüsse** | –1/–2/–3 AG für Restrahlung nach 1 Minute/Tag/Monat |
-| –1/–2/–3 AG für komplexe/sehr komplexe/extrem komplexe Artefaktstrukturen |  |
-| –1/–2 AG für fremdartige/besonders fremdartige Magie |  |
+<table>
+  <thead>
+    <tr><th colspan="2"><strong>Strukturanalyse</strong></th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Probe</strong></td><td>Analys, Oculus, Blick der Weberin, Blick ins Geisterreich, Analyse (für Alchemika)</td></tr>
+    <tr><td><strong>Schwierigkeit</strong></td><td>16</td></tr>
+    <tr><td><strong>Modifikator</strong></td><td>+4/6/8/10/12 für 1 Stunde/Tag/Woche/Monat/Jahr Vorbereitung</td></tr>
+    <tr><td><strong>Einflüsse</strong></td><td>–1/–2/–3 AG für Restrahlung nach 1 Minute/Tag/Monat</td></tr>
+    <tr><td>–1/–2/–3 AG für komplexe/sehr komplexe/extrem komplexe Artefaktstrukturen</td><td></td></tr>
+    <tr><td>–1/–2 AG für fremdartige/besonders fremdartige Magie</td><td></td></tr>
+  </tbody>
+</table>
 
-| **Analysegrad** | **Informationen** |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | **Artefakt** | **Elixier** | **Wesen** | **Zauber** |
-| **unter 1** | keine Informationen |  |  |  |
-| **1** | Bindender Spruch | Klasse des Elixiers | Klasse des Wesens | Klasse des Zaubers |
-| **2** | Wirkende Sprüche | Elixier | Wesen | Zauber und Tradition |
-| **3** | Auslöser | Verbleibende Haltbarkeit | Auftrag | Verbleibende Wirkungsdauer |
-| **4** | Modifikationen | Modifikationen | Besondere Vorteile | Modifikationen |
-| **5** | 4p14cm|Du erlangst vollständiges Verständnis des magischen Wirkens und du kannst dieses Wirken möglicherweise rekonstruieren. |  |  |  |
+<table>
+  <thead>
+    <tr><th rowspan="2"><strong>Analysegrad</strong></th><th colspan="4"><strong>Informationen</strong></th></tr>
+    <tr><th><strong>Artefakt</strong></th><th><strong>Elixier</strong></th><th><strong>Wesen</strong></th><th><strong>Zauber</strong></th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>unter 1</strong></td><td colspan="4">keine Informationen</td></tr>
+    <tr><td><strong>1</strong></td><td>Bindender Spruch</td><td>Klasse des Elixiers</td><td>Klasse des Wesens</td><td>Klasse des Zaubers</td></tr>
+    <tr><td><strong>2</strong></td><td>Wirkende Sprüche</td><td>Elixier</td><td>Wesen</td><td>Zauber und Tradition</td></tr>
+    <tr><td><strong>3</strong></td><td>Auslöser</td><td>Verbleibende Haltbarkeit</td><td>Auftrag</td><td>Verbleibende Wirkungsdauer</td></tr>
+    <tr><td><strong>4</strong></td><td>Modifikationen</td><td>Modifikationen</td><td>Besondere Vorteile</td><td>Modifikationen</td></tr>
+    <tr><td><strong>5</strong></td><td colspan="4">Du erlangst vollständiges Verständnis des magischen Wirkens und du kannst dieses Wirken möglicherweise rekonstruieren.</td></tr>
+  </tbody>
+</table>
 
 
 ---

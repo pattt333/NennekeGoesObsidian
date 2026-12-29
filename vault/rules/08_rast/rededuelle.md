@@ -75,11 +75,16 @@ Gerade ein Rededuell sollte keine Ansammlung von Proben sein, sondern eine Geleg
 
 Erfahrungsgemäß wählen die Spieler in einem Rededuell von selbst realistische Ziele. Doch wenn die Streunerin spontan um die Hand des Sultanssohnes anhält oder der Adelige seine neue Plattenrüstung gratis haben möchte, sollte der Spielleiter eingreifen und alle Proben des Gegenübers erleichtern. Diese Erleichterung beträgt +8, wenn das Vorhaben der Spieler den moralischen Vorstellungen des Gegenübers widerspricht oder ungewöhnlich gefährlich ist. Wenn das Vorhaben sogar lebensgefährlich ist, steigt die Erleichterung auf +16 oder noch höhere Werte. Tatsächlich sollten diese Erleichterungen aber eine seltene Ausnahme bleiben und nur bei allzu größenwahnsinnigen Vorhaben zum Einsatz kommen.
 
-| **Gegnerische Erleichterung im Rededuell** |  |  |  |
-| --- | --- | --- | --- |
-| **Talent** | **Ziel** |  |  |
-| unpassendes Talent | +8 | gefährliches Ziel | +8 |
-| unsinniges Talent | +16 | lebensgefährliches Ziel | +16 |
+<table>
+  <thead>
+    <tr><th colspan="4"><strong>Gegnerische Erleichterung im Rededuell</strong></th></tr>
+  </thead>
+  <tbody>
+    <tr><th colspan="2"><strong>Talent</strong></th><th colspan="2"><strong>Ziel</strong></th></tr>
+    <tr><td>unpassendes Talent</td><td>+8</td><td>gefährliches Ziel</td><td>+8</td></tr>
+    <tr><td>unsinniges Talent</td><td>+16</td><td>lebensgefährliches Ziel</td><td>+16</td></tr>
+  </tbody>
+</table>
 
 > *Schließlich ergreift der Schamane das Wort: „Ihr seid in das Gebiet unseres Stammes gekommen. Zwei unserer Krieger sind verletzt. Es gibt keinen Frieden zwischen Nene-Nibunga und Napewanha. Blut verlangt Blut.“ „Wir wussten nicht, dass das euer Gebiet war. Wir waren auf einer... Jagd und hatten uns verirrt“, lügt Hazzim mit einem Seitenblick auf Valeria. Dann legt Hazzims Spieler eine unmodifizierte Überreden-Probe gegen das Einschüchtern des Schamanen ab. Überreden ist ein angemessenes Talent, daher ist die Probe des Schamanen unmodifiziert. Die Probe gelingt und Hazzim führt 1 zu 0 und die ausgedehnte Probe geht in die nächste Runde.*
 
