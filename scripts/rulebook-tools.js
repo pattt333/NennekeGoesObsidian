@@ -234,7 +234,7 @@ function resolveEmbed(rawTarget, source, vault = VAULT) {
   throw new Error(`Missing book include ${rawTarget} from ${path.relative(vault, source)}`);
 }
 
-function resolveBookTree(entrypoint, vault = VAULT) {
+function resolveBookTree(entrypoint, vault = VAULT, options = {}) {
   const ordered = [];
   const included = new Set();
   function walk(file, chain) {
@@ -247,7 +247,25 @@ function resolveBookTree(entrypoint, vault = VAULT) {
     included.add(file);
     ordered.push(file);
     const content = fs.readFileSync(file, "utf8");
-    for (const match of content.matchAll(EMBED_RE)) walk(resolveEmbed(match[1], file, vault), [...chain, file]);
+    const chapterFile = path.relative(vault, file).startsWith(path.join('book', 'chapters') + path.sep);
+    if (options.pageBreakEvents && chapterFile) {
+      let fence = null;
+      for (const line of removeVaultOnlyBlocks(content).split(/\r?\n/)) {
+        const marker = /^ {0,3}(`{3,}|~{3,})(.*)$/.exec(line);
+        if (fence) {
+          if (marker && marker[1][0] === fence[0] && marker[1].length >= fence.length && !marker[2].trim()) fence = null;
+          continue;
+        }
+        if (marker) { fence = marker[1]; continue; }
+        if (line.trim() === '<!-- pdf-pagebreak -->') {
+          ordered.push({ type: 'pagebreak' });
+          continue;
+        }
+        for (const match of line.matchAll(EMBED_RE)) walk(resolveEmbed(match[1], file, vault), [...chain, file]);
+      }
+    } else {
+      for (const match of content.matchAll(EMBED_RE)) walk(resolveEmbed(match[1], file, vault), [...chain, file]);
+    }
   }
   walk(entrypoint, []);
   return ordered;
@@ -398,13 +416,18 @@ function extractPdfDesignSection(content) {
 
 function buildPdf(root = ROOT) {
   const { config, files } = resolveConfiguredBook(root);
+  const events = resolveBookTree(path.resolve(root, config.entrypoint), VAULT, { pageBreakEvents: true });
   if (!config.output) throw new Error("book.yaml is missing output.file.");
   const buildDirectory = path.join(root, "build");
   fs.mkdirSync(buildDirectory, { recursive: true });
   const parts = [];
   const designSections = [];
   let chapterBreakPending = false;
-  for (const file of files) {
+  for (const file of events) {
+    if (typeof file !== 'string') {
+      parts.push('```{=typst}\n#pagebreak()\n```');
+      continue;
+    }
     const relative = path.relative(VAULT, file);
     if (relative.startsWith(path.join("book", "chapters") + path.sep)) {
       chapterBreakPending = true;
@@ -486,6 +509,14 @@ function selfTest() {
   assert.deepStrictEqual(resolveBookTree(root, vault).map(file => path.relative(vault, file).split(path.sep).join("/")), ["book/index.md", "book/chapter.md", "book/nested.md"]);
   write("book/nested.md", "![[index]]\n");
   assert.throws(() => resolveBookTree(root, vault), /cycle/);
+  const chapter = write('book/chapters/pagebreak-test.md', '![[../a]]\n<!-- pdf-pagebreak -->\n![[../b]]\n```md\n<!-- pdf-pagebreak -->\n```\n');
+  write('book/a.md', '![[c]]\n');
+  write('book/b.md', '# B\n');
+  write('book/c.md', '# C\n');
+  const events = resolveBookTree(chapter, vault, { pageBreakEvents: true });
+  assert.deepStrictEqual(events.map(item => typeof item === 'string' ? path.relative(vault, item).split(path.sep).join('/') : item.type),
+    ['book/chapters/pagebreak-test.md', 'book/a.md', 'book/c.md', 'pagebreak', 'book/b.md']);
+  assert.equal(resolveBookTree(chapter, vault).length, 4);
   write("rules/test.md", "---\nid: rule.test\ntitle: \"Test\"\ntype: rule\ntags:\n  - test\n---\n\n# Test\n\n## Abschnitt\n\nInhalt\n");
   const exportFile = path.join(temporary, "records.jsonl");
   assert.strictEqual(exportRag(vault, exportFile), 1);

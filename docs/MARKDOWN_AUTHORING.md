@@ -94,7 +94,7 @@ Text vor dem Umbruch.
 ## Überschrift auf der neuen Seite
 ~~~
 
-Der Kommentar ist in der Obsidian-Leseansicht unsichtbar und erzeugt nur im PDF einen festen Seitenumbruch. Setze ihn außerhalb von Tabellen und Codeblöcken. Hauptkapitel beginnen bereits automatisch auf einer neuen Seite; dort ist die Markierung nicht nötig. Nach größeren Textänderungen sollten manuelle Umbrüche erneut überprüft werden.
+Der Kommentar ist in der Obsidian-Leseansicht unsichtbar und erzeugt nur im PDF einen festen Seitenumbruch. Setze ihn außerhalb von Tabellen und Codeblöcken. In einer Kapiteldatei unter `vault/book/chapters/` kann er zwischen zwei `![[...]]`-Einbindungen stehen; dann beginnt die nächste eingebundene Notiz auf einer neuen Seite. Hauptkapitel beginnen bereits automatisch auf einer neuen Seite; dort ist die Markierung nicht nötig. Nach größeren Textänderungen sollten manuelle Umbrüche erneut überprüft werden.
 
 ## Gesundheitssegmenttabellen
 

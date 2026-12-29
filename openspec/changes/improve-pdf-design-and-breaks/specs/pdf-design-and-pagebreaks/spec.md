@@ -36,3 +36,7 @@ Der PDF-Build SHALL den alleinstehenden Markdown-Kommentar `<!-- pdf-pagebreak -
 #### Scenario: Beispiel innerhalb eines Codeblocks
 - **WHEN** der Kommentar als Beispiel innerhalb eines Codeblocks steht
 - **THEN** wird daraus kein Seitenumbruch erzeugt
+
+#### Scenario: Umbruch zwischen Kapiteleinbindungen
+- **WHEN** eine Buchstrukturdatei unter `vault/book/chapters/` den Kommentar zwischen zwei Einbindungen enthält
+- **THEN** beginnt die nächste eingebundene Notiz im PDF auf einer neuen Seite
