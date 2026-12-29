@@ -43,6 +43,8 @@ Sollte dein Gegner patzen und du einen kritischen Erfolg erzielen gilt dein Erge
 
 In absoluter Dunkelheit oder unter ähnlich schwierigen Bedingungen wird ein Kampf zu einem chaotischen Kampf. Dabei kann der Spielleiter die Patzerchance auf 2 (oder sogar 3) auf dem W20 erhöhen. Bei diesen zusätzlichen Patzern wird ein zufälliger Kämpfer in Reichweite getroffen, der nicht das ursprünglich ausgewählte Ziel ist - deinen Charakter selbst eingeschlossen.
 
+<!-- pdf-pagebreak -->
+
 <a id="subsec-modsimkampf"></a>
 
 ### Modifikatoren im Nahkampf
@@ -69,6 +71,8 @@ Manchmal betrifft ein Modifikator alle Beteiligten - dann könnt ihr ihn ignorie
     <tr><td>Nahezu unpassierbarer Untergrund</td><td>-16</td><td>Dunkelheit</td><td><a href="Angriff_Verteidigung.md#subsec-dunkelheit">Glückstreffer</a></td></tr>
   </tbody>
 </table>
+
+<!-- pdf-pagebreak -->
 
 <a id="subsec-reichweite"></a>
 

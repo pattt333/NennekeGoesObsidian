@@ -52,6 +52,8 @@ Proben werden nach folgendem Grundprinzip abgelegt:
 
 > Bedächtig hebt Valeria ihren Kelch an ihre Lippen und nimmt den Geruch des Weins in sich auf, als die Spielleiterin eine Wachsamkeits-Probe mit einer Schwierigkeit von 20 verlangt. Valerias Spielerin Christiane würfelt 14, 3, 14. Also gilt die 14 und ergibt gemeinsam mit Valerias Probenwert von 11 einen Erfolgswert von 25 (14+11). Das liegt deutlich über der geforderten Schwierigkeit. Ein metallischer Geruch durchströmt Valerias Nase – Gift!
 
+<!-- pdf-pagebreak -->
+
 Der Probenwert beträgt bei Eigenschaftsproben das Doppelte der Eigenschaft, bei Fertigkeitsproben die Summe aus Basiswert und Fertigkeitswert. Blutige Anfänger besitzen einen Probenwert von 2, legendäre Helden einen von 22, und die meisten Charaktere bewegen sich irgendwo dazwischen.
 
 Wenn bei einem Probenwurf eine römische Eins [I] angegeben ist heißt dies, dass die Probe nur mit einem Würfel durchgeführt wird. Das kommt meist in zeitkritischen oder Kampfsituationen vor. Sowohl die Versagenschance als auch die Wahrscheinlichkeit eines kritischen Erfolgs sind höher, was die Probe spannender macht.
@@ -76,6 +78,8 @@ Zeigen 2 Würfel bei einem Probenwurf eine 20, dann gilt dies als kritischer Erf
 
 Das Resultat verrät dir situationsabhängig der Meister.
 
+<!-- pdf-pagebreak -->
+
 <a id="sec-zusammenarbeit"></a>
 
 ## Zusammenarbeit
@@ -90,6 +94,8 @@ Bei manchen Aufgaben ist es sinnvoll, wenn mehrere Charaktere zusammenarbeiten. 
 
 Gruppenproben werden in zwei Fällen abgelegt. Erstens, wenn der Erfolg eines einzelnen Charakters genügt, um deine ganze Gruppe voran zu bringen - zum Beispiel beim Aufbrechen einer Tür. Zweitens, wenn schon ein einziger Misserfolg zu einem Fehlschlag führt - wie beim Anschleichen mehrerer Jäger an ihre Beute.
 Dabei würfelt EIN Spieler eine Probe, deren Ergebnis für die GANZE Gruppe bindend ist. Gelingt es der muskelbepackten Ferkina nicht, die Tür aufzubrechen, hat der schmächtige Magier erst recht keine Chance. Wenn ein Erfolg genügt, kann die Gruppe selbst den Spieler wählen, der die Probe ablegen darf. Wenn ein Misserfolg alles verdirbt, legt immer der Spieler mit dem schlechtesten Wert die Probe ab. Natürlich ist auch bei vielen Gruppenproben Zusammenarbeit sinnvoll, etwa wenn eine Tür gemeinsam aufgebrochen werden soll oder wenn der Jäger den tollpatschigen Streuner vor dürren Zweigen am Boden warnt.
+
+<!-- pdf-pagebreak -->
 
 <a id="sec-gewohnlicheproben"></a>
 
@@ -118,6 +124,8 @@ du die Erfahrung der Charaktere anhand ihres Probenwerts (PW) einordnen.
 Beide Kontrahenten legen eine Fertigkeitsprobe ab. Wie üblich wird das Würfelergebnis (mittlerer Würfelwert) auf den Probenwert addiert. Der Charakter mit dem höheren Ergebnis gewinnt die Probe. Bei einem Gleichstand geschieht nichts weiter, keine der Parteien hat einen Vorteil erringen können.
 > Miraj fordert Amur zum Armdrücken heraus. Amur hat einen Probenwert von 15+11=26 und würfelt eine 7. Sein Ergebnis ist also 26+7=33. Miraj hat einen Probenwert von 14+10=24 und würfelt eine 9. Er kommt also ebenfalls auf das Ergebnis 33. Die beiden einigen sich darauf, dass sie beide starke Männer sind und fangen endlich an zu trinken.
 
+<!-- pdf-pagebreak -->
+
 <a id="sec-detailgradproben"></a>
 
 ## Detailgradproben
@@ -131,6 +139,8 @@ Wenn der Spielleiter den Detailgrad festlegt, sollte er sich folgende Fragen ste
 Normalerweise gibt der Spielleiter - wie bei einer gewöhnlichen Probe die Schwierigkeit(en) der Einzelproben vor, was sich beispielsweise bei Jagden, Recherchen und im Handwerk anbietet. Es gibt aber auch vergleichende Detailgradproben, die bei sozialen Konflikten, Verfolgungsjagden und Massenkämpfen vorkommen können.
 
 Die Einzelproben einer Detailgradprobe müssen übrigens nicht alle auf dieselbe Fertigkeit abgelegt werden. In einem gesellschaftlichen Konflikt könntest du etwa zuerst dem Gegenüber schmeicheln (Beeinflussung(Betören)), um ihm dann unverblümt zu drohen (Autorität(Einschüchtern)), während ein Speer mit einer Kombination aus Handwerk(Holzbearbeitung) und Handwerk(Metall) gefertigt wird. Wenn du eine Detailgradprobe mit freiwilligen Erschwernissen versiehst (z.B. Hohe Qualität), musst du diese Erschwernisse bei jeder Einzelprobe abziehen. Der Spielleiter kann aber auch unterschiedliche Schwierigkeiten und Effekte für Hohe Qualität für jede der Einzelproben festlegen, wenn das dem Spielfluss und Ergebnis zugute kommt.
+
+<!-- pdf-pagebreak -->
 
 > Miraj möchte einen Speer mit einer ziselierten Spitze herstellen, um diesen dem Feldherren als Geschenk zu überreichen. Der Spielleiter gibt eine Detailgradprobe mit DG3 vor. Dabei soll Miraj abwechselnd auf Handwerk(Holzbearbeitung) und Handwerk(Metall) proben. Während der Holzschaft selbst für einen unerfahrenen Handwerker (PW6) einfach herzustellen wäre (Schwierigkeit 14), ist das Schmieden und verzieren der Spitze nach Mirajs Beschreibung auch für einen sehr erfahrenen Schmied (PW14) anspruchsvoll (Schwierigkeit 24).
 

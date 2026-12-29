@@ -8,19 +8,24 @@
 ![[../../rules/07_vorteile/allgemeine_vorteile/AV_Gluck.md]]
 ![[../../rules/07_vorteile/allgemeine_vorteile/AV_Hasenfuss.md]]
 ![[../../rules/07_vorteile/allgemeine_vorteile/AV_Kulturkunde.md]]
+<!-- pdf-pagebreak -->
 ![[../../rules/07_vorteile/allgemeine_vorteile/AV_Landerkunde.md]]
 ![[../../rules/07_vorteile/allgemeine_vorteile/AV_Magieabweisend.md]]
 ![[../../rules/07_vorteile/allgemeine_vorteile/AV_Nat_Rustschutz.md]]
+<!-- pdf-pagebreak -->
 ![[../../rules/07_vorteile/allgemeine_vorteile/AV_Privilegien.md]]
 ![[../../rules/07_vorteile/allgemeine_vorteile/AV_Prophezeihen.md]]
 ![[../../rules/07_vorteile/allgemeine_vorteile/AV_ResGifte.md]]
 ![[../../rules/07_vorteile/allgemeine_vorteile/AV_ResHitze.md]]
 ![[../../rules/07_vorteile/allgemeine_vorteile/AV_ResKalte.md]]
 ![[../../rules/07_vorteile/allgemeine_vorteile/AV_ResKrankheiten.md]]
+<!-- pdf-pagebreak -->
 ![[../../rules/07_vorteile/allgemeine_vorteile/AV_Tierempathie.md]]
 ![[../../rules/07_vorteile/allgemeine_vorteile/AV_Verbindungen.md]]
+<!-- pdf-pagebreak -->
 ![[../../rules/07_vorteile/allgemeine_vorteile/AV_Zauberer.md]]
 ![[../../rules/07_vorteile/allgemeine_vorteile/AV_Zwergennase.md]]
+<!-- pdf-pagebreak -->
 ![[../../rules/07_vorteile/002_ProfaneVorteile.md]]
 ![[../../rules/07_vorteile/profane_vorteile/PV_CH.md]]
 ![[../../rules/07_vorteile/profane_vorteile/PV_FF.md]]
@@ -28,8 +33,10 @@
 ![[../../rules/07_vorteile/profane_vorteile/PV_IN.md]]
 ![[../../rules/07_vorteile/profane_vorteile/PV_KK.md]]
 ![[../../rules/07_vorteile/profane_vorteile/PV_KL.md]]
+<!-- pdf-pagebreak -->
 ![[../../rules/07_vorteile/profane_vorteile/PV_KO.md]]
 ![[../../rules/07_vorteile/profane_vorteile/PV_MU.md]]
+<!-- pdf-pagebreak -->
 ![[../../rules/07_vorteile/003_Kampfovrteile.md]]
 ![[../../rules/07_vorteile/kampf_vorteile/KV_CH.md]]
 ![[../../rules/07_vorteile/kampf_vorteile/KV_FF.md]]
@@ -49,12 +56,17 @@
 ![[../../rules/07_vorteile/kampf_vorteile/BERSERKER.md]]
 ![[../../rules/07_vorteile/kampf_vorteile/SCHILDWACHE.md]]
 ![[../../rules/07_vorteile/kampf_vorteile/RITTER.md]]
+<!-- pdf-pagebreak -->
 ![[../../rules/07_vorteile/006_Kampfstile.md]]
+<!-- pdf-pagebreak -->
 ![[../../rules/07_vorteile/kampstile/Beidhandiger_Kampf.md]]
 ![[../../rules/07_vorteile/kampstile/Kraftvoller_Kampf.md]]
+<!-- pdf-pagebreak -->
 ![[../../rules/07_vorteile/kampstile/Parierwaffenkampf.md]]
 ![[../../rules/07_vorteile/kampstile/Reiterkampf.md]]
+<!-- pdf-pagebreak -->
 ![[../../rules/07_vorteile/kampstile/Schildkampf.md]]
 ![[../../rules/07_vorteile/kampstile/Schneller_Kampf.md]]
+<!-- pdf-pagebreak -->
 ![[../../rules/07_vorteile/kampstile/Schusswaffenkampf.md]]
 ![[../../rules/07_vorteile/kampstile/Wurfwaffenkampf.md]]

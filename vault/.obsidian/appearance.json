@@ -1,5 +1,6 @@
 {
   "enabledCssSnippets": [
     "health-segment-tables"
-  ]
+  ],
+  "showRibbon": true
 }

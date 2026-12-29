@@ -18,6 +18,8 @@ In einer Aktion Bereit machen kann ein Charakter alle seine Waffen und seinen Ka
 
 > Der Held Miraj ist ein frisch gebackener Schildkämpfer (Schildkampf I). Für seinen ersten Kampf entscheidet er sich, seinen Streithammer als Hauptwaffe zu verwenden und seinen Schild als Nebenwaffe. Sein Streithammer hat die Reichweite Mittel, eine AT von 12 und einen PA von 12. Sein Schild hat die Reichweite Kurz, einen AT von 14 und einen PA von 15. Während des Kampfes bemerkt Miraj, dass ihm die Verteidigungen mit seinem Schild besonders schwer fallen (-4, da Nebenwaffen), also konzentriert er sich mehr auf seine Verteidigung (Hauptwaffenwechsel, mit Aktion Bereit machen), dafür merkt er nun wie schwerfällig seine Angriffe werden (-4, da Nebenwaffe). Eine ganze Weile später ist Miraj jedoch zu einem guten Schildkämpfer (Schildkampf II) geworden, er hat gelernt auch mit beiden Waffen gleichzeitig fertig zu werden. So kann er die bessere Reichweite seines Streithammers verwenden und die gute PA seines Schildes(siehe „Kampfmanöver und -stile“).
 
+<!-- pdf-pagebreak -->
+
 <a id="sec-parierwaffenschilde"></a>
 
 ## Parierwaffen und Schilde

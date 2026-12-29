@@ -105,17 +105,20 @@ Jede Kampfrunde läuft gleich ab:
 
 Du kannst eine volle Aktion oder bis zu zwei einfache Aktionen ausführen und zusätzlich beliebig viele **verschiedene** Freie Aktionen nutzen. Die Reihenfolge ist dabei beliebig, nur dass keine (Freie) Aktion eine andere unterbrechen darf.
 
+<!-- pdf-pagebreak -->
+
 <a id="sec-aktionen"></a>
 
 ## Aktionen
 
 In seiner Initiativephase kann dein Charakter eine volle oder bis zu zwei verschiedene einfache Aktionen ausführen – wenn du jedoch zwei einfache Aktionen nutzt, sind alle Proben in diesen Aktionen um –4 erschwert. Proben außerhalb dieser Aktionen, zum Beispiel bei Reaktionen, sind von diesem Malus nicht betroffen.
-- **Konflikt (einfach):** Du kannst deinen Gegner angreifen, dein Gegenüber einschüchtern oder eine andere nötige Probe ausführen. Fast jede Aktion, die eine vergleichende Probe beinhaltet, ist ein Konflikt. Konflikt Aktionen sind:
-- Einfacher Angriff oder Aktion: Du greifst an.
-- Einschüchtern (+2 INI): Du schüchterst einen oder mehrere Gegner ein.
-- Ungewöhnliche Kampfaktion: Du führst eine ungewöhnliche Kampfaktion aus.
-- Befreien aus Umklammerung (+2 INI): Du versuchst dich mit GE/KK aus einer Umklammerung zu befreien, z.B. von einem Wurfnetz oder einem Manöver.
 
+- **Konflikt (einfach):** Du kannst deinen Gegner angreifen, dein Gegenüber einschüchtern oder eine andere nötige Probe ausführen. Fast jede Aktion, die eine vergleichende Probe beinhaltet, ist ein Konflikt. Konflikt Aktionen sind:
+
+  - Einfacher Angriff oder Aktion: Du greifst an.
+  - Einschüchtern (+2 INI): Du schüchterst einen oder mehrere Gegner ein.
+  - Ungewöhnliche Kampfaktion: Du führst eine ungewöhnliche Kampfaktion aus.
+  - Befreien aus Umklammerung (+2 INI): Du versuchst dich mit GE/KK aus einer Umklammerung zu befreien, z.B. von einem Wurfnetz oder einem Manöver.
 - **Sehr Langsame Aktion (voll)(-4 INI):** Du öffnest ein Schloss, oder versuchst im Kampf an Feinden vorbei zu schleichen oder dich wieder zu verstecken (alle Feinde, die dich sehen können, können eine Sinnesschärfe (Wahrnehmen)-Probe gg. deine Phexisches Handwerk (Verbergen)-Probe ablegen, sollte einem die Probe gelingen, bist du nicht versteckt).
 - **Langsame Aktion (voll)(-2 INI):** Du erklimmst eine Wand.
 - **Kommando (voll)(+2 INI):** Mit der Aktion Kommando kannst deinen Mitstreitern Befehle geben.
@@ -123,11 +126,12 @@ In seiner Initiativephase kann dein Charakter eine volle oder bis zu zwei versch
 - **Volle Defensive (voll):** Du konzentrierst dich voll auf deine Verteidigung. Alle Verteidigungen bis zu deiner nächsten Initiativephase sind um +4 erleichtert und dein Angriff um -8 erschwert.
 - **Bereit machen (voll)(-2 INI):** In einer Aktion bereit machen kannst du entweder einen Gegenstand aus deinem Inventar verwenden oder deine Waffen und deinen Kampfstil wechseln. Beim Waffenwechsel kannst du in einer Aktion von einer Zweihandwaffe auf bis zu 2 einhändige Waffen wechseln und gleichzeitig deinen Kampfstil ändern.
 - **Bewegung (einfach)(+2 INI):** Du läufst, reitest oder schwingst an einem Seil. In einer normalen Kampfsituation kannst du so GS Schritt zurücklegen. Auf unsicherem Untergrund sinkt dieser Wert auf die Hälfe, in liegender oder kniender Position auf ein Viertel. Ist mit sich selbst kombinierbar
+<!-- pdf-pagebreak -->
 - **Konzentration (voll):** Du führst eine Handlung aus, die deine volle Konzentration erfordert. Du kannst bis zu deiner Initiativephase keine Freien Aktionen oder Reaktionen ausführen und musst bei Störungen eine Willenskraft-Probe (16, I) ablegen. Erleidest du Schaden, steigt die Schwierigkeit der Probe um +4 Punkte pro soeben erlittener Wunde. Bei Misslingen verfällt deine Aktion.
-- Übernatürliches Talent ausführen (INI je nach Zauber)
-- Heilkunde (-8 INI): Du verbindest jemanden; bei Gelingen verliert der Charakter 1 Stack Blutung.
-- eine Falle entschärfen oder Ähnliches (-4 INI)
-- Fernkampf
+  - Übernatürliches Talent ausführen (INI je nach Zauber)
+  - Heilkunde (-8 INI): Du verbindest jemanden; bei Gelingen verliert der Charakter 1 Stack Blutung.
+  - eine Falle entschärfen oder Ähnliches (-4 INI)
+  - Fernkampf
 
 
 <a id="sec-freieaktionen"></a>
@@ -137,6 +141,7 @@ In seiner Initiativephase kann dein Charakter eine volle oder bis zu zwei versch
 Manche Aktionen sind entweder klein genug oder nicht zu relevant für das Kampfgeschehen. Wenn sie eine dieser beiden Voraussetzungen erfüllt, gilt sie als freie Aktion. Frei Aktionen sollen **niemals** wirklich kampfentscheidende Aktionen abbilden auch nicht durch Vorteile oder Zauber. 
 
 Im Folgendem findest du einige Beispiele (die Liste ist nicht vollständig, soll aber einen groben Eindruck ermitteln):
+
 - einen kurzen Satz rufen
 - dich umdrehen
 - einen Gegner provozieren
@@ -178,6 +183,8 @@ Regeltechnisch ist dazu keinerlei Probe notwendig, jedoch befindet man sich nich
 
 Ist man in Kampfhandlungen verwickelt (oder im Kontrollbereich eines Gegners), muss er sich zunächst lösen, um sich nicht mehr im Nahkampf zu befinden. Der Versuch kostet den Helden 1 Aktion (für eine Bewegung). Zusätzlich ist für die erfolgreiche Flucht eine Vergleichsprobe auf Athletik (Bewegung) gegen Passierschläge sämtlicher beteiligter Gegner nötig. Mit dem Manöver Entfernung verändern ist diese Probe ein Angriff auf deinen Gegner, die dich am Ende aus der Kontrollzone bringt (Danach musst du immer noch weglaufen).
 Wenn die Probe gelingt, darf der Held sich GS Schritt weit bewegen. Sollte die Probe misslingen, darf sich der Held nach dem Passierschlag des Gegners nur mit GS/2 fortbewegen. Bei seiner Bewegung muss er darauf achten, ob weitere Passierschläge gegen ihn ausgeführt werden, wenn er sich durch die Angriffsdistanz weiterer Gegnern bewegt.
+
+<!-- pdf-pagebreak -->
 
 <a id="sec-hinterhalte"></a>
 

@@ -231,6 +231,8 @@ Das Manöver senkt den Schaden des Angriffes auf 0. Sollte der Angriff ohnehin k
 
 **Voraussetzungen:** Schildkampf IV und Kampf in diesem Stil; 1KR Cooldown
 
+<!-- pdf-pagebreak -->
+
 <a id="subsubsec-sturmangriff"></a>
 
 #### Sturmangriff (Bewegung und AT-4)
@@ -276,6 +278,8 @@ Das Pferd benötigt GS Schritt Anlauf. Alle Ziele müssen in der gleichen oder e
 **Erschwernisse:** PA-4
 
 **Voraussetzungen:** Schneller Kampf III und Kampf in diesem Stil, 1KR Cooldown
+
+<!-- pdf-pagebreak -->
 
 <a id="subsubsec-schlaghagel"></a>
 

@@ -195,6 +195,8 @@ Es gibt Vorteile, die die Anzahl von Rast-Talenten erhöht wodurch du pro Rast m
 
 Pro Rast regeneriert ein Charakter LAW an LeP. Besitzt er Energie, gelten deren Regenerationswerte aus den jeweiligen Energievorteilen.
 
+<!-- pdf-pagebreak -->
+
 <a id="sec-heilkunde"></a>
 
 ## Heilkunde
@@ -220,6 +222,8 @@ Darauf folgen heilungsfördernde Maßnahmen, wodurch der Patient während einer 
 ## Übernatürliche Heilung
 
 Heiltränke, Balsam und Wundsegen - übernatürliche Heilung hat viele Gesichter. Trotzdem wirkt sie immer auf eine von zwei Arten: Entweder der heilende Effekt stärkt und beschleunigt die natürliche Regeneration und heilt direkt LeP, wie etwa der Zauber Ruhe Körper. Oder der Effekt greift von außen in den Körper ein, wie der Balsam. Ein solcher Effekt bringt eine gewisse Anzahl an LeP zurück.
+
+<!-- pdf-pagebreak -->
 
 <a id="sec-schadensquellen"></a>
 
