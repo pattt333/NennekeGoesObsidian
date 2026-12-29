@@ -17,6 +17,12 @@ local function keep_short_row(row)
 end
 
 function Table(tbl)
+  local header = tbl.head.rows[1]
+  if #tbl.colspecs == 2 and header and #header.cells == 2 and
+      pandoc.utils.stringify(header.cells[1].contents):match("^%s*Voraussetzung%s*$") then
+    tbl.colspecs[1] = {"AlignCenter", 0.25}
+    tbl.colspecs[2] = {"AlignLeft", 0.75}
+  end
   for _, body in ipairs(tbl.bodies) do
     for _, row in ipairs(body.body) do keep_short_row(row) end
   end

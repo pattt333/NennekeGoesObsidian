@@ -504,6 +504,12 @@ function selfTest() {
   });
   if (multilineCell.error || multilineCell.status !== 0) throw new Error(multilineCell.stderr || multilineCell.error?.message || 'Table line break test failed.');
   assert.match(multilineCell.stdout, /Attribut 6\s+\\\s+Zauberer I\s+\\\s+40 EP/);
+  const advantageTable = spawnSync('pandoc', ['--from=markdown+raw_html', '--to=typst', '--lua-filter', PDF_TYPOGRAPHY_FILTER], {
+    input: '| **Voraussetzung** | **Vorteil** |\n| --- | --- |\n| Attribut 6<br>40 EP | **Probe** Regeltext |\n', encoding: 'utf8'
+  });
+  if (advantageTable.error || advantageTable.status !== 0) throw new Error(advantageTable.stderr || advantageTable.error?.message || 'Advantage table layout test failed.');
+  assert.match(advantageTable.stdout, /columns: \(25%, 75%\)/);
+  assert.match(advantageTable.stdout, /align: \(center,left,\)/);
   const vaultOnly = "Regeltext\n\n<!-- pdf-exclude:start -->\n\n- [Navigation](ziel.md)\n\n<!-- pdf-exclude:end -->\n\n- Reguläre Liste";
   assert.strictEqual(removeVaultOnlyBlocks(vaultOnly), "Regeltext\n\n- Reguläre Liste");
   assert.throws(() => removeVaultOnlyBlocks("<!-- pdf-exclude:start -->\nText"), /nicht geschlossen/);

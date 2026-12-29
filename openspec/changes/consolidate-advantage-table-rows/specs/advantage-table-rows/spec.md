@@ -17,3 +17,11 @@ Der PDF-Build SHALL Zellumbrüche sichtbar darstellen, und die XML-Kandidatenerk
 #### Scenario: XML-Abgleich nach Umstellung
 - **WHEN** eine Vorteilszeile mehrere Voraussetzungen und EP-Kosten enthält
 - **THEN** werden der Vorteil und seine EP-Kosten weiterhin erkannt und die Voraussetzungen im Kontext getrennt dargestellt
+
+### Requirement: Platz für Vorteilstexte im PDF
+Der PDF-Build SHALL bei zweispaltigen Vorteilstabellen mit der Überschrift „Voraussetzung“ der Voraussetzungsspalte weniger Platz als dem Vorteil einräumen und die Vorteilsspalte linksbündig setzen.
+
+#### Scenario: Vorteil mit mehrzeiligem Regeltext
+- **WHEN** eine Vorteilstabelle im PDF ausgegeben wird
+- **THEN** ist die Voraussetzungsspalte schmaler als die Regeltextspalte
+- **AND** der Regeltext beginnt linksbündig innerhalb seiner Zelle
