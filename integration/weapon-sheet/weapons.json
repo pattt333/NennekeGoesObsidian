@@ -2095,11 +2095,5 @@
       "skill": "Klingenwaffen"
     }
   ],
-  "skipped": [
-    {
-      "row": 164,
-      "name": "(ohne Namen)",
-      "reason": "Talentgruppe oder Name fehlt"
-    }
-  ]
+  "skipped": []
 }

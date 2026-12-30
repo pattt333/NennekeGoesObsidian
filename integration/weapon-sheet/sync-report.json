@@ -22,11 +22,167 @@
     "Zweihandklingenwaffen"
   ],
   "weapons": 161,
-  "skipped": [
+  "skipped": [],
+  "unknownProperties": [
     {
-      "row": 164,
-      "name": "(ohne Namen)",
-      "reason": "Talentgruppe oder Name fehlt"
+      "row": 3,
+      "name": "Balestra",
+      "property": "Niederwerfen"
+    },
+    {
+      "row": 10,
+      "name": "Arbalette",
+      "property": "Niederwerfen (-4)"
+    },
+    {
+      "row": 13,
+      "name": "Arbalone",
+      "property": "Niederwerfen(-8)"
+    },
+    {
+      "row": 13,
+      "name": "Arbalone",
+      "property": "Stationär"
+    },
+    {
+      "row": 14,
+      "name": "Blasrohr",
+      "property": "Waffengifte: Giftstufe +4, Dauer +1 Intervall"
+    },
+    {
+      "row": 28,
+      "name": "Mengbilar",
+      "property": "Waffengifte: Giftstufe +4, Dauer +1 Intervall"
+    },
+    {
+      "row": 32,
+      "name": "Hakendolch",
+      "property": "Binden(-1)"
+    },
+    {
+      "row": 48,
+      "name": "Palmviper",
+      "property": "Umklammern(-4)"
+    },
+    {
+      "row": 75,
+      "name": "Fledermaus",
+      "property": "Umklammern(−2, 12)"
+    },
+    {
+      "row": 76,
+      "name": "Lasso",
+      "property": "Umklammern(−2, 12)"
+    },
+    {
+      "row": 77,
+      "name": "Schweres Wurfnetz",
+      "property": "Umklammern −8, 16"
+    },
+    {
+      "row": 78,
+      "name": "Wurfnetz",
+      "property": "Umklammern −4, 16"
+    },
+    {
+      "row": 81,
+      "name": "Kettenkugel",
+      "property": "Niederwerfen"
+    },
+    {
+      "row": 82,
+      "name": "Peitsche",
+      "property": "Umklammern −4, 12"
+    },
+    {
+      "row": 89,
+      "name": "Palmviper (Kurze Wurfwaffen)",
+      "property": "Umklammern −4"
+    },
+    {
+      "row": 94,
+      "name": "Drachenpistole",
+      "property": "Ausweiden"
+    },
+    {
+      "row": 96,
+      "name": "Doppelläufer",
+      "property": "Ladezeit für Magazinwechsel/Magazin(2), Leicht(2) für 2 Schuss aus Magazin"
+    },
+    {
+      "row": 99,
+      "name": "Musketon",
+      "property": "Gezielter Schuss"
+    },
+    {
+      "row": 100,
+      "name": "Musketonflinte",
+      "property": "Kegelförmiger Flächenangriff"
+    },
+    {
+      "row": 101,
+      "name": "Jagdrohr",
+      "property": "Scharfschuss (-4)"
+    },
+    {
+      "row": 102,
+      "name": "Kriegslanze",
+      "property": "Niederwerfen"
+    },
+    {
+      "row": 115,
+      "name": "Efferdbart",
+      "property": "Niederwerfen"
+    },
+    {
+      "row": 115,
+      "name": "Efferdbart",
+      "property": "Geweiht"
+    },
+    {
+      "row": 115,
+      "name": "Efferdbart",
+      "property": "Fernkampfoption: Efferdbart (Wurfwaffe)"
+    },
+    {
+      "row": 120,
+      "name": "Pike",
+      "property": "Umklammern(4)"
+    },
+    {
+      "row": 130,
+      "name": "Reitpferd",
+      "property": "Niederwerfen"
+    },
+    {
+      "row": 131,
+      "name": "Reittier",
+      "property": "Niederwerfen"
+    },
+    {
+      "row": 132,
+      "name": "Jagdhund",
+      "property": "Umklammern()"
+    },
+    {
+      "row": 135,
+      "name": "Kriegshund",
+      "property": "kein Malus als Nebenwaffe"
+    },
+    {
+      "row": 138,
+      "name": "Wachhund",
+      "property": "Schmerzend(1)"
+    },
+    {
+      "row": 143,
+      "name": "Efferdbart (Wurfwaffe)",
+      "property": "Niederwerfen"
+    },
+    {
+      "row": 143,
+      "name": "Efferdbart (Wurfwaffe)",
+      "property": "Geweiht"
     }
   ]
 }
