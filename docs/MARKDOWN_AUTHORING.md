@@ -209,6 +209,8 @@ Das PDF liegt danach unter build/Nenneke.pdf, der providerneutrale Such-Export u
 
 Jede Datei unter vault/book/chapters/ markiert ein Hauptkapitel. Der PDF-Build beginnt dessen erste eingebundene Regelnotiz automatisch auf einer neuen Seite; die Kapiteldatei selbst benötigt deshalb keine Überschrift.
 
+Die generierten Waffentabellen werden über `vault/book/anhang-waffentabellen.md` einmalig als PDF-Anhang nach den regulären Kapiteln eingebunden. Die Waffenregeln und Waffeneigenschaften bleiben im Kampfkapitel. Der Sheet-Sync pflegt weiterhin die bestehende Datei `Waffen_nach_Talent.md`.
+
 ## Designprinzipien im PDF
 
 In Kapitelnotizen begrenzen `<!-- pdf-design:start -->` und `<!-- pdf-design:end -->` den Abschnitt mit den Designprinzipien. Ergänze weitere Designgedanken innerhalb dieser beiden Kommentare; Regeltext danach gehört außerhalb. In Obsidian bleiben die Kommentare unsichtbar und die vorhandenen Überschriften erhalten. Im PDF sammelt der Build die Abschnitte nach Kapiteln geordnet in einem Anhang. Die allgemeine Einleitung zum Regeldesign bleibt am Anfang. Pro Datei ist höchstens ein solcher Bereich erlaubt; unvollständige Markierungen brechen den PDF-Build ab.

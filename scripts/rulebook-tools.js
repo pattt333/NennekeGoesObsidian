@@ -600,6 +600,12 @@ function selfTest() {
   });
   write("rules/crlf.md", "---\r\nid: rule.crlf\r\ntitle: \"CRLF\"\r\ntype: rule\r\ntags:\r\n  - test\r\n---\r\n\r\n# CRLF\r\n");
   assert.strictEqual(validateMetadata(vault), 2);
+  const actualBook = resolveConfiguredBook().files.map(file => path.relative(VAULT, file).split(path.sep).join('/'));
+  const weaponTables = 'rules/06_kampf/waffen/Waffen_nach_Talent.md';
+  assert.equal(actualBook.filter(file => file === weaponTables).length, 1);
+  assert.ok(actualBook.indexOf('rules/06_kampf/waffen/Waffen.md') < actualBook.indexOf('book/anhang-waffentabellen.md'));
+  assert.ok(actualBook.indexOf('book/anhang-waffentabellen.md') < actualBook.indexOf(weaponTables));
+  assert.ok(actualBook.indexOf('book/auswahl-magie/index.md') < actualBook.indexOf('book/anhang-waffentabellen.md'));
   const segmentFilter = spawnSync("pandoc", ["--from=markdown+raw_html", "--to=typst", "--lua-filter", HEALTH_SEGMENT_FILTER], {
     input: "| Segment | <span class=\"health-segment--critical\">1.</span> | <span class=\"health-segment--safe\">7.+8.</span> |\n| --- | --- | --- |\n| **50 LeP** | 1-7 | 43-50 |\n",
     encoding: "utf8",
@@ -609,7 +615,7 @@ function selfTest() {
   assert.match(segmentFilter.stdout, /fill: rgb\("#f89883"\)/);
   assert.match(segmentFilter.stdout, /fill: rgb\("#80fa99"\)/);
   const weaponFilter = spawnSync("pandoc", ["--from=markdown+raw_html", "--to=typst", "--standalone", "--metadata-file", PDF_LAYOUT_METADATA, "--lua-filter", PDF_TYPOGRAPHY_FILTER, "--lua-filter", WEAPON_TABLE_FILTER], {
-    input: "| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |\n| --- | --- | --- | --- | --- | --- | --- |\n| **Probe** | 12 | 1W6 | 0 | 0/0 | 8 | [A](a),[B](b) |\n",
+    input: "[Tabellen](Waffen_nach_Talent.md)\n\n| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |\n| --- | --- | --- | --- | --- | --- | --- |\n| **Probe** | 12 | 1W6 | 0 | 0/0 | 8 | [A](a),[B](b) |\n",
     encoding: "utf8",
   });
   if (weaponFilter.error) throw new Error(`Could not run weapon table filter test: ${weaponFilter.error.message}`);
@@ -619,6 +625,7 @@ function selfTest() {
   assert.match(weaponFilter.stdout, /paper: "a4"/);
   assert.match(weaponFilter.stdout, /x: 1\.25in/);
   assert.match(weaponFilter.stdout, /\[A\],\s+#link\("b"\)\[B\]/);
+  assert.match(weaponFilter.stdout, /#link\(<waffen-nach-talent>\)\[Tabellen\]/);
   assert.strictEqual(normalizeTableStarts("Text\n| A | B |\n| --- | --- |\n| 1 | 2 |"), "Text\n\n| A | B |\n| --- | --- |\n| 1 | 2 |");
   const htmlTable = '<table>\n<thead><tr><th colspan="2">Position</th><th>Kämpfer</th></tr></thead>\n<tbody><tr><td rowspan="2">Hoch</td><td><strong>Mut</strong><br>Vier</td><td><a href="#probe">Probe</a></td></tr>\n<tr><td><a href="https://example.com">Extern</a></td><td><a href="ziel.md#abschnitt">Datei</a></td></tr></tbody>\n</table>';
   const preparedHtml = prepareHtmlTables(`Vorher\n\n${htmlTable}\n\nNachher`);

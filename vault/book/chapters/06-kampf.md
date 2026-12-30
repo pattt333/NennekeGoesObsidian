@@ -18,5 +18,3 @@
 ![[../../rules/06_kampf/kampfmanover/Fernkampf_Spezialmanover.md]]
 <!-- pdf-pagebreak -->
 ![[../../rules/06_kampf/waffen/Waffen.md]]
-<!-- pdf-pagebreak -->
-![[../../rules/06_kampf/waffen/Waffen_nach_Talent.md]]
