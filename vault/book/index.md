@@ -9,3 +9,4 @@
 ![[chapters/08-rast]]
 ![[chapters/09-uebernatuerliche-faehigkeiten]]
 ![[auswahl-magie/index]]
+![[anhang-waffentabellen]]
