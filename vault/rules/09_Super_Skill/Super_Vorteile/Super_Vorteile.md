@@ -23,7 +23,7 @@ Durch die Vorteile Zauberer/Geweihter erhält ein Charakter Zugang zu den folgen
 
 <a id="gemeinsame-uebernatuerliche-vorteile"></a>
 
-Die folgenden Vorteile können mit dem Vorteil Zauberer und Geweihter gekauft werden. Sie stellen Überschneidungen zwischen den beiden Repräsentationen von Energie dar.
+Die folgenden Vorteile können mit dem Vorteil [Zauberer](../../07_vorteile/allgemeine_vorteile/AV_Zauberer.md#subsec-av-zauberer) und [Geweihter](../../07_vorteile/allgemeine_vorteile/AV_Geweihter.md#subsec-av-geweihter) gekauft werden. Sie stellen Überschneidungen zwischen den beiden Repräsentationen von Energie dar.
 <!-- pdf-exclude:start -->
 
 - [SV FF](gemiensame_vorteile/SV_FF.md)
@@ -36,7 +36,7 @@ Die folgenden Vorteile können mit dem Vorteil Zauberer und Geweihter gekauft we
 
 <a id="zauberer-vorteile"></a>
 
-Die folgenden Vorteile können nur mit dem Vorteil Zauberer gekauft werden. Sie stellen Besonderheiten dieser Energierepräsentation dar.
+Die folgenden Vorteile können nur mit dem Vorteil [Zauberer](../../07_vorteile/allgemeine_vorteile/AV_Zauberer.md#subsec-av-zauberer) gekauft werden. Sie stellen Besonderheiten dieser Energierepräsentation dar.
 <!-- pdf-exclude:start -->
 
 - [ZV CH](zauberer_vorteile/ZV_CH.md)
@@ -53,7 +53,7 @@ Die folgenden Vorteile können nur mit dem Vorteil Zauberer gekauft werden. Sie 
 
 <a id="geweihter-vorteile"></a>
 
-Die folgenden Vorteile können nur mit dem Vorteil Geweihter gekauft werden. Sie stellen Eigenheiten dieser Energierepräsentation dar.
+Die folgenden Vorteile können nur mit dem Vorteil [Geweihter](../../07_vorteile/allgemeine_vorteile/AV_Geweihter.md#subsec-av-geweihter) gekauft werden. Sie stellen Eigenheiten dieser Energierepräsentation dar.
 <!-- pdf-exclude:start -->
 
 - [GV CH](geweihten_vorteile/GV_CH.md)

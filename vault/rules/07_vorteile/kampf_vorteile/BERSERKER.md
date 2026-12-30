@@ -7,6 +7,8 @@ tags:
 ---
 <!-- Source: Chapters/07_vorteile/kampf_vorteile/BERSERKER.tex -->
 
+<a id="subsec-berserker"></a>
+
 ### Berserker
 
 | **Voraussetzung** | **Vorteil** |

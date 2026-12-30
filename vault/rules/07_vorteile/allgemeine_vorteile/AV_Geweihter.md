@@ -19,7 +19,7 @@ Jeder Geweihte kann bis zu 3 Miraklenfertigkeiten wählen aus den verfügbaren p
 
 Um den vollen Nutzen aus dem Vorteil zu ziehen muss sich der Charakter auch für einen Übernatürlichen Stil entscheiden. Mehr dazu im Kapitel [Übernatürliche Vorteile](../../09_Super_Skill/Super_Vorteile/Uebernatuerliche_Stile.md#uebernatuerliche-stile).
 
-**Voraussetzungen:** nicht Vorteil Zauberer I
+**Voraussetzungen:** nicht Vorteil [Zauberer I](AV_Zauberer.md#subsec-av-zauberer)
 
 **EP-Wert:** 40 Erfahrungspunkte pro Stufe
 

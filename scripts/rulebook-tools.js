@@ -7,7 +7,7 @@ const fs = require("fs");
 const os = require("os");
 const path = require("path");
 const { spawnSync } = require("child_process");
-const { resolveRuleTooltips, tooltipKey } = require("./pdf-rule-tooltip-resolver");
+const { resolveRuleTooltips, tooltipKey, indexMultiAdvantageSections, insertMultiAdvantageAnchor } = require("./pdf-rule-tooltip-resolver");
 const { indexAdvantageRows, resolveAdvantageTooltip, insertAdvantageAnchor } = require("./pdf-rule-tooltip-advantages");
 const { ruleTooltipUri, ruleTooltipTargetUri } = require("./pdf-rule-tooltip-writer");
 
@@ -485,7 +485,7 @@ function extractPdfDesignSection(content) {
   return { content: content.slice(0, first) + content.slice(last + end.length), design };
 }
 
-function prepareTooltipContent(content, source, rules, uniqueAnchors, diagnostics, vault = VAULT, advantageFiles = []) {
+function prepareTooltipContent(content, source, rules, uniqueAnchors, diagnostics, vault = VAULT, advantageFiles = [], multiSections = []) {
   let fence = null;
   return content.split(/\r?\n/).map(line => {
     const marker = /^\s{0,3}(`{3,}|~{3,})/.exec(line);
@@ -511,8 +511,31 @@ function prepareTooltipContent(content, source, rules, uniqueAnchors, diagnostic
       return candidates.size === 1 ? [...candidates][0] : undefined;
     }
     function destination(target, label, wiki = false) {
+      function multiDestination(file, fragment) {
+        if (!file || !label) return null;
+        const normalized = file.replace(/\\/g, '/');
+        const labels = new Set([label, label.replace(/^(?:Vorteil|Kampfvorteil) /, '')]);
+        const matches = multiSections.filter(section => section.path === normalized && labels.has(section.label));
+        if (matches.length !== 1) return null;
+        const section = matches[0];
+        if (fragment) {
+          const rel = path.relative(vault, file).replace(/\\/g, '/');
+          const sourceFile = advantageFiles.find(item => item.path === rel);
+          if (!sourceFile) return null;
+          const lines = sourceFile.content.split(/\r?\n/);
+          const anchors = [];
+          for (let i = 0; i < section.line; i++) {
+            const m = /^\s*<a\s+id=["']([^"']+)["']\s*><\/a>\s*$/.exec(lines[i]);
+            if (m) anchors.push(m[1]);
+          }
+          if (anchors.filter(id => id === fragment).length !== 1 || anchors.at(-1) !== fragment) return null;
+        }
+        return uniqueAnchors.has(section.anchor) ? ruleTooltipUri(section.anchor) : null;
+      }
       if (!target.includes('#') && !/^[a-z][a-z0-9+.-]*:/i.test(target)) {
         const file = findFile(target, wiki);
+        const multi = multiDestination(file, '');
+        if (multi) return multi;
         if (file && /[\\/]07_vorteile[\\/]allgemeine_vorteile[\\/]AV_[^\\/]+\.md$/i.test(file)) {
           const prefix = file.replace(/\\/g, '/') + '#';
           const entries = [...rules.keys()].filter(key => key.startsWith(prefix));
@@ -522,6 +545,10 @@ function prepareTooltipContent(content, source, rules, uniqueAnchors, diagnostic
           }
           diagnostics.push({ source: path.relative(vault, source).replace(/\\/g, '/'), target });
         }
+        if (file && label) {
+          const row = resolveAdvantageTooltip(advantageFiles, { path: path.relative(vault, file).replace(/\\/g, '/'), anchor: '', label });
+          if (row && uniqueAnchors.has(row.anchor)) return ruleTooltipUri(row.anchor);
+        }
         return null;
       }
       const match = /^([^#]*)(?:#(.+))$/.exec(target);
@@ -529,8 +556,10 @@ function prepareTooltipContent(content, source, rules, uniqueAnchors, diagnostic
       const [, filePart, anchor] = match;
       if (/^[a-z][a-z0-9+.-]*:/i.test(filePart)) return null;
       const file = filePart ? findFile(filePart, wiki) : source;
+      const multi = multiDestination(file, anchor);
+      if (multi) return multi;
       if (file && rules.has(tooltipKey(file, anchor)) && uniqueAnchors.has(anchor)) return ruleTooltipUri(anchor);
-      if (file && label && /^(?:kv-|pv-)/.test(anchor)) {
+      if (file && label) {
         const row = resolveAdvantageTooltip(advantageFiles, { path: path.relative(vault, file).replace(/\\/g, '/'), anchor, label });
         if (row && uniqueAnchors.has(row.anchor)) return ruleTooltipUri(row.anchor);
       }
@@ -551,9 +580,9 @@ function prepareTooltipContent(content, source, rules, uniqueAnchors, diagnostic
       const resolved = destination(file, alias, true);
       return resolved ? `[${alias || file.split('/').pop()}](${resolved})` : original;
     });
-    line = line.replace(/(<a\s+[^>]*href=["'])([^"']+)(["'])/gi, (original, before, target, after) => {
-      const resolved = destination(target);
-      return resolved ? before + resolved + after : original;
+    line = line.replace(/(<a\s+[^>]*href=["'])([^"']+)(["'][^>]*>)([^<]*)(<\/a>)/gi, (original, before, target, after, label, close) => {
+      const resolved = destination(target, label);
+      return resolved ? before + resolved + after + label + close : original;
     });
     return line.replace(/\[\]\{#([\w-]+)\}/g, (original, anchor) => uniqueAnchors.has(anchor)
       ? original + '`#box(width: 0pt)[#link("' + ruleTooltipTargetUri(anchor) + '")[#text(fill: rgb("00000000"))[.]]]`{=typst}' : original);
@@ -565,6 +594,7 @@ async function buildPdf(root = ROOT) {
   const events = resolveBookTree(path.resolve(root, config.entrypoint), VAULT, { pageBreakEvents: true });
   const tooltipFiles = events.filter(file => typeof file === 'string').map(file => ({ path: file, content: fs.readFileSync(file, 'utf8') }));
   const rules = resolveRuleTooltips(tooltipFiles);
+  const multiSections = indexMultiAdvantageSections(tooltipFiles);
   const advantageFiles = tooltipFiles.map(file => ({ path: path.relative(VAULT, file.path).replace(/\\/g, '/'), content: file.content }));
   const advantageRows = indexAdvantageRows(advantageFiles);
   const uniqueAnchors = new Map();
@@ -574,6 +604,7 @@ async function buildPdf(root = ROOT) {
   }
   for (const [anchor, text] of uniqueAnchors) if (!text) uniqueAnchors.delete(anchor);
   for (const row of advantageRows) uniqueAnchors.set(row.anchor, row.text);
+  for (const section of multiSections) uniqueAnchors.set(section.anchor, section.text);
   const diagnostics = [];
   if (!config.output) throw new Error("book.yaml is missing output.file.");
   const buildDirectory = path.join(root, "build");
@@ -594,9 +625,10 @@ async function buildPdf(root = ROOT) {
     let rawContent = fs.readFileSync(file, "utf8");
     const relativePath = path.relative(VAULT, file).replace(/\\/g, '/');
     for (const row of advantageRows) if (row.path === relativePath) rawContent = insertAdvantageAnchor(rawContent, row);
+    for (const section of multiSections.filter(item => item.path === file.replace(/\\/g, '/')).sort((a, b) => b.line - a.line)) rawContent = insertMultiAdvantageAnchor(rawContent, section);
     const extracted = extractPdfDesignSection(removeVaultOnlyBlocks(splitFrontmatter(rawContent).body));
     if (extracted.design) designSections.push(extracted.design);
-    const tooltipContent = prepareTooltipContent(extracted.content, file, rules, uniqueAnchors, diagnostics, VAULT, advantageFiles);
+    const tooltipContent = prepareTooltipContent(extracted.content, file, rules, uniqueAnchors, diagnostics, VAULT, advantageFiles, multiSections);
     const content = preserveIntentionalPdfSpacing(normalizeTableStarts(renderPdfPageBreaks(prepareHtmlTables(tooltipContent)))
       .replace(EMBED_RE, "")
       .replace(/<!--[\s\S]*?-->/g, "")
@@ -835,8 +867,20 @@ function selfTest() {
   const rowAnchors = new Map(rows.map(row => [row.anchor, row.text]));
   const linkedAdvantage = prepareTooltipContent('[Gabe](KV_Test.md#kv-test)', advantageSource, new Map(), rowAnchors, [], vault, advantageFiles);
   assert.ok(linkedAdvantage.includes(ruleTooltipUri(rows[0].anchor)));
+  assert.ok(prepareTooltipContent('[Vorteil Gabe](KV_Test.md#kv-test)', advantageSource, new Map(), rowAnchors, [], vault, advantageFiles).includes(ruleTooltipUri(rows[0].anchor)));
+  assert.ok(prepareTooltipContent('[Gabe](KV_Test.md)', advantageSource, new Map(), rowAnchors, [], vault, advantageFiles).includes(ruleTooltipUri(rows[0].anchor)));
+  assert.ok(prepareTooltipContent('<a href="KV_Test.md#kv-test">Gabe</a>', advantageSource, new Map(), rowAnchors, [], vault, advantageFiles).includes(ruleTooltipUri(rows[0].anchor)));
+  assert.ok(!prepareTooltipContent('[Vorteile](KV_Test.md#kv-test)', advantageSource, new Map(), rowAnchors, [], vault, advantageFiles).includes('rule-tooltip.invalid'));
   const anchoredAdvantage = prepareTooltipContent(insertAdvantageAnchor(fs.readFileSync(advantageFile, 'utf8'), rows[0]), advantageFile, new Map(), rowAnchors, [], vault, advantageFiles);
   assert.ok(anchoredAdvantage.includes(ruleTooltipTargetUri(rows[0].anchor)));
+  const multiText = '<a id="subsec-av-gruppe"></a>\n\n### Resistenz\n\n**Regel:** Schutz.\n\n### Immunität\n\n**Regel:** Mehr Schutz.\n';
+  const multiFile = write('rules/07_vorteile/allgemeine_vorteile/AV_Test.md', multiText);
+  const multiFiles = [{path: 'rules/07_vorteile/allgemeine_vorteile/AV_Test.md', content: multiText}];
+  const sections = indexMultiAdvantageSections([{path: multiFile, content: multiText}]);
+  const sectionAnchors = new Map(sections.map(section => [section.anchor, section.text]));
+  const multiLink = prepareTooltipContent('[Resistenz](AV_Test.md#subsec-av-gruppe)', multiFile, new Map(), sectionAnchors, [], vault, multiFiles, sections);
+  assert.ok(multiLink.includes(ruleTooltipUri(sections.find(section => section.label === 'Resistenz').anchor)));
+  assert.ok(!prepareTooltipContent('[Gruppe](AV_Test.md#subsec-av-gruppe)', multiFile, new Map(), sectionAnchors, [], vault, multiFiles, sections).includes('rule-tooltip.invalid'));
   fs.rmSync(temporary, { recursive: true, force: true });
 }
 

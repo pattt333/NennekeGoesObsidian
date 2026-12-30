@@ -209,6 +209,8 @@ Das PDF liegt danach unter build/Nenneke.pdf, der providerneutrale Such-Export u
 
 Eindeutig zugeordnete Einzelregeln erhalten im PDF einen Tooltip mit ihrem Markdown-Regeltext. Das betrifft insbesondere Waffeneigenschaften, einzelne Manöver und eindeutig identifizierbare Vorteile. Für automatisch aus dem Sheet erzeugte Waffentabellen entstehen passende Links bereits im Prüf-Pull-Request; unbekannte Eigenschaften stehen unverändert in der Tabelle und im PR-Kommentar. Änderungen am Regeltext werden beim nächsten PDF-Build übernommen. `build/tooltip-report.json` nennt nicht eindeutig aufgelöste Regelverweise; der GitHub-PDF-Build stellt diesen Bericht als Artefakt bereit. Große Kapitel und nicht eindeutig zuordenbare Gruppen erhalten keinen Tooltip.
 
+Auch für eine einzelne Vorteilszeile kann der Tooltip Voraussetzungen und Regeltext anzeigen, wenn der Linktext die Zeile im Zielabschnitt eindeutig bezeichnet. Das gilt ebenfalls für Kampfstile und übernatürliche Vorteile. In Notizen mit mehreren allgemeinen Vorteilen wird bei eindeutigem Namen nur der jeweilige Abschnitt angezeigt. Allgemeine Gruppenverweise bleiben als solche erhalten.
+
 Die Anzeige und die Sprungfunktion des Prototyps wurden in Foxit bestätigt. Andere PDF-Programme, insbesondere Browser- und Mobilansichten ohne Mauszeiger, können Tooltips anders oder gar nicht anzeigen; diese wurden nicht geprüft. Der anklickbare Verweis ist der Zugang zum Regeltext, wenn kein Tooltip angezeigt wird.
 
 Jede Datei unter vault/book/chapters/ markiert ein Hauptkapitel. Der PDF-Build beginnt dessen erste eingebundene Regelnotiz automatisch auf einer neuen Seite; die Kapiteldatei selbst benötigt deshalb keine Überschrift.

@@ -16,7 +16,7 @@ Mit dem [Vorteil Anführer](../07_vorteile/kampf_vorteile/KV_CH.md#subsec-ch-vor
 
 Jeder Kämpfer kann nur von einem Anführer-Effekt gleichzeitig profitieren. Der Effekt endet bei Kampfunfähigkeit des Anführers oder wenn dieser neue Befehle ruft.
 
-Mit dem Vorteil Anführer schaltest du mehrere Arten von Kommandos frei.
+Mit dem Vorteil [Anführer](../07_vorteile/kampf_vorteile/KV_CH.md#subsec-ch-vorteile) schaltest du mehrere Arten von Kommandos frei.
 
 | **Kommando-Art** | **Wirkung** |
 | --- | --- |

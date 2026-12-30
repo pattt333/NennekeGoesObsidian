@@ -7,6 +7,8 @@ tags:
 ---
 <!-- Source: Chapters/07_vorteile/kampf_vorteile/KOMMANDANT.tex -->
 
+<a id="subsec-kommandant"></a>
+
 ### Kommandant
 
 | **Voraussetzung** | **Vorteil** |

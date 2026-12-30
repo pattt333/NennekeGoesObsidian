@@ -2,7 +2,16 @@
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { resolveRuleTooltips, tooltipKey } = require('./pdf-rule-tooltip-resolver');
+const { resolveRuleTooltips, tooltipKey, indexMultiAdvantageSections, insertMultiAdvantageAnchor } =
+  require('./pdf-rule-tooltip-resolver');
+
+test('maneuver subsec anchors resolve individual rules but not chapter headings', () => {
+  const file = 'vault/rules/06_kampf/kampfmanover/Test.md';
+  const content = '<a id="subsec-gruppe"></a>\n\n### Gruppe\n\n<a id="subsec-inspirierender-angriff"></a>\n\n#### Inspirierender Angriff\n\n**Wirkung:** Text.\n';
+  const rules = resolveRuleTooltips([{path:file,content}]);
+  assert.ok(rules.has(tooltipKey(file, 'subsec-inspirierender-angriff')));
+  assert.ok(!rules.has(tooltipKey(file, 'subsec-gruppe')));
+});
 
 test('preserves all paragraphs and labels, Unicode and readable links', () => {
   const path = 'vault\\rules\\06_kampf\\kampfmanover\\Basismanover.md';
@@ -93,4 +102,34 @@ test('excludes multi-rule advantages, group tables and misplaced anchors', () =>
     { path: 'vault/rules/07_vorteile/AV_Falsch.md', content: '<a id="subsec-av-falsch"></a>\n### Falsch\n**Regel:** A' }
   ]);
   assert.equal(rules.size, 0);
+});
+
+test('indexes independent AV sections without navigation or neighboring rules', () => {
+  const path = 'vault/rules/07_vorteile/allgemeine_vorteile/AV_ResGifte.md';
+  const content = [
+    '<a id="subsec-av-resistenz-immunitat-gifte"></a>', '', '### Resistenz Gifte', '',
+    '**Regel:** Erste Wirkung.', '', 'Weiterer Absatz.', '', '**EP-Wert:** 40', '',
+    '### Immunität Gifte', '', '**Regel:** Zweite Wirkung.', '',
+    '#### Details', 'Zusatz.', '', '**Voraussetzungen:** Resistenz Gifte', '',
+    '---', '', '**Regelbuchnavigation:** [Weiter](next.md)'
+  ].join('\r\n');
+  const sections = indexMultiAdvantageSections([{ path, content }]);
+  assert.equal(sections.length, 2);
+  assert.equal(sections[0].label, 'Resistenz Gifte');
+  assert.match(sections[0].text, /Weiterer Absatz\.[\s\S]*EP-Wert: 40/u);
+  assert.doesNotMatch(sections[0].text, /Immunität/u);
+  assert.match(sections[1].text, /Details[\s\S]*Zusatz\./u);
+  assert.doesNotMatch(sections[1].text, /Regelbuchnavigation|Weiter|---/u);
+  const updated = insertMultiAdvantageAnchor(content, sections[1]);
+  assert.ok(updated.includes('[]{#' + sections[1].anchor + '}\r\n\r\n### Immunität Gifte'));
+  assert.throws(() => insertMultiAdvantageAnchor(content.replace('### Immunität Gifte', '### Anders'), sections[1]));
+  assert.equal(indexMultiAdvantageSections([{ path: path.replace('vault/', ''), content }])[1].anchor,
+    sections[1].anchor);
+});
+
+test('rejects duplicate headings, unmarked sections and unrelated files', () => {
+  const path = 'rules/07_vorteile/allgemeine_vorteile/AV_Test.md';
+  const content = '### A\n**Regel:** A\n### A\n**Regel:** B\n### Gruppe\nKein Regeltext';
+  assert.deepEqual(indexMultiAdvantageSections([{ path, content }]), []);
+  assert.deepEqual(indexMultiAdvantageSections([{ path: 'other.md', content }]), []);
 });

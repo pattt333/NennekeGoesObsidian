@@ -7,6 +7,8 @@ tags:
 ---
 <!-- Source: Chapters/07_vorteile/kampf_vorteile/KV_KK.tex -->
 
+<a id="subsec-kk-vorteile"></a>
+
 ### KK-Vorteile
 
 | **Voraussetzung** | **KK** |

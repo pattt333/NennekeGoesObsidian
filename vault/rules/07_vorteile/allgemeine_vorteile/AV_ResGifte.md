@@ -21,7 +21,7 @@ tags:
 
 **Regel:** Du kannst Gifte in einer einfachen Aktion abwenden, du kannst diese Aktion also mit anderen einfachen Aktionen frei kombinieren. Proben um Gifte abzuwehren können nicht Patzen.
 
-**Voraussetzungen:** Resistenz Gifte
+**Voraussetzungen:** [Resistenz Gifte](#subsec-av-resistenz-immunitat-gifte)
 
 **EP-Wert:** 40 Erfahrungspunkte
 

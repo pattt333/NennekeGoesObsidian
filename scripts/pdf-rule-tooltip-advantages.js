@@ -48,7 +48,9 @@ function indexAdvantageRows(files) {
   const records = [];
   for (const { path, content } of files) {
     const normalized = normalizePath(path);
-    if (!/(?:^|\/)07_vorteile\/(?:kampf_vorteile|profane_vorteile|kampstile)\/[^/]+\.md$/iu.test(normalized)) continue;
+    const standard = /(?:^|\/)07_vorteile\/(?:kampf_vorteile|profane_vorteile|kampstile)\/[^/]+\.md$/iu.test(normalized);
+    const supernatural = /(?:^|\/)09_Super_Skill\/Super_Vorteile\/(?:gemiensame_vorteile|gemeinsame_vorteile|geweihten_vorteile|super_stile|zauberer_vorteile)\/[^/]+\.md$/iu.test(normalized);
+    if (!standard && !supernatural) continue;
     const lines = content.split(/\r?\n/u);
     let fence = null;
     for (let i = 0; i < lines.length; i++) {
@@ -62,7 +64,8 @@ function indexAdvantageRows(files) {
       const header = splitRow(lines[i]);
       const separator = splitRow(lines[i + 1] ?? '');
       if (!header || !separator || !separator.every(c => /^:?-{3,}:?$/u.test(c)) ||
-          header[0] !== '**Voraussetzung**' || !(header[1].startsWith('**') && header[1].endsWith('**'))) continue;
+          header[0] !== '**Voraussetzung**' ||
+          !(header[1].startsWith('**') && header[1].endsWith('**') || supernatural && header[1] === '')) continue;
       const rows = [];
       let j = i + 2;
       for (; j < lines.length && /^\s*\|/u.test(lines[j]); j++) {
@@ -141,14 +144,17 @@ function anchorSection(content, id) {
 // The visible label selects a row only inside the referenced group section.
 function resolveAdvantageTooltip(files, reference) {
   if (!reference || typeof reference.path !== 'string' || typeof reference.label !== 'string' ||
-      typeof reference.anchor !== 'string' || !reference.anchor) return null;
+      typeof reference.anchor !== 'string') return null;
   const targets = files.filter(file => normalizePath(file.path) === normalizePath(reference.path));
   if (targets.length !== 1) return null;
-  const section = anchorSection(targets[0].content, reference.anchor);
-  if (!section) return null;
+  const section = reference.anchor ? anchorSection(targets[0].content, reference.anchor) : null;
+  if (reference.anchor && !section) return null;
+  const labels = new Set([reference.label]);
+  const withoutPrefix = /^(?:Vorteil|Kampfvorteil) (.+)$/u.exec(reference.label);
+  if (withoutPrefix) labels.add(withoutPrefix[1]);
   const matches = indexAdvantageRows(files).filter(row =>
-    row.path === normalizePath(reference.path) && row.label === reference.label &&
-    row.line > section.start && row.line < section.end);
+    row.path === normalizePath(reference.path) && labels.has(row.label) &&
+    (!section || (row.line > section.start && row.line < section.end)));
   return matches.length === 1 ? matches[0] : null;
 }
 

@@ -21,7 +21,7 @@ tags:
 
 **Regel:** Du kannst Krankheiten in einer einfachen Aktion abwenden, du kannst diese Aktion also mit anderen einfachen Aktionen frei kombinieren. Proben um Krankheiten abzuwehren können nicht patzen.
 
-**Voraussetzungen:** Resistenz Krankheiten
+**Voraussetzungen:** [Resistenz Krankheiten](#subsec-av-resistenz-immunitat-krankheiten)
 
 **EP-Wert:** 40 Erfahrungspunkte
 

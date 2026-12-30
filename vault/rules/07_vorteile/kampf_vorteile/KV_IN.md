@@ -7,6 +7,8 @@ tags:
 ---
 <!-- Source: Chapters/07_vorteile/kampf_vorteile/KV_IN.tex -->
 
+<a id="subsec-in-vorteile"></a>
+
 ### IN-Vorteile
 
 | **Voraussetzung** | **IN** |

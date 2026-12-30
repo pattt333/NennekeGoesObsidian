@@ -7081,7 +7081,7 @@ Der Dolch kehrt fliegend mit einer Geschwindigkeit von 10 Meilen pro Stunde zu d
 
 ### Blut des Dolches (passiv)
 
-Du kannst wie mit dem Vorteil Verbotene Pforten Lebenskraft für deine Zauber nutzen (S. 73). Verfügst du bereits über Verbotene Pforten, stellt jede selbst zugefügt Wunde WS+8 AsP zur Verfügung. Überschüssige AsP verfallen.
+Du kannst wie mit dem Vorteil [Verbotene Pforten](../09_Super_Skill/Super_Vorteile/gemiensame_vorteile/SV_KO.md#zv-ko) Lebenskraft für deine Zauber nutzen (S. 73). Verfügst du bereits über Verbotene Pforten, stellt jede selbst zugefügt Wunde WS+8 AsP zur Verfügung. Überschüssige AsP verfallen.
 
 **AsP-Kosten:**
 
@@ -8671,7 +8671,7 @@ Dein Geist fährt in den frischen Leichnam eines Lebewesens ein, der sich als vo
 
 ### Blick in Liskas Augen
 
-Du erhältst den Vorteil Prophezeien (S. 30) und erleidest keine Erschöpfung durch den Einsatz dieser Gabe. Besitzt du die Gabe bereits, sind entsprechende Proben um +4 erleichtert. Notwendige Proben kannst du auf Geister rufen statt auf Willenskraft ablegen.
+Du erhältst den Vorteil [Prophezeien](../07_vorteile/allgemeine_vorteile/AV_Prophezeihen.md#subsec-av-prophezeien) (S. 30) und erleidest keine Erschöpfung durch den Einsatz dieser Gabe. Besitzt du die Gabe bereits, sind entsprechende Proben um +4 erleichtert. Notwendige Proben kannst du auf Geister rufen statt auf Willenskraft ablegen.
 
 **Probenschwierigkeit:**12
 
@@ -11705,7 +11705,7 @@ Das Ziel entbrennt in heißer Leidenschaft zu dir. Auf einer Skala von abstoßen
 
 ### Tanz der Unantastbarkeit
 
-Der Tanz verbessert deinen Gleichgewichtssinn und deine Körperbeherrschung. Du erhältst den Vorteil Körperbeherrschung (S. 58). Besitzt du den Vorteil bereits, erleidest du bei den ersten vier Einsätzen des Vorteils keine Erschöpfung.
+Der Tanz verbessert deinen Gleichgewichtssinn und deine Körperbeherrschung. Du erhältst den Vorteil [Körperbeherrschung](../07_vorteile/profane_vorteile/PV_GE.md#pv-ge) (S. 58). Besitzt du den Vorteil bereits, erleidest du bei den ersten vier Einsätzen des Vorteils keine Erschöpfung.
 
 **Probenschwierigkeit:**12
 

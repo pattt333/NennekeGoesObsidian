@@ -29,7 +29,7 @@ tags:
 
 **Erschwernisse:** FK-4
 
-**Voraussetzungen:** Kampfvorteil Festnageln
+**Voraussetzungen:** Kampfvorteil [Festnageln](../../07_vorteile/kampf_vorteile/SCHUETZE.md#subsec-schuetze)
 
 <a id="subsubsec-scharfschuss"></a>
 
@@ -49,7 +49,7 @@ tags:
 
 **Erschwernisse:** FK-4
 
-**Voraussetzungen:** Kampfvorteil Schnellziehen, 2KR Cooldown
+**Voraussetzungen:** Kampfvorteil [Schnellziehen](../../07_vorteile/kampf_vorteile/KV_FF.md#subsec-ff-vorteile), 2KR Cooldown
 
 <a id="subsubsec-meisterschuss"></a>
 
@@ -60,7 +60,7 @@ eingesetzt werden
 
 **Erschwernisse:** FK-8
 
-**Voraussetzungen:** Kampfvorteil Meisterschuss, 5KR Cooldown
+**Voraussetzungen:** Kampfvorteil [Meisterschuss](../../07_vorteile/kampf_vorteile/KV_FF.md#subsec-ff-vorteile), 5KR Cooldown
 
 ---
 
