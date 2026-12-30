@@ -35,7 +35,7 @@ Wenn nicht angegeben sind alle Spezialmanöver mit allen Kampffertigkeiten einse
 
 **Erschwernisse:** AT-2-BE
 
-**Voraussetzungen:** Kampfvorteil Ausfall
+**Voraussetzungen:** Kampfvorteil [Ausfall](../../07_vorteile/kampf_vorteile/KV_MU.md#kv-mu)
 
 <a id="subsubsec-ausweiden"></a>
 

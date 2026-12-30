@@ -7,6 +7,8 @@ tags:
 ---
 <!-- Source: Chapters/07_vorteile/kampf_vorteile/KV_MU.tex -->
 
+<a id="kv-mu"></a>
+
 ### MU-Vorteile
 
 | **Voraussetzung** | **MU** |
