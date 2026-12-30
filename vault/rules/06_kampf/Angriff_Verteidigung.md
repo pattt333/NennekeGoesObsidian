@@ -43,6 +43,8 @@ Sollte dein Gegner patzen und du einen kritischen Erfolg erzielen gilt dein Erge
 
 In absoluter Dunkelheit oder unter ähnlich schwierigen Bedingungen wird ein Kampf zu einem chaotischen Kampf. Dabei kann der Spielleiter die Patzerchance auf 2 (oder sogar 3) auf dem W20 erhöhen. Bei diesen zusätzlichen Patzern wird ein zufälliger Kämpfer in Reichweite getroffen, der nicht das ursprünglich ausgewählte Ziel ist - deinen Charakter selbst eingeschlossen.
 
+<!-- pdf-pagebreak -->
+
 <a id="subsec-modsimkampf"></a>
 
 ### Modifikatoren im Nahkampf
@@ -51,19 +53,26 @@ Häufig modifiziert die Umgebung Proben auf deine Kampffertigkeiten. Diese Modif
 
 Manchmal betrifft ein Modifikator alle Beteiligten - dann könnt ihr ihn ignorieren. Das ändert nichts an der Trefferchance, aber spart wertvolle Zeit. Öfters wirkt ein Modifikator aber auf fast alle Beteiligten. In diesem Fall solltet ihr nicht die Mehrheit mit einem Malus belegen, sondern stattdessen der Minderheit einen Bonus in gleicher Höher verleihen.
 
-| **Modifikatoren im Nahkampf (Beispiele)** |  |  |  |
-| --- | --- | --- | --- |
-| **Position** | **Kämpfer** |  |  |
-| Überlegen (zb. Gegner abgewandt) | +4 | Ideale Reichweite | +2 |
-| Vorteilhaft | +2 | Unpassende Reichweite | -2 |
-| Normal | 0 | Jede zusätzliche Reaktion | -4 |
-| Unvorteilhaft (zb. kniend) | -2 | Nebenwaffe | -4 |
-| Unterlegen (Liegend) | -4 |  |  |
-| **Untergrund** | **Sicht** |  |  |
-| Unsicherer Untergrund (knietiefes Wasser) | -4 | eingeschränkte Sicht | -2 |
-| Schwieriger Untergrund (hüfttiefes Wasser) | -8 | schlechte Sicht | -4 |
-| Sehr schwieriger Untergrund (unter Wasser) | -12 | sehr schlechte Sicht | -8 |
-| Nahezu unpassierbarer Untergrund | -16 | Dunkelheit | [Glückstreffer](Angriff_Verteidigung.md#subsec-dunkelheit) |
+<table>
+  <thead>
+    <tr><th colspan="4"><strong>Modifikatoren im Nahkampf (Beispiele)</strong></th></tr>
+  </thead>
+  <tbody>
+    <tr><th colspan="2"><strong>Position</strong></th><th colspan="2"><strong>Kämpfer</strong></th></tr>
+    <tr><td>Überlegen (zb. Gegner abgewandt)</td><td>+4</td><td>Ideale Reichweite</td><td>+2</td></tr>
+    <tr><td>Vorteilhaft</td><td>+2</td><td>Unpassende Reichweite</td><td>-2</td></tr>
+    <tr><td>Normal</td><td>0</td><td>Jede zusätzliche Reaktion</td><td>-4</td></tr>
+    <tr><td>Unvorteilhaft (zb. kniend)</td><td>-2</td><td>Nebenwaffe</td><td>-4</td></tr>
+    <tr><td>Unterlegen (Liegend)</td><td>-4</td><td></td><td></td></tr>
+    <tr><th colspan="2"><strong>Untergrund</strong></th><th colspan="2"><strong>Sicht</strong></th></tr>
+    <tr><td>Unsicherer Untergrund (knietiefes Wasser)</td><td>-4</td><td>eingeschränkte Sicht</td><td>-2</td></tr>
+    <tr><td>Schwieriger Untergrund (hüfttiefes Wasser)</td><td>-8</td><td>schlechte Sicht</td><td>-4</td></tr>
+    <tr><td>Sehr schwieriger Untergrund (unter Wasser)</td><td>-12</td><td>sehr schlechte Sicht</td><td>-8</td></tr>
+    <tr><td>Nahezu unpassierbarer Untergrund</td><td>-16</td><td>Dunkelheit</td><td><a href="Angriff_Verteidigung.md#subsec-dunkelheit">Glückstreffer</a></td></tr>
+  </tbody>
+</table>
+
+<!-- pdf-pagebreak -->
 
 <a id="subsec-reichweite"></a>
 

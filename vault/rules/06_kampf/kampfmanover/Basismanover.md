@@ -67,6 +67,8 @@ Das Manöver senkt den Schaden des Angriffes auf 0. Sollte der Angriff ohnehin k
 
 **Erschwernis:** AT-2
 
+<!-- pdf-pagebreak -->  
+
 <a id="subsubsec-umklammern"></a>
 
 #### Umklammern (AT-X)

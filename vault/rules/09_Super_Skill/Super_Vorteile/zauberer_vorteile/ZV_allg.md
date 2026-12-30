@@ -11,11 +11,6 @@ tags:
 
 | **Voraussetzung** |  |
 | --- | --- |
-| **Zauberer I** |  |
-| **20EP** | **Astrale Regeneration** Du regenerierst 1 zusätzlichen AsP pro Nacht. |
-| **Zauberer I** |  |
-| **Vorteil Astrale Regeneration** |  |
-| **20EP** | **Verbesserte Astrale Regeneration** Du regenerierst 2 zusätzlichen AsP pro Nacht. |
-| **Zauberer I** |  |
-| **Verbesserte Astrale Regeneration** |  |
-| **20EP** | **Meisterliche Astrale Regeneration** Du regenerierst 3 zusätzlichen AsP pro Nacht. |
+| **Zauberer I**<br>**20EP** | **Astrale Regeneration** Du regenerierst 1 zusätzlichen AsP pro Nacht. |
+| **Zauberer I**<br>**Vorteil Astrale Regeneration**<br>**20EP** | **Verbesserte Astrale Regeneration** Du regenerierst 2 zusätzlichen AsP pro Nacht. |
+| **Zauberer I**<br>**Verbesserte Astrale Regeneration**<br>**20EP** | **Meisterliche Astrale Regeneration** Du regenerierst 3 zusätzlichen AsP pro Nacht. |

@@ -22,24 +22,29 @@ Genau wie Nahkampfangriffe werden auch Fernkampfangriffe durch die Umgebung modi
 
 Der Meister sollte in fast allen Situationen Umgebungsnachteile verteilen. Zum Beispiel sollte ein Innenraum bei Tag oder ein Wald schon als eingeschränkte Sicht zählen. Sobald im Offenen gekämpft wird sollte ein Nachteil für Wind bestehen, außer es herrscht durch übernatürliche Umstände Windstille.
 
-| **Modifikatoren im Fernkampf (Beispiele)** |  |  |  |
-| --- | --- | --- | --- |
-| **Untergrund** | **Sicht** |  |  |
-| Unsicherer Untergrund (knietiefes Wasser) | -4 | eingeschränkte Sicht | -4 |
-| Schwieriger Untergrund (hüfttiefes Wasser) | -8 | schlechte Sicht | -8 |
-| Sehr schwieriger Untergrund (unter Wasser) | -12 | sehr schlechte Sicht | -16 |
-| Nahezu unpassierbarer Untergrund | -16 | Dunkelheit | Glückstreffer |
-| **Größenklasse des Ziels** | **Umgebung** |  |  |
-| Riesig (Drache, Riese) | +8 | Leichte Brise | -2 |
-| Groß (Pferd, Oger) | +4 | Starke Böe | -4 |
-| Mittel(Mensch, Elf, Zwerg) | 0 | Sturm | -8 |
-| Klein (Wolf, Reh) | -4 |  |  |
-| Sehr Klein | -8 |  |  |
-| Winzig (Kröte, Spatz) | -12 |  |  |
-| **Bewegung** | **Sonstiges** |  |  |
-| Schnell (laufender Mensch; GS 1-7) | –4 | Halbe Deckung | -4 |
-| Sehr Schnell (Pferd; GS 8-12) | -8 | Dreivierteldeckung | -8 |
-| Extrem Schnell (fliegender Vogel; GS >= 13) | -16 | Berittener Schütze | -4 |
+<table>
+  <thead>
+    <tr><th colspan="4"><strong>Modifikatoren im Fernkampf (Beispiele)</strong></th></tr>
+  </thead>
+  <tbody>
+    <tr><th colspan="2"><strong>Untergrund</strong></th><th colspan="2"><strong>Sicht</strong></th></tr>
+    <tr><td>Unsicherer Untergrund (knietiefes Wasser)</td><td>-4</td><td>eingeschränkte Sicht</td><td>-4</td></tr>
+    <tr><td>Schwieriger Untergrund (hüfttiefes Wasser)</td><td>-8</td><td>schlechte Sicht</td><td>-8</td></tr>
+    <tr><td>Sehr schwieriger Untergrund (unter Wasser)</td><td>-12</td><td>sehr schlechte Sicht</td><td>-16</td></tr>
+    <tr><td>Nahezu unpassierbarer Untergrund</td><td>-16</td><td>Dunkelheit</td><td>Glückstreffer</td></tr>
+    <tr><th colspan="2"><strong>Größenklasse des Ziels</strong></th><th colspan="2"><strong>Umgebung</strong></th></tr>
+    <tr><td>Riesig (Drache, Riese)</td><td>+8</td><td>Leichte Brise</td><td>-2</td></tr>
+    <tr><td>Groß (Pferd, Oger)</td><td>+4</td><td>Starke Böe</td><td>-4</td></tr>
+    <tr><td>Mittel(Mensch, Elf, Zwerg)</td><td>0</td><td>Sturm</td><td>-8</td></tr>
+    <tr><td>Klein (Wolf, Reh)</td><td>-4</td><td></td><td></td></tr>
+    <tr><td>Sehr Klein</td><td>-8</td><td></td><td></td></tr>
+    <tr><td>Winzig (Kröte, Spatz)</td><td>-12</td><td></td><td></td></tr>
+    <tr><th colspan="2"><strong>Bewegung</strong></th><th colspan="2"><strong>Sonstiges</strong></th></tr>
+    <tr><td>Schnell (laufender Mensch; GS 1-7)</td><td>–4</td><td>Halbe Deckung</td><td>-4</td></tr>
+    <tr><td>Sehr Schnell (Pferd; GS 8-12)</td><td>-8</td><td>Dreivierteldeckung</td><td>-8</td></tr>
+    <tr><td>Extrem Schnell (fliegender Vogel; GS &gt;= 13)</td><td>-16</td><td>Berittener Schütze</td><td>-4</td></tr>
+  </tbody>
+</table>
 
 <a id="subsec-schusseinkampf"></a>
 

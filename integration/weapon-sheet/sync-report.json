@@ -1,8 +1,5 @@
 {
   "groups": [
-    "Alchymie + freie Fertigkeiten wie Sappeur etc.",
-    "Alle Nahkampftalente",
-    "Alle Schusswaffentalente + Wurfspeere + Schleudern",
     "Armbrüste",
     "Blasrohre",
     "Bögen",
@@ -15,17 +12,15 @@
     "Kurzfeuerwaffen",
     "Langfeuerwaffen",
     "Lanzenreiten",
-    "Mechanik + Armbrüste + freie Fertigkeiten wie Sappeur etc.",
-    "Passender defensiv einsetzbarer Zauber",
-    "Passender offensiv einsetzbarer Zauber",
     "Schilde",
     "Schleudern",
     "Stangenwaffen",
-    "Tiere",
+    "Reiten",
+    "Tierkunde",
     "Wurfspeere",
     "Zweihandhiebwaffen",
     "Zweihandklingenwaffen"
   ],
-  "weapons": 178,
+  "weapons": 161,
   "skipped": []
 }

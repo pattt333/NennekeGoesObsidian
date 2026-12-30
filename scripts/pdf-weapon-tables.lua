@@ -1,5 +1,12 @@
-local expected = {"Waffenname", "TP", "RW", "WM", "Härte", "Eigenschaften"}
-local widths = {0.24, 0.10, 0.07, 0.08, 0.08, 0.43}
+local expected = {"Waffenname", "K", "TP", "RW", "WM", "Härte", "Eigenschaften"}
+local widths = {0.22, 0.06, 0.10, 0.06, 0.08, 0.08, 0.40}
+
+function Link(link)
+  if link.target == "Waffen_nach_Talent.md" then
+    link.target = "#waffen-nach-talent"
+    return link
+  end
+end
 
 local function weapon_table(tbl)
   local row = tbl.head.rows[1]

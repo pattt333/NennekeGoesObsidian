@@ -9,18 +9,10 @@ tags:
 
 | **Voraussetzung** | **CH** |
 | --- | --- |
-| **Attribut 4** |  |
-| **Geweihter I** |  |
-| **20EP** | **Göttliche Hilfe** Du kannst beschworenen Wesen zusätzliche Fertigkeiten im Wert von 4 Punkten verleihen. |
-| **Attribut 6** |  |
-| **Geweihter I** |  |
-| **40EP** | **Aura der Heiligkeit** Aktionen von beschworenen Wesen kosten nur die Hälfte der angegebenen Energie Kosten. Bis zu einem Minimum von 0. |
-| **Attribut 8** |  |
-| **Geweihter I** |  |
-| **60EP** | **Gesandte der Götter** Alle Basiswerte des Wesens erhalten einen Bonus von +1. Du kannst durch dein Wesen sehen und Liturgien wirken, als würdest du selbst an seiner Stelle stehen. |
-| **Attribut 10** |  |
-| **Geweihter I** |  |
-| **80EP** | **Segnung der Gläubigen** Liturgien und Zeremonien, die mehrere Ziele oder eine Fläche betreffen, kosten nur die halben Basiskosten. |
+| **Attribut 4**<br>**Geweihter I**<br>**20EP** | **Göttliche Hilfe** Du kannst beschworenen Wesen zusätzliche Fertigkeiten im Wert von 4 Punkten verleihen. |
+| **Attribut 6**<br>**Geweihter I**<br>**40EP** | **Aura der Heiligkeit** Aktionen von beschworenen Wesen kosten nur die Hälfte der angegebenen Energie Kosten. Bis zu einem Minimum von 0. |
+| **Attribut 8**<br>**Geweihter I**<br>**60EP** | **Gesandte der Götter** Alle Basiswerte des Wesens erhalten einen Bonus von +1. Du kannst durch dein Wesen sehen und Liturgien wirken, als würdest du selbst an seiner Stelle stehen. |
+| **Attribut 10**<br>**Geweihter I**<br>**80EP** | **Segnung der Gläubigen** Liturgien und Zeremonien, die mehrere Ziele oder eine Fläche betreffen, kosten nur die halben Basiskosten. |
 
 
 ---

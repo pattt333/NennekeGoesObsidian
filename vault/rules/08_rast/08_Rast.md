@@ -11,6 +11,8 @@ tags:
 
 # Rast und Talente
 
+<!-- pdf-design:start -->
+
 ## Designprinzipien
 
 ### Rast
@@ -53,6 +55,8 @@ Einkaufen soll nur dann ausführlich ausgespielt werden, wenn es für das Abente
 
 Gewöhnliche Beschaffung soll über denselben abstrakten Rast-Rahmen wie andere Downtime-Tätigkeiten abgewickelt werden.
 
+
+<!-- pdf-design:end -->
 
 Wie in der Sektion Rast im Kapitel Gesundheit bereits angesprochen, wird die Rast nicht nur zum Ausruhen und Wundheilen verwendet, sondern auch um ein odere mehrere Talente als Rast-Talent einzusetzen. Wie viele Talente genau du pro Rast einsetzen darfst hängt von deinen Vorteilen ab. Manche Vorteile erlauben mehr Rast-Talente andere erlauben das Wiederholen eines misslungen Rast-Talents.
 
