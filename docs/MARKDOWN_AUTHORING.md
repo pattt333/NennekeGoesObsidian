@@ -56,7 +56,7 @@ Wenn eine Tabelle verbundene Zellen benötigt, kann sie direkt als HTML in einer
 </table>
 ~~~
 
-Innerhalb der HTML-Tabelle nutze HTML für Formatierung und Verweise, zum Beispiel `<strong>Text</strong>`, `<br>` und `<a href="ziel.md#anker">Text</a>`. Die Linkprüfung kontrolliert relative HTML-Dateilinks wie Markdown-Dateilinks. Reine `#anker` benötigen ein im PDF vorhandenes Ziel, beispielsweise eine Pandoc-Überschriften-ID. Rohe HTML-Anker wie `<a id="...">` werden bisher nicht automatisch zu PDF-Zielen. Relative Dateilinks behalten das bisherige Verhalten der PDF-Links und werden nicht automatisch in interne Sprünge umgewandelt. Markdown-Syntax und Obsidian-Wikilinks innerhalb von HTML-Zellen werden nicht als PDF-Formatierung oder PDF-Link zugesichert. HTML-Beispiele in Codeblöcken bleiben Beispiele. Beliebiges CSS oder JavaScript wird im PDF nicht unterstützt.
+Innerhalb der HTML-Tabelle nutze HTML für Formatierung und Verweise, zum Beispiel `<strong>Text</strong>`, `<br>` und `<a href="ziel.md#anker">Text</a>`. Die Linkprüfung kontrolliert relative HTML-Dateilinks wie Markdown-Dateilinks. Reine `#anker` benötigen ein im PDF vorhandenes Ziel, beispielsweise eine Pandoc-Überschriften-ID. Eindeutig aufgelöste Einzelregeln werden beim PDF-Build zu internen Sprüngen; andere rohe HTML-Anker und relative Dateilinks behalten ihr bisheriges Verhalten. Markdown-Syntax und Obsidian-Wikilinks innerhalb von HTML-Zellen werden nicht als PDF-Formatierung oder PDF-Link zugesichert. HTML-Beispiele in Codeblöcken bleiben Beispiele. Beliebiges CSS oder JavaScript wird im PDF nicht unterstützt.
 
 Das PDF verwendet A4. Tabellen können über Seiten umbrechen und ihre Kopfzeile wiederholen; sie erhalten bei Bedarf bis auf ungefähr 1 cm Seitenrand Platz. Tabellen mit den Spalten `Waffenname`, `TP`, `RW`, `WM`, `Härte` und `Eigenschaften` bekommen automatisch breitere Textspalten. Sehr breite Tabellen oder einzelne extrem lange Inhalte sollten nach der PDF-Erstellung weiterhin visuell geprüft werden.
 
@@ -197,7 +197,7 @@ book.yaml enthält nur Build-Einstellungen. Die Reihenfolge des Buchs steht auss
 
 In diesem PDF-Baum bedeutet ![[...]]: Diese Datei an dieser Stelle in das Buch einfügen. Ein normaler Wikilink [[...]] und ein Markdown-Link bleiben reine Querverweise und fügen keinen Text ein. Eine Notiz darf im Buch nur einmal eingebunden sein; fehlende Ziele, Schleifen und doppelte Einbindungen brechen den Build verständlich ab.
 
-Die PDF-Erzeugung und die spätere Suche nutzen dieselben Metadaten:
+Die PDF-Erzeugung und die spätere Suche nutzen dieselben Metadaten. Vor dem ersten lokalen PDF-Build installiere die festgelegten Node-Abhängigkeiten mit `npm ci` (zusätzlich zu Pandoc und Typst):
 
 ~~~powershell
 npm run book:resolve
@@ -206,6 +206,10 @@ npm run rag:export
 ~~~
 
 Das PDF liegt danach unter build/Nenneke.pdf, der providerneutrale Such-Export unter build/rag/rulebook.jsonl. Beide Dateien sind erzeugte Artefakte und werden nicht eingecheckt.
+
+Eindeutig zugeordnete Einzelregeln erhalten im PDF einen Tooltip mit ihrem Markdown-Regeltext. Das betrifft insbesondere Waffeneigenschaften, einzelne Manöver und eindeutig identifizierbare Vorteile. Für automatisch aus dem Sheet erzeugte Waffentabellen entstehen passende Links bereits im Prüf-Pull-Request; unbekannte Eigenschaften stehen unverändert in der Tabelle und im PR-Kommentar. Änderungen am Regeltext werden beim nächsten PDF-Build übernommen. `build/tooltip-report.json` nennt nicht eindeutig aufgelöste Regelverweise; der GitHub-PDF-Build stellt diesen Bericht als Artefakt bereit. Große Kapitel und nicht eindeutig zuordenbare Gruppen erhalten keinen Tooltip.
+
+Die Anzeige und die Sprungfunktion des Prototyps wurden in Foxit bestätigt. Andere PDF-Programme, insbesondere Browser- und Mobilansichten ohne Mauszeiger, können Tooltips anders oder gar nicht anzeigen; diese wurden nicht geprüft. Der anklickbare Verweis ist der Zugang zum Regeltext, wenn kein Tooltip angezeigt wird.
 
 Jede Datei unter vault/book/chapters/ markiert ein Hauptkapitel. Der PDF-Build beginnt dessen erste eingebundene Regelnotiz automatisch auf einer neuen Seite; die Kapiteldatei selbst benötigt deshalb keine Überschrift.
 

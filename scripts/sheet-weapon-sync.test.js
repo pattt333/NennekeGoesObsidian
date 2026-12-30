@@ -22,8 +22,35 @@ test('Talentvarianten, Formelergebnisse, Ladezeit und Fehler im selben Snapshot'
   assert.deepEqual(result.report.skipped.map(item => item.row), [6, 7]);
   assert.match(result.markdown, /\*\*Crew\*\* \| 12 \| 3W6\+2/);
   assert.match(result.markdown, /\*\*Crew \(Fernkampf\)\*\* \| 12 \|/);
-  assert.match(result.markdown, /Ladezeit: x, Unbekannt, Leicht\(2\)/);
+  assert.ok(result.markdown.includes('[Ladezeit: x](Waffen.md#wf-ladezeit), Unbekannt, [Leicht(2)](Waffen.md#wf-leicht)'));
+  assert.deepEqual(result.report.unknownProperties.map(p => p.property), ['Unbekannt', 'Unbekannt', 'Unbekannt']);
   assert.deepEqual(generate({ values }), result);
+});
+
+test('Eigenschaften verlinken Parameter und Umlaute, unbekannte Namen bleiben erhalten', () => {
+  const row = ['Bögen', 'Test', ...crew.slice(2, 8), '  zweihändig ; Hilft bei (Fertigkeit); Große Waffe; Rüstungsbrechend; Leicht(2); Leichtes Gepäck; [Unbekannt]'];
+  const { markdown, report, snapshot } = generate({ values: [[], header, row] });
+  assert.ok(markdown.includes('[zweihändig](Waffen.md#wf-zweihandig)'));
+  assert.ok(markdown.includes('[Hilft bei (Fertigkeit)](Waffen.md#wf-hilftbei)'));
+  assert.ok(markdown.includes('[Große Waffe](Waffen.md#wf-grossewaffe)'));
+  assert.ok(markdown.includes('[Rüstungsbrechend](Waffen.md#wf-rustungsbrechend)'));
+  assert.ok(markdown.includes('Leichtes Gepäck, \\[Unbekannt\\]'));
+  assert.deepEqual(report.unknownProperties.map(p => p.property), ['Leichtes Gepäck', '[Unbekannt]']);
+  assert.equal(snapshot.weapons[0].eigenschaften, row[8].trim());
+});
+
+test('Mehrdeutige Definitionen und unvollständige Parameter bleiben unverlinkt', () => {
+  const definitionsSource = [
+    '<a id="wf-leicht"></a>\n\n**Leicht:** Text',
+    '<a id="wf-leicht-zwei"></a>\n\n**LEICHT:** Text',
+    '<a id="wf-leicht-drei"></a>\n\n**Leicht (X):** Text',
+    '<a id="wf-ladezeit"></a>\n\n**Ladezeit:** Text'
+  ].join('\n');
+  const row = ['Bögen', 'Test', ...crew.slice(2, 8), 'Leicht(2); Ladezeit: x; Ladezeit extra; Ladezeit(2) Rest; Ladezeit(2'];
+  const { markdown, report } = generate({ values: [[], header, row], definitionsSource });
+  assert.ok(markdown.includes('Leicht(2), [Ladezeit: x](Waffen.md#wf-ladezeit), Ladezeit extra, Ladezeit(2) Rest, Ladezeit(2'));
+  assert.deepEqual(report.unknownProperties.map(p => p.property),
+    ['Leicht(2)', 'Ladezeit extra', 'Ladezeit(2) Rest', 'Ladezeit(2']);
 });
 
 test('Fertigkeit aus BZ bleibt zeilengenau und beeinflusst PDF nicht', () => {
