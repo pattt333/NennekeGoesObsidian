@@ -81,8 +81,8 @@ Schicksalspunkte werden zu Beginn jedes Abenteuers auf deinen Maximalbetrag zur√
 
 | **Abgeleiteter Wert** | **Berechnung** |
 | --- | --- |
-| AsP (Astralpunkte) | Grundwert aus dem Vorteil Zauberer |
-| KaP (Karmalpunkte) | Grundwert aus dem Vorteil Geweihter |
+| AsP (Astralpunkte) | Grundwert aus dem Vorteil [Zauberer](07_vorteile/allgemeine_vorteile/AV_Zauberer.md#subsec-av-zauberer) |
+| KaP (Karmalpunkte) | Grundwert aus dem Vorteil [Geweihter](07_vorteile/allgemeine_vorteile/AV_Geweihter.md#subsec-av-geweihter) |
 | MR (Magieresistenz) | 1 alle 4 Punkte in MU |
 | LeP (Lebenspunkte; teils WS in Sephrasto) | 60+KO*5+HS*10 |
 | LAW (Lebenspunkteabschnittwert) | max LeP / 8 (aufgerundet) |

@@ -7,6 +7,8 @@ tags:
 ---
 <!-- Source: Chapters/07_vorteile/kampf_vorteile/SCHUETZE.tex -->
 
+<a id="subsec-schuetze"></a>
+
 ### Schütze
 
 | **Voraussetzung** | **Vorteil** |

@@ -7,6 +7,8 @@ tags:
 ---
 <!-- Source: Chapters/07_vorteile/kampf_vorteile/RITTER.tex -->
 
+<a id="subsec-ritter"></a>
+
 ### Ritter
 
 | **Voraussetzung** | **Vorteil** |

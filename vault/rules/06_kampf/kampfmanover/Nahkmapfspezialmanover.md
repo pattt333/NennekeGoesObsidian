@@ -25,7 +25,7 @@ Wenn nicht angegeben sind alle Spezialmanöver mit allen Kampffertigkeiten einse
 
 **Erschwernisse:** VT -4
 
-**Voraussetzungen:** Kampfvorteil Auflaufen lassen, Gegner kombiniert die Aktionen Bewegung und Konflikt, die Bewegung muss dabei vor dem Angriff ausgeführt werden.
+**Voraussetzungen:** Kampfvorteil [Auflaufen lassen](../../07_vorteile/kampf_vorteile/SCHILDWACHE.md#subsec-schildwache), Gegner kombiniert die Aktionen Bewegung und Konflikt, die Bewegung muss dabei vor dem Angriff ausgeführt werden.
 
 <a id="subsubsec-ausfall"></a>
 
@@ -45,7 +45,7 @@ Wenn nicht angegeben sind alle Spezialmanöver mit allen Kampffertigkeiten einse
 
 **Erschwernisse:** AT-4
 
-**Voraussetzungen:** Kampfvorteil Ausweiden, 2KR Cooldown
+**Voraussetzungen:** Kampfvorteil [Ausweiden](../../07_vorteile/kampf_vorteile/BERSERKER.md#subsec-berserker), 2KR Cooldown
 
 <a id="subsubsec-befreiungsschlag"></a>
 
@@ -97,7 +97,7 @@ Du bekommst den Stack auch wenn dein Angriff misslingt.
 
 **Erschwernisse:** AT
 
-**Voraussetzungen:** Vorteil Einmannarmee
+**Voraussetzungen:** Vorteil [Einmannarmee](../../07_vorteile/kampf_vorteile/BERSERKER.md#subsec-berserker)
 
 <a id="subsubsec-frontalangriff"></a>
 
@@ -109,7 +109,7 @@ Beide Angriffe richten sich gegen denselben Feind. Sie werden separat ausgewürf
 
 **Erschwernisse:** 2xAT–4
 
-**Voraussetzungen:** beritten, Kampf mit der Fertigkeit Stangenwaffen (Lanzenreiten), Vorteil Frontalangriff, 1KR Cooldown
+**Voraussetzungen:** beritten, Kampf mit der Fertigkeit Stangenwaffen (Lanzenreiten), Vorteil [Frontalangriff](../../07_vorteile/kampf_vorteile/RITTER.md#subsec-ritter), 1KR Cooldown
 
 <a id="subsubsec-hammerschlag"></a>
 
@@ -119,7 +119,7 @@ Beide Angriffe richten sich gegen denselben Feind. Sie werden separat ausgewürf
 
 **Erschwernisse:** AT-8
 
-**Voraussetzungen:** Kampf Vorteil Hammerschlag
+**Voraussetzungen:** Kampf Vorteil [Hammerschlag](../../07_vorteile/kampf_vorteile/KV_KK.md#subsec-kk-vorteile)
 
 <a id="subsubsec-hinterhaltigerstoss"></a>
 
@@ -131,7 +131,7 @@ Der Angriff zählt immer als in beengter Umgebung.
 
 **Erschwernisse:** Verbergen-2
 
-**Voraussetzungen:** Waffe mit Reichweite 0, 2KR Cooldown, Vorteil Hinterhältiger Stoß
+**Voraussetzungen:** Waffe mit Reichweite 0, 2KR Cooldown, Vorteil [Hinterhältiger Stoß](../../07_vorteile/kampf_vorteile/MEUCHLER.md#subsec-meuchler)
 
 <a id="subsec-inspirierender-angriff"></a>
 
@@ -141,7 +141,7 @@ Der Angriff zählt immer als in beengter Umgebung.
 
 **Erschwernisse:** AT-4
 
-**Voraussetzungen:** Kampfvorteil Inspirierender Agriff, 2KR Cooldown
+**Voraussetzungen:** Kampfvorteil [Inspirierender Angriff](../../07_vorteile/kampf_vorteile/KOMMANDANT.md#subsec-kommandant), 2KR Cooldown
 
 <a id="subsubsec-klingensturm"></a>
 
@@ -151,7 +151,7 @@ Der Angriff zählt immer als in beengter Umgebung.
 
 **Erschwernisse:** AT-4
 
-**Voraussetzungen:** Kampfvorteil Klingensturm
+**Voraussetzungen:** Kampfvorteil [Klingensturm](../../07_vorteile/kampf_vorteile/RITTER.md#subsec-ritter)
 
 <a id="subsubsec-klingentanz"></a>
 
@@ -163,7 +163,7 @@ Der Angriff zählt immer als in beengter Umgebung.
 
 **Erschwernisse:** AT-4
 
-**Voraussetzungen:** Kampf Vorteil Klingentanz, 1KR Cooldown
+**Voraussetzungen:** Kampf Vorteil [Klingentänzer](../../07_vorteile/kampf_vorteile/KV_IN.md#subsec-in-vorteile), 1KR Cooldown
 
 <a id="subsubsec-momentumstoeren"></a>
 
@@ -185,7 +185,7 @@ Der Angriff zählt immer als in beengter Umgebung.
 
 **Erschwernisse:** AT-4
 
-**Voraussetzungen:** Kampfvorteil Niederwerfen
+**Voraussetzungen:** Kampfvorteil [Niederwerfen](../../07_vorteile/kampf_vorteile/KV_KK.md#subsec-kk-vorteile)
 
 <a id="subsubsec-riposte"></a>
 
@@ -219,7 +219,7 @@ Das Manöver senkt den Schaden des Angriffes auf 0. Sollte der Angriff ohnehin k
 
 **Erschwernisse:** AT-2X
 
-**Voraussetzungen:** Du führst einen Schild, Kampfvorteil Schildstoß
+**Voraussetzungen:** Du führst einen Schild, Kampfvorteil [Schildstoß](../../07_vorteile/kampf_vorteile/SCHILDWACHE.md#subsec-schildwache)
 
 <a id="subsubsec-schildwurf"></a>
 
@@ -243,7 +243,7 @@ Das Manöver senkt den Schaden des Angriffes auf 0. Sollte der Angriff ohnehin k
 
 **Erschwernisse:** AT-4
 
-**Voraussetzungen:** Kampfvorteil Sturmangriff, die Bewegung muss vor dem Angriff ausgeführt werden
+**Voraussetzungen:** Kampfvorteil [Sturmangriff](../../07_vorteile/kampf_vorteile/KV_GE.md#subsec-ge-vorteile), die Bewegung muss vor dem Angriff ausgeführt werden
 
 <a id="subsubsec-todesstoss"></a>
 
@@ -253,7 +253,7 @@ Das Manöver senkt den Schaden des Angriffes auf 0. Sollte der Angriff ohnehin k
 
 **Erschwernisse:** AT-8
 
-**Voraussetzungen:** Vorteil Todesstoß, 5 KR Cooldown
+**Voraussetzungen:** Vorteil [Todesstoß](../../07_vorteile/kampf_vorteile/KV_GE.md#subsec-ge-vorteile), 5 KR Cooldown
 
 <a id="subsubsec-uberrennen"></a>
 

@@ -15,7 +15,7 @@ tags:
 
 Fern der Zivilisation kannst du nicht auf dein Einkommen zugreifen. Das Einkommen reicht aus, um die Lebenserhaltungskosten eines Angehörigen der Unterschicht/ Mittelschicht/Oberschicht/Elite zu decken.
 
-**Voraussetzungen:** keine/Einkommen I/Einkommen II/Einkommen III
+**Voraussetzungen:** keine/[Einkommen I](#subsec-av-einkommen)/[Einkommen II](#subsec-av-einkommen)/[Einkommen III](#subsec-av-einkommen)
 
 **EP-Wert:** 5 Erfahrungspunkte pro Stufe
 

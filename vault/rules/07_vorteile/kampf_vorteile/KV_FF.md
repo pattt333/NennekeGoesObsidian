@@ -7,6 +7,8 @@ tags:
 ---
 <!-- Source: Chapters/07_vorteile/kampf_vorteile/KV_FF.tex -->
 
+<a id="subsec-ff-vorteile"></a>
+
 ### FF-Vorteile
 
 | **Voraussetzung** | **FF** |

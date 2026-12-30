@@ -17,7 +17,7 @@ Durch diesen Vorteil regeneriert der Charakter pro Rast 1/8 seiner maximalen Ene
 
 Um den vollen Nutzen aus dem Vorteil zu ziehen muss sich der Charakter auch für einen Übernatürlichen Stil entscheiden. Mehr dazu im Kapitel [Übernatürliche Vorteile](../../09_Super_Skill/Super_Vorteile/Uebernatuerliche_Stile.md#uebernatuerliche-stile)
 
-**Voraussetzungen:** nicht Vorteil Geweihter I
+**Voraussetzungen:** nicht Vorteil [Geweihter I](AV_Geweihter.md#subsec-av-geweihter)
 
 **EP-Wert:** 40 Erfahrungspunkte pro Stufe
 

@@ -1,5 +1,7 @@
 'use strict';
 
+const { createHash } = require('node:crypto');
+
 // Keys are the supplied path (with forward slashes) followed by # and the ID.
 // Only explicitly anchored weapon properties, maneuvers and individual
 // general advantages qualify.
@@ -76,7 +78,7 @@ function resolveRuleTooltips(files) {
       }
       active = null;
     }
-    for (const line of lines) {
+    for (const [lineIndex, line] of lines.entries()) {
       const fenceMark = /^\s{0,3}(`{3,}|~{3,})/u.exec(line);
       if (fenceMark) {
         if (!fence) fence = fenceMark[1];
@@ -89,7 +91,9 @@ function resolveRuleTooltips(files) {
       if (anchor) {
         finish();
         const id = anchor[1];
-        if (/^wf-.+/u.test(id) || (maneuverFile && /^subsubsec-.+/u.test(id)) || id === advantageAnchor) {
+        const nextContent = lines.slice(lineIndex + 1).find(item => item.trim()) ?? '';
+        const maneuver = maneuverFile && /^sub(?:sub)?sec-.+/u.test(id) && /^\s{0,3}#{4,6}\s+\S/u.test(nextContent);
+        if (/^wf-.+/u.test(id) || maneuver || id === advantageAnchor) {
           active = { id, lines: [], level: null, advantage: id === advantageAnchor };
         }
         continue;
@@ -143,4 +147,60 @@ function individualAdvantageAnchor(lines) {
   return anchors[0].id;
 }
 
-module.exports = { resolveRuleTooltips, tooltipKey };
+// Index separate rules in an AV document only when every peer section has
+// an explicit rule body. The original document anchor remains unchanged.
+function indexMultiAdvantageSections(files) {
+  const result = [];
+  for (const { path, content } of files) {
+    const normalized = path.replace(/\\/gu, '/');
+    const relative = /(?:^|\/)(07_vorteile\/allgemeine_vorteile\/AV_[^/]+\.md)$/iu.exec(normalized);
+    if (!relative) continue;
+    const lines = content.replace(/\r\n?/gu, '\n').split('\n');
+    const headings = [];
+    let fence = null;
+    for (let line = 0; line < lines.length; line++) {
+      const mark = /^\s{0,3}(`{3,}|~{3,})/u.exec(lines[line]);
+      if (mark) {
+        if (!fence) fence = mark[1];
+        else if (mark[1][0] === fence[0] && mark[1].length >= fence.length) fence = null;
+        continue;
+      }
+      if (fence) continue;
+      const heading = /^\s{0,3}(#{1,6})\s+(.+?)\s*#*\s*$/u.exec(lines[line]);
+      if (heading) headings.push({ line, level: heading[1].length, label: readableMarkdown(heading[2]) });
+    }
+    const peers = headings.filter(heading => heading.level === 3);
+    if (peers.length < 2) continue;
+    const counts = new Map();
+    for (const heading of peers) counts.set(heading.label, (counts.get(heading.label) ?? 0) + 1);
+    for (const heading of peers) {
+      const next = headings.find(item => item.line > heading.line && item.level <= heading.level);
+      let end = next?.line ?? lines.length;
+      for (let line = heading.line + 1; line < end; line++) {
+        if (/^\s*\*\*Regelbuchnavigation:\*\*/u.test(lines[line])) { end = line; break; }
+      }
+      const body = lines.slice(heading.line + 1, end).join('\n')
+        .replace(/\n\s*(?:---+|\*\*\*+|___+)\s*$/u, '');
+      if (!heading.label || counts.get(heading.label) !== 1 || !/^\s*\*\*Regel:\*\*/mu.test(body)) continue;
+      const hash = createHash('sha256').update(relative[1].toLowerCase() + '\0' + heading.label)
+        .digest('hex').slice(0, 24);
+      result.push({ path: normalized, label: heading.label, line: heading.line,
+        anchor: 'advantage-section-' + hash, text: readableMarkdown(heading.label + '\n\n' + body) });
+    }
+  }
+  return result;
+}
+
+function insertMultiAdvantageAnchor(content, section) {
+  const parts = content.split(/(\r?\n)/u);
+  const index = section.line * 2;
+  const heading = /^\s{0,3}###\s+(.+?)\s*#*\s*$/u.exec(parts[index] ?? '');
+  if (!heading || readableMarkdown(heading[1]) !== section.label) {
+    throw new Error('Vorteilsüberschrift stimmt nicht mehr überein');
+  }
+  const newline = parts[index + 1] ?? parts.find(part => /^\r?\n$/u.test(part)) ?? '\n';
+  parts[index] = `[]{#${section.anchor}}${newline}${newline}` + parts[index];
+  return parts.join('');
+}
+
+module.exports = { resolveRuleTooltips, tooltipKey, indexMultiAdvantageSections, insertMultiAdvantageAnchor };

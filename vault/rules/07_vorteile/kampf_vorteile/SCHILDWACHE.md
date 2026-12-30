@@ -7,6 +7,8 @@ tags:
 ---
 <!-- Source: Chapters/07_vorteile/kampf_vorteile/SCHILDWACHE.tex -->
 
+<a id="subsec-schildwache"></a>
+
 ### Schildwache
 
 | **Voraussetzung** | **Vorteil** |

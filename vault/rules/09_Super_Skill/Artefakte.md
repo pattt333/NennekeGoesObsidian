@@ -33,7 +33,7 @@ Bei ladungsbasierten Artefakten müssen die wirkenden übernatürlichen Talente 
 
 Jeder Gegenstand kann nur mit einem übernatürlichen Talent belegt werden!
 
-Ein Viertel der Basiskosten der wirkenden übernatürlichen Talente, aber mindestens 1 EN, strömen als gEN in das Artefakt, bis das Artefakt seine Ladungen verbraucht hat, zerstört wurde oder du die Bindung löst. Das Aufladen eines wiederaufladbaren Artefakts erfordert den [Vorteil Reaktivierung](Super_Vorteile/zauberer_vorteile/ZV_allg.md#zv-ff). Dir wird beim Aufladen so viel Energie abgezogen, wie das Artefakt benötigt, verfügst du nicht über genug Energie kann das Artefakt nicht geladen werden.
+Ein Viertel der Basiskosten der wirkenden übernatürlichen Talente, aber mindestens 1 EN, strömen als gEN in das Artefakt, bis das Artefakt seine Ladungen verbraucht hat, zerstört wurde oder du die Bindung löst. Das Aufladen eines wiederaufladbaren Artefakts erfordert den [Vorteil Reaktivierung](Super_Vorteile/gemiensame_vorteile/SV_FF.md#zv-ff). Dir wird beim Aufladen so viel Energie abgezogen, wie das Artefakt benötigt, verfügst du nicht über genug Energie kann das Artefakt nicht geladen werden.
 
 #### Artefakte auslösen
 

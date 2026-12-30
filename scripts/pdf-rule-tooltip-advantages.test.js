@@ -73,3 +73,75 @@ test('section ends at peer heading and ignores fenced anchors', () => {
   assert.equal(resolveAdvantageTooltip([{ path, content: source }],
     { path, anchor: 'fake', label: 'B' }), null);
 });
+
+test('resolves campaign style and subsec group anchors with exact or qualified labels', () => {
+  const stylePath = 'rules/07_vorteile/kampstile/Reiterkampf.md';
+  const combatPath = 'rules/07_vorteile/kampf_vorteile/KV_CH.md';
+  const files = [
+    { path: stylePath, content: '<a id="ks-reiterkampf"></a>\n### Reiterkampf\n' +
+      '| **Voraussetzung** | **Reiterkampf(GE oder KK)** |\n| --- | --- |\n' +
+      '| **20EP** | **Reiterkampf II** Wirkung. |' },
+    { path: combatPath, content: '<a id="subsec-ch-vorteile"></a>\n### CH-Vorteile\n' +
+      '| **Voraussetzung** | **CH** |\n| --- | --- |\n| **120EP** | **Anführer** Wirkung. |' }
+  ];
+  assert.equal(resolveAdvantageTooltip(files, { path: stylePath, anchor: 'ks-reiterkampf',
+    label: 'Reiterkampf II' }).label, 'Reiterkampf II');
+  for (const label of ['Anführer', 'Vorteil Anführer', 'Kampfvorteil Anführer']) {
+    assert.equal(resolveAdvantageTooltip(files, { path: combatPath, anchor: 'subsec-ch-vorteile',
+      label }).label, 'Anführer');
+  }
+  assert.equal(resolveAdvantageTooltip(files, { path: combatPath, anchor: 'subsec-ch-vorteile',
+    label: 'anführer' }), null);
+});
+
+test('rejects ambiguous qualified labels and files outside known advantage directories', () => {
+  const source = '<a id="gruppe"></a>\n| **Voraussetzung** | **Vorteil** |\n| --- | --- |\n' +
+    '| **20EP** | **A** Text. |\n| **40EP** | **Vorteil A** Text. |';
+  assert.equal(resolveAdvantageTooltip([{ path, content: source }],
+    { path, anchor: 'gruppe', label: 'Vorteil A' }), null);
+  const other = 'rules/other.md';
+  assert.equal(resolveAdvantageTooltip([{ path: other, content: source }],
+    { path: other, anchor: 'gruppe', label: 'A' }), null);
+});
+
+test('resolves a unique row without a fragment and rejects ambiguous or group labels', () => {
+  const files = [{ path, content }];
+  assert.equal(resolveAdvantageTooltip(files, { path, anchor: '', label: 'Test II' }).label, 'Test II');
+  assert.equal(resolveAdvantageTooltip(files, { path, anchor: '', label: 'Vorteil' }), null);
+  const duplicate = content + '\n\n| **Voraussetzung** | **Vorteil** |\n| --- | --- |\n' +
+    '| **20EP** | **Test II** Andere Wirkung. |';
+  assert.equal(resolveAdvantageTooltip([{ path, content: duplicate }],
+    { path, anchor: '', label: 'Test II' }), null);
+});
+
+test('indexes supernatural advantages and traditions under their group anchors', () => {
+  const base = 'vault/rules/09_Super_Skill/Super_Vorteile/';
+  const advantage = base + 'gemiensame_vorteile/SV_FF.md';
+  const style = base + 'super_stile/domaene.md';
+  const wizard = base + 'zauberer_vorteile/ZV_IN.md';
+  const files = [
+    { path: advantage, content: '<a id="zv-ff"></a>\n| **Voraussetzung** | **FF** |\n' +
+      '| --- | --- |\n| **60EP** | **Reaktivierung** Regel. |' },
+    { path: style, content: '<a id="stil-spezialist"></a>\n| **Voraussetzung** | **Tradition** |\n' +
+      '| --- | --- |\n| **20EP** | **Tradition der Spezialisierten I** Regel. |' },
+    { path: wizard, content: '<a id="zv-in"></a>\n| **Voraussetzung** | **IN** |\n' +
+      '| --- | --- |\n| **80EP** | **Flinke Magie** Regel. |' }
+  ];
+  assert.equal(resolveAdvantageTooltip(files, { path: advantage, anchor: 'zv-ff',
+    label: 'Reaktivierung' }).label, 'Reaktivierung');
+  assert.equal(resolveAdvantageTooltip(files, { path: style, anchor: 'stil-spezialist',
+    label: 'Tradition der Spezialisierten I' }).label, 'Tradition der Spezialisierten I');
+  assert.equal(resolveAdvantageTooltip(files, { path: wizard, anchor: 'zv-in',
+    label: 'Vorteil Flinke Magie' }).label, 'Flinke Magie');
+});
+
+test('accepts empty supernatural table header cell without guessing row names', () => {
+  const path = 'rules/09_Super_Skill/Super_Vorteile/zauberer_vorteile/ZV_allg.md';
+  const content = '<a id="zv-ff"></a>\n| **Voraussetzung** |  |\n| --- | --- |\n' +
+    '| **60EP** | **Reaktivierung** Regel. |\n| **80EP** | Ohne Namen. |';
+  const rows = indexAdvantageRows([{ path, content }]);
+  assert.equal(rows.length, 1);
+  assert.equal(rows[0].label, 'Reaktivierung');
+  assert.equal(resolveAdvantageTooltip([{ path, content }], { path, anchor: 'zv-ff',
+    label: 'Ohne Namen' }), null);
+});

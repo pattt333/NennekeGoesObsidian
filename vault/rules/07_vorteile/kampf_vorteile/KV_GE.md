@@ -7,6 +7,8 @@ tags:
 ---
 <!-- Source: Chapters/07_vorteile/kampf_vorteile/KV_GE.tex -->
 
+<a id="subsec-ge-vorteile"></a>
+
 ### GE-Vorteile
 
 | **Voraussetzung** | **GE** |

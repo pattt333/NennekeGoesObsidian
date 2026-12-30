@@ -1317,7 +1317,7 @@ Dein Gebet schwächt charyptide Einflüsse in der Umgebung. Auf der Skala normal
 
 ### Gesang der Delphine
 
-Die von dir gesegnete Person erhält den Vorteil Tierempathie (Delphine für Eff oder Pottwale für Swa) und erleidet keine Erschöpfung durch den Einsatz dieser Gabe. Beherrscht sie die Gabe bereits, sind damit verbundene Proben um +4 erleichtert. Segnest du dich selbst, kannst du notwendige Proben auf Wind und Wogen statt auf Überleben ablegen.
+Die von dir gesegnete Person erhält den Vorteil [Tierempathie](../07_vorteile/allgemeine_vorteile/AV_Tierempathie.md#subsec-av-tierempathie) (Delphine für Eff oder Pottwale für Swa) und erleidet keine Erschöpfung durch den Einsatz dieser Gabe. Beherrscht sie die Gabe bereits, sind damit verbundene Proben um +4 erleichtert. Segnest du dich selbst, kannst du notwendige Proben auf Wind und Wogen statt auf Überleben ablegen.
 
 **Probenschwierigkeit:**12
 
@@ -1565,7 +1565,7 @@ Du bittest den Heiligen Mikail um Treffsicherheit für den Schützen. Der nächs
 
 ### Tierempathie
 
-Du erhältst den Vorteil Tierempathie und erleidest keine Erschöpfung durch den Einsatz dieser Gabe. Außerdem kannst du notwendige Proben auf Jagd (Ifi) oder Friede (Tsa) statt Überleben ablegen. Beherrschst du die Gabe bereits, sind damit verbundene Proben um +4 erleichtert.
+Du erhältst den Vorteil [Tierempathie](../07_vorteile/allgemeine_vorteile/AV_Tierempathie.md#subsec-av-tierempathie) und erleidest keine Erschöpfung durch den Einsatz dieser Gabe. Außerdem kannst du notwendige Proben auf Jagd (Ifi) oder Friede (Tsa) statt Überleben ablegen. Beherrschst du die Gabe bereits, sind damit verbundene Proben um +4 erleichtert.
 
 **Probenschwierigkeit:**12
 
@@ -1631,7 +1631,7 @@ Du rufst Firuns Ring herbei, der dir den Aufenthaltsort von Lebewesen im Radius 
 
 ### Flüstern der Wildnis
 
-Die von dir gesegnete Person erhält den Vorteil Tierempathie (Eisbären) und erleidet keine Erschöpfung durch den Einsatz dieser Gabe. Beherrscht sie die Gabe bereits, sind damit verbundene Proben um +4 erleichtert. Segnest du dich selbst, kannst du notwendige Proben auf Wildnis statt auf Überleben ablegen.
+Die von dir gesegnete Person erhält den Vorteil [Tierempathie](../07_vorteile/allgemeine_vorteile/AV_Tierempathie.md#subsec-av-tierempathie) (Eisbären) und erleidet keine Erschöpfung durch den Einsatz dieser Gabe. Beherrscht sie die Gabe bereits, sind damit verbundene Proben um +4 erleichtert. Segnest du dich selbst, kannst du notwendige Proben auf Wildnis statt auf Überleben ablegen.
 
 **Probenschwierigkeit:**12
 
@@ -2039,7 +2039,7 @@ Du bannst einen Zauber, in den gAsP geflossen sind (wie ein Artefakt oder ein pe
 
 **Probenschwierigkeit:**Probenschwierigkeit -4 bzw. Beschwörungsschwierigkeit -4
 
-**Modifikationen:** Praios Gnade (Probenschwierigkeit 12, 32 KaP; du brennst einem Magiebegabten die astrale Kraft aus, wenn ihm eine *Konterprobe* (KO, 16) + misslingt. Er verliert den Vorteil Zauberer und seine komplette Astralenergie.) +
+**Modifikationen:** Praios Gnade (Probenschwierigkeit 12, 32 KaP; du brennst einem Magiebegabten die astrale Kraft aus, wenn ihm eine *Konterprobe* (KO, 16) + misslingt. Er verliert den Vorteil [Zauberer](../07_vorteile/allgemeine_vorteile/AV_Zauberer.md#subsec-av-zauberer) und seine komplette Astralenergie.) +
 
 **Vorbereitungszeit:**1 Stunde
 
@@ -3761,7 +3761,7 @@ Du stärkst das gegenseitige Vertrauen zwischen bis zu 8 treuen Gefährten. Häu
 
 ### Sulvas Gnade
 
-Die Gnade der göttlichen Stute stärkt deine Beziehung zu einem Pferd. Erstens sind Proben im Umgang mit dem Pferd sind um +4 erleichtert, Freie Fertigkeiten (wie Abrichter) zählen als eine Stufe höher. Zweitens erhältst du den Vorteil Tierempathie (S. 30) für dieses Pferd und erleidest keine Erschöpfung durch den Einsatz dieser Gabe. Besitzt du die Gabe bereits, sind damit verbundene Proben um +4 erleichtert. Die dafür nötigen Proben kannst du auch auf Harmonie statt auf Überleben ablegen.
+Die Gnade der göttlichen Stute stärkt deine Beziehung zu einem Pferd. Erstens sind Proben im Umgang mit dem Pferd sind um +4 erleichtert, Freie Fertigkeiten (wie Abrichter) zählen als eine Stufe höher. Zweitens erhältst du den Vorteil [Tierempathie](../07_vorteile/allgemeine_vorteile/AV_Tierempathie.md#subsec-av-tierempathie) (S. 30) für dieses Pferd und erleidest keine Erschöpfung durch den Einsatz dieser Gabe. Besitzt du die Gabe bereits, sind damit verbundene Proben um +4 erleichtert. Die dafür nötigen Proben kannst du auch auf Harmonie statt auf Überleben ablegen.
 
 **Probenschwierigkeit:**12
 
@@ -4873,7 +4873,7 @@ Das gesegnete Lebewesen ist für die Wirkungsdauer deutlich fruchtbarer.
 
 ### Unschuldiger Geist
 
-Du ermöglichst dem Gesegneten einen unvoreingenommenen Blick auf eine Entscheidung oder eine Person. Der Gesegnete verliert während der Wirkungsdauer alle früheren Erinnerungen, aber auch alle negativen Eigenheiten wie Vorurteile oder andere Charakterschwächen. Solche Entscheidungen erweisen sich meist als richtig – regeltechnisch kann er den Spielleiter diesbezüglich um einen Tipp bitten (wie mit dem Vorteil Eingebung, S. 59).
+Du ermöglichst dem Gesegneten einen unvoreingenommenen Blick auf eine Entscheidung oder eine Person. Der Gesegnete verliert während der Wirkungsdauer alle früheren Erinnerungen, aber auch alle negativen Eigenheiten wie Vorurteile oder andere Charakterschwächen. Solche Entscheidungen erweisen sich meist als richtig – regeltechnisch kann er den Spielleiter diesbezüglich um einen Tipp bitten (wie mit dem Vorteil [Eingebung](../07_vorteile/profane_vorteile/PV_KL.md#pv-kl), S. 59).
 
 **Probenschwierigkeit:**12
 
