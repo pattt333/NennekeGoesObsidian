@@ -24,7 +24,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "4",
-      "eigenschaften": "Schwer(2);",
+      "eigenschaften": "Schwer(2)",
       "skill": "Schusswaffen"
     },
     {
@@ -50,7 +50,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "4",
-      "eigenschaften": "; Schwer(8); Zweihändig",
+      "eigenschaften": "Schwer(8); Zweihändig",
       "skill": "Schusswaffen"
     },
     {
@@ -141,7 +141,7 @@
       "lz": "x",
       "wm": "2/0",
       "haerte": "6",
-      "eigenschaften": "Niederwerfen(-8); Schwer(12); Stationär;",
+      "eigenschaften": "Niederwerfen(-8); Schwer(12); Stationär",
       "skill": "Schusswaffen"
     },
     {
@@ -154,7 +154,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "2",
-      "eigenschaften": "Waffengifte: Giftstufe +4, Dauer +1 Intervall; Leicht(6);",
+      "eigenschaften": "Waffengifte: Giftstufe +4, Dauer +1 Intervall; Leicht(6)",
       "skill": "Schusswaffen"
     },
     {
@@ -245,7 +245,7 @@
       "lz": "",
       "wm": "-4/0",
       "haerte": "8",
-      "eigenschaften": "Improvisiert; Schwer(2); Zerbrechlich;",
+      "eigenschaften": "Schwer(2); Zerbrechlich",
       "skill": "Wurfwaffen"
     },
     {
@@ -271,7 +271,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "7",
-      "eigenschaften": "Rüstungsbrechend; Stumpf;",
+      "eigenschaften": "Rüstungsbrechend; Stumpf",
       "skill": "Wurfwaffen"
     },
     {
@@ -284,7 +284,7 @@
       "lz": "",
       "wm": "-1/0",
       "haerte": "8",
-      "eigenschaften": "Rüstungsbrechend; Schwer(8);",
+      "eigenschaften": "Rüstungsbrechend; Schwer(8)",
       "skill": "Wurfwaffen"
     },
     {
@@ -297,7 +297,7 @@
       "lz": "",
       "wm": "-4/-4",
       "haerte": "7",
-      "eigenschaften": "Improvisiert; Leicht(1); Messerstecherei; Zerbrechlich;",
+      "eigenschaften": "Leicht(1); Messerstecherei; Zerbrechlich",
       "skill": "Handgemenge"
     },
     {
@@ -310,7 +310,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "11",
-      "eigenschaften": "Parierwaffe; Stumpf;",
+      "eigenschaften": "Parierwaffe; Stumpf",
       "skill": "Handgemenge"
     },
     {
@@ -323,7 +323,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "11",
-      "eigenschaften": "Parierwaffe; Stumpf;",
+      "eigenschaften": "Parierwaffe; Stumpf",
       "skill": "Handgemenge"
     },
     {
@@ -336,7 +336,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "5",
-      "eigenschaften": "Waffengifte: Giftstufe +4, Dauer +1 Intervall; Zerbrechlich;",
+      "eigenschaften": "Waffengifte: Giftstufe +4, Dauer +1 Intervall; Zerbrechlich",
       "skill": "Handgemenge"
     },
     {
@@ -362,7 +362,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "9",
-      "eigenschaften": "Messerstecherei;",
+      "eigenschaften": "Messerstecherei",
       "skill": "Handgemenge"
     },
     {
@@ -375,7 +375,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "11",
-      "eigenschaften": "Leicht(1); Messerstecherei;",
+      "eigenschaften": "Leicht(1); Messerstecherei",
       "skill": "Handgemenge"
     },
     {
@@ -388,7 +388,7 @@
       "lz": "",
       "wm": "0/2",
       "haerte": "12",
-      "eigenschaften": "Binden(-1); Parierwaffe; Stumpf;",
+      "eigenschaften": "Binden(-1); Parierwaffe; Stumpf",
       "skill": "Handgemenge"
     },
     {
@@ -401,7 +401,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Parierwaffe; Messerstecherei; Wendig;",
+      "eigenschaften": "Parierwaffe; Messerstecherei; Wendig",
       "skill": "Handgemenge"
     },
     {
@@ -414,7 +414,7 @@
       "lz": "",
       "wm": "0/2",
       "haerte": "10",
-      "eigenschaften": "Parierwaffe; Messerstecherei;",
+      "eigenschaften": "Parierwaffe; Messerstecherei",
       "skill": "Handgemenge"
     },
     {
@@ -427,7 +427,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Leicht(2); Messerstecherei;",
+      "eigenschaften": "Leicht(2); Messerstecherei",
       "skill": "Handgemenge"
     },
     {
@@ -440,7 +440,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "9",
-      "eigenschaften": "Leicht(2); Rüstungsbrechend; Messerstecherei;",
+      "eigenschaften": "Leicht(2); Rüstungsbrechend; Messerstecherei",
       "skill": "Handgemenge"
     },
     {
@@ -453,7 +453,7 @@
       "lz": "",
       "wm": "-4/-4",
       "haerte": "8",
-      "eigenschaften": "Kopflastig; Stumpf; Zerbrechlich;",
+      "eigenschaften": "Kopflastig; Stumpf; Zerbrechlich",
       "skill": "Hiebwaffen"
     },
     {
@@ -479,7 +479,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Leicht(2); Stumpf; Unzerstörbar;",
+      "eigenschaften": "Leicht(2); Stumpf; Unzerstörbar",
       "skill": "Hiebwaffen"
     },
     {
@@ -505,7 +505,7 @@
       "lz": "",
       "wm": "0/-1",
       "haerte": "9",
-      "eigenschaften": "Kopflastig; Schwer(2); Unberechenbar;",
+      "eigenschaften": "Kopflastig; Schwer(2); Unberechenbar",
       "skill": "Hiebwaffen"
     },
     {
@@ -518,7 +518,7 @@
       "lz": "",
       "wm": "0/-1",
       "haerte": "8",
-      "eigenschaften": "Kopflastig; Schwer(4); Unberechenbar;",
+      "eigenschaften": "Kopflastig; Schwer(4); Unberechenbar",
       "skill": "Hiebwaffen"
     },
     {
@@ -531,7 +531,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Rüstungsbrechend;",
+      "eigenschaften": "Rüstungsbrechend",
       "skill": "Hiebwaffen"
     },
     {
@@ -544,7 +544,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Kopflastig;",
+      "eigenschaften": "Kopflastig",
       "skill": "Hiebwaffen"
     },
     {
@@ -557,7 +557,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "8",
-      "eigenschaften": "Kopflastig; Schwer(2);",
+      "eigenschaften": "Kopflastig; Schwer(2)",
       "skill": "Hiebwaffen"
     },
     {
@@ -570,7 +570,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "8",
-      "eigenschaften": "Kopflastig; Rüstungsbrechend; Schwer(2); Stumpf;",
+      "eigenschaften": "Kopflastig; Rüstungsbrechend; Schwer(2); Stumpf",
       "skill": "Hiebwaffen"
     },
     {
@@ -583,7 +583,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "8",
-      "eigenschaften": "Kopflastig; Rüstungsbrechend;",
+      "eigenschaften": "Kopflastig; Rüstungsbrechend",
       "skill": "Hiebwaffen"
     },
     {
@@ -596,7 +596,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Umklammern(-4); Fernkampfoption; Unberechenbar;",
+      "eigenschaften": "Umklammern(-4); Fernkampfoption; Unberechenbar",
       "skill": "Hiebwaffen"
     },
     {
@@ -609,7 +609,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "9",
-      "eigenschaften": "Rüstungsbrechend;",
+      "eigenschaften": "Rüstungsbrechend",
       "skill": "Hiebwaffen"
     },
     {
@@ -622,7 +622,7 @@
       "lz": "",
       "wm": "-2/-2",
       "haerte": "8",
-      "eigenschaften": "Einschüchternd(2); Kopflastig; Schwer(8); Unberechenbar;",
+      "eigenschaften": "Einschüchternd(2); Kopflastig; Schwer(8); Unberechenbar",
       "skill": "Hiebwaffen"
     },
     {
@@ -635,7 +635,7 @@
       "lz": "",
       "wm": "0/-2",
       "haerte": "10",
-      "eigenschaften": "Fernkampfoption; Rüstungsbrechend; Messerstecherei;",
+      "eigenschaften": "Fernkampfoption; Rüstungsbrechend; Messerstecherei",
       "skill": "Hiebwaffen"
     },
     {
@@ -648,7 +648,7 @@
       "lz": "",
       "wm": "-3/-4",
       "haerte": "10",
-      "eigenschaften": "Zerbrechlich;",
+      "eigenschaften": "Zerbrechlich",
       "skill": "Klingenwaffen"
     },
     {
@@ -661,7 +661,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "7",
-      "eigenschaften": "Stumpf;",
+      "eigenschaften": "Stumpf",
       "skill": "Klingenwaffen"
     },
     {
@@ -674,7 +674,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Wendig;",
+      "eigenschaften": "Wendig",
       "skill": "Klingenwaffen"
     },
     {
@@ -687,7 +687,7 @@
       "lz": "",
       "wm": "-1/-1",
       "haerte": "8",
-      "eigenschaften": "Kopflastig; Schwer(4);",
+      "eigenschaften": "Kopflastig; Schwer(4)",
       "skill": "Klingenwaffen"
     },
     {
@@ -700,7 +700,7 @@
       "lz": "",
       "wm": "0/-1",
       "haerte": "11",
-      "eigenschaften": "Kopflastig;",
+      "eigenschaften": "Kopflastig",
       "skill": "Klingenwaffen"
     },
     {
@@ -713,7 +713,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Leicht(2);",
+      "eigenschaften": "Leicht(2)",
       "skill": "Klingenwaffen"
     },
     {
@@ -726,7 +726,7 @@
       "lz": "",
       "wm": "1/0",
       "haerte": "9",
-      "eigenschaften": "Kopflastig;",
+      "eigenschaften": "Kopflastig",
       "skill": "Klingenwaffen"
     },
     {
@@ -739,7 +739,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Messerstecherei; Wendig;",
+      "eigenschaften": "Messerstecherei; Wendig",
       "skill": "Klingenwaffen"
     },
     {
@@ -752,7 +752,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Leicht(1);",
+      "eigenschaften": "Leicht(1)",
       "skill": "Klingenwaffen"
     },
     {
@@ -778,7 +778,7 @@
       "lz": "",
       "wm": "2/0",
       "haerte": "6",
-      "eigenschaften": "Leicht(1); Wendig;",
+      "eigenschaften": "Leicht(1); Wendig",
       "skill": "Klingenwaffen"
     },
     {
@@ -791,7 +791,7 @@
       "lz": "",
       "wm": "1/0",
       "haerte": "8",
-      "eigenschaften": "Wendig;",
+      "eigenschaften": "Wendig",
       "skill": "Klingenwaffen"
     },
     {
@@ -804,7 +804,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "11",
-      "eigenschaften": "Rüstungsbrechend;",
+      "eigenschaften": "Rüstungsbrechend",
       "skill": "Klingenwaffen"
     },
     {
@@ -830,7 +830,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "8",
-      "eigenschaften": "Einschüchternd(4); Kopflastig;",
+      "eigenschaften": "Einschüchternd(4); Kopflastig",
       "skill": "Klingenwaffen"
     },
     {
@@ -843,7 +843,7 @@
       "lz": "",
       "wm": "1/1",
       "haerte": "10",
-      "eigenschaften": "Wendig;",
+      "eigenschaften": "Wendig",
       "skill": "Klingenwaffen"
     },
     {
@@ -856,7 +856,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "; Stumpf; Zerbrechlich;",
+      "eigenschaften": "Stumpf; Zerbrechlich",
       "skill": "Handgemenge"
     },
     {
@@ -869,7 +869,7 @@
       "lz": "",
       "wm": "0/1",
       "haerte": "7",
-      "eigenschaften": "Leicht(1); Parierwaffe; Stumpf;",
+      "eigenschaften": "Leicht(1); Parierwaffe; Stumpf",
       "skill": "Handgemenge"
     },
     {
@@ -882,7 +882,7 @@
       "lz": "",
       "wm": "0/3",
       "haerte": "12",
-      "eigenschaften": "Parierwaffe; Stumpf;",
+      "eigenschaften": "Parierwaffe; Stumpf",
       "skill": "Handgemenge"
     },
     {
@@ -895,7 +895,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "9",
-      "eigenschaften": "Leicht(4); Stumpf;",
+      "eigenschaften": "Leicht(4); Stumpf",
       "skill": "Handgemenge"
     },
     {
@@ -908,7 +908,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Fernkampfoption; Messerstecherei;",
+      "eigenschaften": "Fernkampfoption; Messerstecherei",
       "skill": "Handgemenge"
     },
     {
@@ -921,7 +921,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "7",
-      "eigenschaften": "Messerstecherei;",
+      "eigenschaften": "Messerstecherei",
       "skill": "Handgemenge"
     },
     {
@@ -934,7 +934,7 @@
       "lz": "",
       "wm": "-6/0",
       "haerte": "9",
-      "eigenschaften": "Improvisiert; Messerstecherei; Zerbrechlich;",
+      "eigenschaften": "Messerstecherei; Zerbrechlich",
       "skill": "Wurfwaffen"
     },
     {
@@ -947,7 +947,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "3",
-      "eigenschaften": "Leicht(4); Umklammern −2, 12;",
+      "eigenschaften": "Leicht(4); Umklammern(−2, 12)",
       "skill": "Wurfwaffen"
     },
     {
@@ -960,7 +960,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "2",
-      "eigenschaften": "Leicht(4); Umklammern −2, 12;",
+      "eigenschaften": "Leicht(4); Umklammern(−2, 12)",
       "skill": "Wurfwaffen"
     },
     {
@@ -986,7 +986,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "5",
-      "eigenschaften": "Umklammern −4, 16; Leicht(4);",
+      "eigenschaften": "Umklammern −4, 16; Leicht(4)",
       "skill": "Wurfwaffen"
     },
     {
@@ -999,7 +999,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "9",
-      "eigenschaften": "Messerstecherei;",
+      "eigenschaften": "Messerstecherei",
       "skill": "Wurfwaffen"
     },
     {
@@ -1012,7 +1012,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "8",
-      "eigenschaften": "Leicht(2); Messerstecherei;",
+      "eigenschaften": "Leicht(2); Messerstecherei",
       "skill": "Wurfwaffen"
     },
     {
@@ -1025,7 +1025,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "7",
-      "eigenschaften": "Niederwerfen;",
+      "eigenschaften": "Niederwerfen",
       "skill": "Wurfwaffen"
     },
     {
@@ -1038,7 +1038,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "4",
-      "eigenschaften": "Umklammern −4, 12; Leicht(4);",
+      "eigenschaften": "Umklammern −4, 12; Leicht(4)",
       "skill": "Wurfwaffen"
     },
     {
@@ -1051,7 +1051,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "8",
-      "eigenschaften": "Messerstecherei;",
+      "eigenschaften": "Messerstecherei",
       "skill": "Wurfwaffen"
     },
     {
@@ -1064,7 +1064,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Leicht(2); Messerstecherei;",
+      "eigenschaften": "Leicht(2); Messerstecherei",
       "skill": "Wurfwaffen"
     },
     {
@@ -1077,7 +1077,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "7",
-      "eigenschaften": "Leicht(2); Stumpf;",
+      "eigenschaften": "Leicht(2); Stumpf",
       "skill": "Wurfwaffen"
     },
     {
@@ -1090,7 +1090,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Leicht(2); Messerstecherei;",
+      "eigenschaften": "Leicht(2); Messerstecherei",
       "skill": "Wurfwaffen"
     },
     {
@@ -1103,7 +1103,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "8",
-      "eigenschaften": "Messerstecherei;",
+      "eigenschaften": "Messerstecherei",
       "skill": "Wurfwaffen"
     },
     {
@@ -1116,7 +1116,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Hylailer Feuer;",
+      "eigenschaften": "",
       "skill": "Wurfwaffen"
     },
     {
@@ -1129,7 +1129,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Umklammern −4; Phalanx; Unberechenbar;",
+      "eigenschaften": "Umklammern −4; Phalanx; Unberechenbar",
       "skill": "Wurfwaffen"
     },
     {
@@ -1142,7 +1142,7 @@
       "lz": "x",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Feuerwaffe; Rüstungsbrechend; Messerstecherei;",
+      "eigenschaften": "Feuerwaffe; Rüstungsbrechend; Messerstecherei",
       "skill": "Feuerwaffen"
     },
     {
@@ -1155,7 +1155,7 @@
       "lz": "x",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Leicht(2); Feuerwaffe; Messerstecherei;",
+      "eigenschaften": "Leicht(2); Feuerwaffe; Messerstecherei",
       "skill": "Feuerwaffen"
     },
     {
@@ -1168,7 +1168,7 @@
       "lz": "x",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Leicht(2); Feuerwaffe;",
+      "eigenschaften": "Leicht(2); Feuerwaffe",
       "skill": "Feuerwaffen"
     },
     {
@@ -1181,7 +1181,7 @@
       "lz": "x",
       "wm": "0/0",
       "haerte": "10",
-      "eigenschaften": "Feuerwaffe; Rüstungsbrechend;",
+      "eigenschaften": "Feuerwaffe; Rüstungsbrechend",
       "skill": "Feuerwaffen"
     },
     {
@@ -1194,7 +1194,7 @@
       "lz": "x",
       "wm": "-4/0",
       "haerte": "10",
-      "eigenschaften": "Ausweiden; Feuerwaffe;",
+      "eigenschaften": "Ausweiden; Feuerwaffe",
       "skill": "Feuerwaffen"
     },
     {
@@ -1207,7 +1207,7 @@
       "lz": "x",
       "wm": "-4/0",
       "haerte": "10",
-      "eigenschaften": "Improvisiert; Feuerwaffe; Zerbrechlich; Zweihändig",
+      "eigenschaften": "Feuerwaffe; Zerbrechlich; Zweihändig",
       "skill": "Feuerwaffen"
     },
     {
@@ -1298,7 +1298,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "5",
-      "eigenschaften": "Niederwerfen;",
+      "eigenschaften": "Niederwerfen",
       "skill": "Stangenwaffen"
     },
     {
@@ -1311,7 +1311,7 @@
       "lz": "",
       "wm": "-4/0",
       "haerte": "10",
-      "eigenschaften": "Improvisiert; Schild; Schwer(2); Stumpf; Zerbrechlich;",
+      "eigenschaften": "Schild; Schwer(2); Stumpf; Zerbrechlich",
       "skill": "Handgemenge"
     },
     {
@@ -1324,7 +1324,7 @@
       "lz": "",
       "wm": "-2/2",
       "haerte": "10",
-      "eigenschaften": "Volle Deckung statt halber Deckung; Schild; Schwer(4); Stumpf;",
+      "eigenschaften": "Schild; Schwer(4); Stumpf",
       "skill": "Handgemenge"
     },
     {
@@ -1337,7 +1337,7 @@
       "lz": "",
       "wm": "-1/1",
       "haerte": "8",
-      "eigenschaften": "Schild; Stumpf;",
+      "eigenschaften": "Schild; Stumpf",
       "skill": "Handgemenge"
     },
     {
@@ -1350,7 +1350,7 @@
       "lz": "",
       "wm": "-1/1",
       "haerte": "5",
-      "eigenschaften": "Schild; Stumpf;",
+      "eigenschaften": "Schild; Stumpf",
       "skill": "Handgemenge"
     },
     {
@@ -1363,7 +1363,7 @@
       "lz": "",
       "wm": "-2/2",
       "haerte": "7",
-      "eigenschaften": "Schild; Schwer(2); Stumpf;",
+      "eigenschaften": "Schild; Schwer(2); Stumpf",
       "skill": "Handgemenge"
     },
     {
@@ -1376,7 +1376,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "4",
-      "eigenschaften": "Schwer(1);",
+      "eigenschaften": "Schwer(1)",
       "skill": "Wurfwaffen"
     },
     {
@@ -1389,7 +1389,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "3",
-      "eigenschaften": "Leicht(2);",
+      "eigenschaften": "Leicht(2)",
       "skill": "Wurfwaffen"
     },
     {
@@ -1402,7 +1402,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "5",
-      "eigenschaften": "Schwer(1);",
+      "eigenschaften": "Schwer(1)",
       "skill": "Wurfwaffen"
     },
     {
@@ -1415,7 +1415,7 @@
       "lz": "",
       "wm": "-4/-2",
       "haerte": "5",
-      "eigenschaften": "Phalanx; Zerbrechlich;",
+      "eigenschaften": "Phalanx; Zerbrechlich",
       "skill": "Stangenwaffen"
     },
     {
@@ -1461,13 +1461,13 @@
       "row": 115,
       "talent": "Stangenwaffen",
       "name": "Efferdbart",
-      "k": "10",
+      "k": "14",
       "tp": "2W6+2",
       "rw": "2",
       "lz": "",
       "wm": "0/0",
       "haerte": "5",
-      "eigenschaften": "Niederwerfen; Geweiht; Fernkampfoption: Efferdbart (Wurfwaffe);",
+      "eigenschaften": "Niederwerfen; Geweiht; Fernkampfoption: Efferdbart (Wurfwaffe); Fernkampfoption",
       "skill": "Stangenwaffen"
     },
     {
@@ -1558,7 +1558,7 @@
       "lz": "",
       "wm": "-1/0",
       "haerte": "6",
-      "eigenschaften": "Fernkampfoption; Phalanx;",
+      "eigenschaften": "Fernkampfoption; Phalanx",
       "skill": "Stangenwaffen"
     },
     {
@@ -1571,7 +1571,7 @@
       "lz": "",
       "wm": "-2/-4",
       "haerte": "8",
-      "eigenschaften": "; Kopflastig; Rüstungsbrechend; Schwer(12); Zweihändig",
+      "eigenschaften": "Kopflastig; Rüstungsbrechend; Schwer(12); Zweihändig",
       "skill": "Stangenwaffen"
     },
     {
@@ -1662,7 +1662,7 @@
       "lz": "",
       "wm": "-2/-2",
       "haerte": "7",
-      "eigenschaften": "Niederwerfen; Reittier ;",
+      "eigenschaften": "Niederwerfen; Reittier",
       "skill": "Fortbewegungsmittel"
     },
     {
@@ -1675,7 +1675,7 @@
       "lz": "",
       "wm": "-2/-2",
       "haerte": "7",
-      "eigenschaften": "Niederwerfen; Reittier ;",
+      "eigenschaften": "Niederwerfen; Reittier",
       "skill": "Fortbewegungsmittel"
     },
     {
@@ -1688,7 +1688,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "6",
-      "eigenschaften": "Umklammern();",
+      "eigenschaften": "Umklammern()",
       "skill": "Derekunde"
     },
     {
@@ -1701,7 +1701,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "16",
-      "eigenschaften": ";",
+      "eigenschaften": "",
       "skill": "Derekunde"
     },
     {
@@ -1714,7 +1714,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "14",
-      "eigenschaften": "; Schwer(2);",
+      "eigenschaften": "Schwer(2)",
       "skill": "Derekunde"
     },
     {
@@ -1727,7 +1727,7 @@
       "lz": "",
       "wm": "0/-2",
       "haerte": "8",
-      "eigenschaften": "kein Malus als Nebenwaffe; Einschüchternd(4); Schwer(2); Unberechenbar;",
+      "eigenschaften": "kein Malus als Nebenwaffe; Einschüchternd(4); Schwer(2); Unberechenbar",
       "skill": "Derekunde"
     },
     {
@@ -1740,7 +1740,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "18",
-      "eigenschaften": "; Einschüchternd(4); Rüstungsbrechend; Schwer(6); Unberechenbar;",
+      "eigenschaften": "Einschüchternd(4); Rüstungsbrechend; Schwer(6); Unberechenbar",
       "skill": "Derekunde"
     },
     {
@@ -1753,7 +1753,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "14",
-      "eigenschaften": "Einschüchternd(2); Unberechenbar;",
+      "eigenschaften": "Einschüchternd(2); Unberechenbar",
       "skill": "Derekunde"
     },
     {
@@ -1766,7 +1766,7 @@
       "lz": "",
       "wm": "-3/2",
       "haerte": "8",
-      "eigenschaften": "; Einschüchternd(1); Schmerzend(1); Wendig;",
+      "eigenschaften": "Einschüchternd(1); Schmerzend(1); Wendig",
       "skill": "Derekunde"
     },
     {
@@ -1779,7 +1779,7 @@
       "lz": "",
       "wm": "2/2",
       "haerte": "8",
-      "eigenschaften": "; Reittier ;",
+      "eigenschaften": "Reittier",
       "skill": "Fortbewegungsmittel"
     },
     {
@@ -1792,7 +1792,7 @@
       "lz": "",
       "wm": "-4/0",
       "haerte": "5",
-      "eigenschaften": "Zerbrechlich;",
+      "eigenschaften": "Zerbrechlich",
       "skill": "Wurfwaffen"
     },
     {
@@ -1805,7 +1805,7 @@
       "lz": "",
       "wm": "0/0",
       "haerte": "6",
-      "eigenschaften": "Schwer(2);",
+      "eigenschaften": "Schwer(2)",
       "skill": "Wurfwaffen"
     },
     {
@@ -1825,13 +1825,13 @@
       "row": 143,
       "talent": "Wurfspeere",
       "name": "Efferdbart (Wurfwaffe)",
-      "k": "12",
+      "k": "14",
       "tp": "2W6+2",
       "rw": "16",
       "lz": "",
       "wm": "0/0",
       "haerte": "6",
-      "eigenschaften": "Niederwerfen;",
+      "eigenschaften": "Niederwerfen; Geweiht; Fernkampfoption",
       "skill": "Wurfwaffen"
     },
     {
@@ -2095,5 +2095,11 @@
       "skill": "Klingenwaffen"
     }
   ],
-  "skipped": []
+  "skipped": [
+    {
+      "row": 164,
+      "name": "(ohne Namen)",
+      "reason": "Talentgruppe oder Name fehlt"
+    }
+  ]
 }

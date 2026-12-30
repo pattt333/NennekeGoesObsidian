@@ -53,7 +53,7 @@ tags:
 
 | **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Improvisierter Diskus** | 0 | 2W6+-1 | 16 | -4/0 | 8 | Improvisiert, Schwer(2), Zerbrechlich |
+| **Improvisierter Diskus** | 0 | 2W6+-1 | 16 | -4/0 | 8 | Schwer(2), Zerbrechlich |
 | **Diskus** | 8 | 2W6+0 | 16 | 0/0 | 7 |  |
 | **Jagddiskus** | 10 | 2W6+1 | 16 | 0/0 | 7 | Rüstungsbrechend, Stumpf |
 | **Kampfdiskus** | 12 | 4W6+0 | 16 | -1/0 | 8 | Rüstungsbrechend, Schwer(8) |
@@ -64,7 +64,7 @@ tags:
 
 | **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Improvisierter Dolch** | 0 | 1W6+3 | 0 | -4/-4 | 7 | Improvisiert, Leicht(1), Messerstecherei, Zerbrechlich |
+| **Improvisierter Dolch** | 0 | 1W6+3 | 0 | -4/-4 | 7 | Leicht(1), Messerstecherei, Zerbrechlich |
 | **Bock (Parierwaffe)** | 6 | 1W6+2 | 0 | 0/0 | 11 | Parierwaffe, Stumpf |
 | **Buckler (Parierwaffe)** | 6 | 1W6+2 | 0 | 0/0 | 11 | Parierwaffe, Stumpf |
 | **Mengbilar** | 6 | 1W6+1 | 0 | 0/0 | 5 | Waffengifte: Giftstufe +4, Dauer +1 Intervall, Zerbrechlich |
@@ -141,9 +141,9 @@ tags:
 
 | **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Improvisierte Wurfwaffe** | 0 | 1W6+2 | 4 | -6/0 | 9 | Improvisiert, Messerstecherei, Zerbrechlich |
-| **Fledermaus** | 2 | - | 8 | 0/0 | 3 | Leicht(4), Umklammern −2, 12 |
-| **Lasso** | 3 | - | 4 | 0/0 | 2 | Leicht(4), Umklammern −2, 12 |
+| **Improvisierte Wurfwaffe** | 0 | 1W6+2 | 4 | -6/0 | 9 | Messerstecherei, Zerbrechlich |
+| **Fledermaus** | 2 | - | 8 | 0/0 | 3 | Leicht(4), Umklammern(−2, 12) |
+| **Lasso** | 3 | - | 4 | 0/0 | 2 | Leicht(4), Umklammern(−2, 12) |
 | **Schweres Wurfnetz** | 4 | - | 2 | 0/0 | 6 | Umklammern −8, 16, Zweihändig |
 | **Wurfnetz** | 7 | - | 2 | 0/0 | 5 | Umklammern −4, 16, Leicht(4) |
 | **Dolch (Wurfwaffe)** | 8 | 1W6+2 | 4 | 0/0 | 9 | Messerstecherei |
@@ -155,7 +155,7 @@ tags:
 | **Wurfkeule** | 10 | 1W6+4 | 8 | 0/0 | 7 | Leicht(2), Stumpf |
 | **Borndorn (Wurfwaffe)** | 12 | 1W6+4 | 4 | 0/0 | 10 | Leicht(2), Messerstecherei |
 | **Schneidzahn** | 12 | 2W6+2 | 8 | 0/0 | 8 | Messerstecherei |
-| **Granatapfel** | 14 | 3W6+2 | 8 | 0/0 | 10 | Hylailer Feuer |
+| **Granatapfel** | 14 | 3W6+2 | 8 | 0/0 | 10 |  |
 | **Palmviper (Kurze Wurfwaffen)** | 12 | 2W6+0 | 4 | 0/0 | 10 | Umklammern −4, Phalanx, Unberechenbar |
 
 <a id="talent-0c9b83e05f8cc99f"></a>
@@ -176,7 +176,7 @@ tags:
 
 | **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Improvisiserte Feuerwaffe** | 0 | 3W6+0 | 16 | -4/0 | 10 | Ladezeit: x, Improvisiert, Feuerwaffe, Zerbrechlich, Zweihändig |
+| **Improvisiserte Feuerwaffe** | 0 | 3W6+0 | 16 | -4/0 | 10 | Ladezeit: x, Feuerwaffe, Zerbrechlich, Zweihändig |
 | **Doppelläufer** | 10 | 3W6+1 | 16 | 0/0 | 10 | Ladezeit: x, Ladezeit für Magazinwechsel/Magazin(2), Leicht(2) für 2 Schuss aus Magazin, Feuerwaffe, Zweihändig |
 | **Dragoner-Karabiner** | 10 | 2W6+4 | 32 | 0/0 | 10 | Ladezeit: x, Leicht(4), Feuerwaffe, Zweihändig |
 | **Feuerlanze** | 10 | 3W6+3 | 16 | 0/0 | 10 | Ladezeit: x, Feuerwaffe, Phalanx, Zweihändig |
@@ -198,8 +198,8 @@ tags:
 
 | **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Improvisierter Schild** | 0 | 1W6+1 | 0 | -4/0 | 10 | Improvisiert, Schild, Schwer(2), Stumpf, Zerbrechlich |
-| **Turmschild** | 3 | 1W6+-1 | 0 | -2/2 | 10 | Volle Deckung statt halber Deckung, Schild, Schwer(4), Stumpf |
+| **Improvisierter Schild** | 0 | 1W6+1 | 0 | -4/0 | 10 | Schild, Schwer(2), Stumpf, Zerbrechlich |
+| **Turmschild** | 3 | 1W6+-1 | 0 | -2/2 | 10 | Schild, Schwer(4), Stumpf |
 | **Holzschild** | 6 | 1W6+0 | 0 | -1/1 | 8 | Schild, Stumpf |
 | **Lederschild** | 6 | 1W6+0 | 0 | -1/1 | 5 | Schild, Stumpf |
 | **Großschild** | 9 | 2W6+0 | 0 | -2/2 | 7 | Schild, Schwer(2), Stumpf |
@@ -224,7 +224,7 @@ tags:
 | **Sturmsense** | 8 | 2W6+2 | 2 | 0/0 | 6 | Zweihändig |
 | **Magierstab** | 9 | 1W6+3 | 2 | 0/0 | 10 | Leicht(2), Stumpf, Unzerstörbar, Zweihändig |
 | **Dschadra (als Speer)** | 10 | 2W6+3 | 2 | 0/-1 | 6 |  |
-| **Efferdbart** | 10 | 2W6+2 | 2 | 0/0 | 5 | Niederwerfen, Geweiht, Fernkampfoption: Efferdbart (Wurfwaffe) |
+| **Efferdbart** | 14 | 2W6+2 | 2 | 0/0 | 5 | Niederwerfen, Geweiht, Fernkampfoption: Efferdbart (Wurfwaffe), Fernkampfoption |
 | **Feuerlanze** | 10 | 2W6+2 | 2 | 0/-1 | 10 | Fernkampfoption, Phalanx, Zweihändig |
 | **Hellebarde** | 10 | 2W6+1 | 2 | -1/0 | 7 | Kopflastig, Phalanx, Rüstungsbrechend, Zweihändig |
 | **Jagdspieß** | 10 | 3W6+0 | 2 | 0/-1 | 7 | Wendig, Zweihändig |
@@ -273,7 +273,7 @@ tags:
 | **Holzspeer (Wurfwaffe)** | 0 | 2W6+-2 | 8 | -4/0 | 5 | Zerbrechlich |
 | **Dschadra (Wurfwaffe)** | 10 | 2W6+3 | 8 | 0/0 | 6 | Schwer(2) |
 | **Speer (Wurfwaffe)** | 10 | 2W6+2 | 8 | 0/0 | 6 |  |
-| **Efferdbart (Wurfwaffe)** | 12 | 2W6+2 | 16 | 0/0 | 6 | Niederwerfen |
+| **Efferdbart (Wurfwaffe)** | 14 | 2W6+2 | 16 | 0/0 | 6 | Niederwerfen, Geweiht, Fernkampfoption |
 | **Wurfspeer** | 12 | 3W6+0 | 8 | 0/0 | 5 |  |
 
 <a id="talent-58b46fd633148299"></a>
