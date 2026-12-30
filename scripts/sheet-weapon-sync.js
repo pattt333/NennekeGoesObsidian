@@ -15,7 +15,25 @@ function escapeCell(value) {
   return value.replace(/[\\|*_`~$\[\]<>]/g, '\\$&');
 }
 
-function generate({ values, skills }) {
+function propertyDefinitions(source) {
+  source ??= fs.readFileSync(path.join(__dirname, '../vault/rules/06_kampf/waffen/Waffen.md'), 'utf8');
+  const definitions = new Map();
+  const pattern = /<a id="(wf-[^"]+)"><\/a>\s*\*\*([^*\r\n]+?):\*\*/gu;
+  for (const [, anchor, label] of source.matchAll(pattern)) {
+    const key = propertyKey(label);
+    if (!key) continue;
+    definitions.set(key, definitions.has(key) ? null : anchor);
+  }
+  if (!definitions.size) throw new Error('Keine Waffeneigenschaften gefunden');
+  return definitions;
+}
+
+function propertyKey(value) {
+  const match = /^([^():]+?)(?:\s*\([^()]*\)|\s*:\s*[^()]+)?\s*$/u.exec(value.trim());
+  return match ? match[1].trim().normalize('NFC').toLocaleLowerCase('de') : null;
+}
+
+function generate({ values, skills, definitionsSource }) {
   if (!Array.isArray(values) || !Array.isArray(values[1]) ||
       !header.every((field, i) => {
         const actual = String(values[1][i] ?? '').trim();
@@ -25,6 +43,8 @@ function generate({ values, skills }) {
   }
   const groups = new Map();
   const skipped = [];
+  const unknownProperties = [];
+  const definitions = propertyDefinitions(definitionsSource);
   const profiles = [];
   let weapons = 0;
   for (const [index, raw] of values.entries()) {
@@ -46,7 +66,14 @@ function generate({ values, skills }) {
     if (!groups.has(group)) groups.set(group, new Map());
     const properties = modifiers.split(';').map(item => item.trim()).filter(Boolean);
     if (lz) properties.unshift('Ladezeit: ' + lz);
-    const fields = [k, tp || '-', rw, wm, hardness, properties.join(', ')].map(escapeCell);
+    const renderedProperties = properties.map(property => {
+      const anchor = definitions.get(propertyKey(property));
+      if (anchor) return '[' + escapeCell(property) + '](Waffen.md#' + anchor + ')';
+      unknownProperties.push({ row: index + 1, name, property });
+      return escapeCell(property);
+    });
+    const fields = [k, tp || '-', rw, wm, hardness].map(escapeCell);
+    fields.push(renderedProperties.join(', '));
     groups.get(group).set(key, '| **' + escapeCell(name) + '** | ' + fields.join(' | ') + ' |');
     const skill = String(skills?.[index]?.[0] ?? '').trim();
     const xmlExcluded = !skill || /\/|\bpassend(?:e|er|es)?\b/iu.test(skill);
@@ -62,7 +89,7 @@ function generate({ values, skills }) {
       '| **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |',
       '| --- | --- | --- | --- | --- | --- | --- |', ...profiles.values(), '');
   }
-  return { markdown: lines.join('\n'), report: { groups: [...groups.keys()], weapons, skipped },
+  return { markdown: lines.join('\n'), report: { groups: [...groups.keys()], weapons, skipped, unknownProperties },
     snapshot: { version: 1, weapons: profiles, skipped } };
 }
 

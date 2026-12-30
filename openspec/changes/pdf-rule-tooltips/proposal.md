@@ -5,7 +5,7 @@ Im PDF unterbrechen Regelverweise den Lesefluss: Für Waffeneigenschaften, Vorte
 ## What Changes
 
 - Die PDF-Erstellung wird um automatisch aus den vorhandenen Markdown-Regeln abgeleitete Tooltips für eindeutig zuordenbare Einzelregeln erweitert. Verweise auf große Kapitel und reine Navigation erhalten keine Regeltext-Tooltips.
-- Waffeneigenschaften in den aus Google Sheets erzeugten Waffentabellen werden anhand eindeutiger Namen den vorhandenen Definitionen zugeordnet; Google Sheets bleibt Quelle der Tabellen und Markdown Quelle der Regeltexte.
+- Der Sheet-Synchronisierungslauf verlinkt eindeutig zuordenbare Waffeneigenschaften bereits im erzeugten Markdown auf ihre Definitionen; unbekannte Eigenschaften bleiben erhalten und werden im Prüfbericht des Pull Requests gemeldet. Google Sheets bleibt Quelle der Tabellen und Markdown Quelle der Regeltexte.
 - Uneindeutige, fehlende oder technisch nicht vollständig darstellbare Ziele werden nachvollziehbar gemeldet; bestehende Verweise bleiben benutzbar. Ein kleiner Prototyp klärt zunächst Anzeige und Bedienbarkeit in PDF-Programmen.
 - Die Dokumentation beschreibt die Pflege eindeutiger Regelziele und die Grenzen der Anzeige, insbesondere auf Mobilgeräten. Es werden keine Regelmechaniken geändert.
 

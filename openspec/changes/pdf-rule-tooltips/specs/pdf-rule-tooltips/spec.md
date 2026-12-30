@@ -33,6 +33,14 @@ Der Build SHALL Eigenschaftsnamen aus den erzeugten Waffentabellen anhand eindeu
 - **WHEN** sich eine Eigenschaft nicht eindeutig zuordnen lässt
 - **THEN** bleibt die Waffe in der Tabelle und der Fall wird zur Prüfung gemeldet
 
+#### Scenario: Sheet-Synchronisierung erstellt einen Prüf-PR
+- **WHEN** eine Waffeneigenschaft eindeutig einer Markdown-Definition zugeordnet werden kann
+- **THEN** enthält das erzeugte Markdown einen Link auf diese Definition und bewahrt den angezeigten Namen einschließlich Parametern
+
+#### Scenario: Sheet-Eigenschaft ist nicht zuordenbar
+- **WHEN** eine Eigenschaft nicht eindeutig zugeordnet werden kann
+- **THEN** bleibt sie im erzeugten Markdown unverändert lesbar und wird im Prüfbericht des PR gemeldet
+
 ### Requirement: Unsichere Zuordnungen melden
 Der Build SHALL fehlende, mehrdeutige oder nicht zuverlässig vollständig darstellbare Tooltip-Ziele mit ausreichendem Kontext melden und SHALL keine erfundenen oder irreführend unvollständigen Regeltexte ausgeben. Bereits vorhandene Links SHALL erhalten bleiben.
 

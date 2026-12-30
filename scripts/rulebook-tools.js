@@ -7,6 +7,9 @@ const fs = require("fs");
 const os = require("os");
 const path = require("path");
 const { spawnSync } = require("child_process");
+const { resolveRuleTooltips, tooltipKey } = require("./pdf-rule-tooltip-resolver");
+const { indexAdvantageRows, resolveAdvantageTooltip, insertAdvantageAnchor } = require("./pdf-rule-tooltip-advantages");
+const { ruleTooltipUri, ruleTooltipTargetUri } = require("./pdf-rule-tooltip-writer");
 
 const ROOT = path.resolve(__dirname, "..");
 const VAULT = path.join(ROOT, "vault");
@@ -482,9 +485,96 @@ function extractPdfDesignSection(content) {
   return { content: content.slice(0, first) + content.slice(last + end.length), design };
 }
 
-function buildPdf(root = ROOT) {
+function prepareTooltipContent(content, source, rules, uniqueAnchors, diagnostics, vault = VAULT, advantageFiles = []) {
+  let fence = null;
+  return content.split(/\r?\n/).map(line => {
+    const marker = /^\s{0,3}(`{3,}|~{3,})/.exec(line);
+    if (marker) {
+      if (!fence) fence = marker[1];
+      else if (marker[1][0] === fence[0] && marker[1].length >= fence.length) fence = null;
+      return line;
+    }
+    if (fence) return line;
+    line = line.replace(/^\s*<a id="([^"]+)"><\/a>\s*$/, (original, anchor) =>
+      rules.has(tooltipKey(source, anchor)) && uniqueAnchors.has(anchor) ? `[]{#${anchor}}` : original);
+    function findFile(filePart, wiki) {
+      const direct = resolveTarget(filePart, source, vault);
+      if (direct || !wiki || !filePart) return direct;
+      const wanted = filePart.replace(/\\/g, '/').replace(/\.md$/i, '').toLocaleLowerCase('de');
+      const candidates = new Set([
+        ...[...rules.keys()].map(key => key.slice(0, key.lastIndexOf('#'))),
+        ...advantageFiles.map(item => path.join(vault, item.path)),
+      ].filter(file => {
+        const relative = path.relative(vault, file).replace(/\\/g, '/').replace(/\.md$/i, '').toLocaleLowerCase('de');
+        return relative === wanted || relative.endsWith('/' + wanted);
+      }).map(file => path.normalize(file)));
+      return candidates.size === 1 ? [...candidates][0] : undefined;
+    }
+    function destination(target, label, wiki = false) {
+      if (!target.includes('#') && !/^[a-z][a-z0-9+.-]*:/i.test(target)) {
+        const file = findFile(target, wiki);
+        if (file && /[\\/]07_vorteile[\\/]allgemeine_vorteile[\\/]AV_[^\\/]+\.md$/i.test(file)) {
+          const prefix = file.replace(/\\/g, '/') + '#';
+          const entries = [...rules.keys()].filter(key => key.startsWith(prefix));
+          if (entries.length === 1) {
+            const anchor = entries[0].slice(prefix.length);
+            if (uniqueAnchors.has(anchor)) return ruleTooltipUri(anchor);
+          }
+          diagnostics.push({ source: path.relative(vault, source).replace(/\\/g, '/'), target });
+        }
+        return null;
+      }
+      const match = /^([^#]*)(?:#(.+))$/.exec(target);
+      if (!match) return null;
+      const [, filePart, anchor] = match;
+      if (/^[a-z][a-z0-9+.-]*:/i.test(filePart)) return null;
+      const file = filePart ? findFile(filePart, wiki) : source;
+      if (file && rules.has(tooltipKey(file, anchor)) && uniqueAnchors.has(anchor)) return ruleTooltipUri(anchor);
+      if (file && label && /^(?:kv-|pv-)/.test(anchor)) {
+        const row = resolveAdvantageTooltip(advantageFiles, { path: path.relative(vault, file).replace(/\\/g, '/'), anchor, label });
+        if (row && uniqueAnchors.has(row.anchor)) return ruleTooltipUri(row.anchor);
+      }
+      if (/^(?:wf-|subsubsec-|kv-|pv-|subsec-av-)/.test(anchor)) {
+        diagnostics.push({ source: path.relative(vault, source).replace(/\\/g, '/'), target });
+      }
+      return null;
+    }
+    line = line.replace(/(?<!!)\[([^\]\n]+)\]\(([^)\s]+)\)/g, (original, label, target) => {
+      const resolved = destination(target, label);
+      return resolved ? `[${label}](${resolved})` : original;
+    });
+    line = line.replace(/(?<!!)\[\[([^\]#|]+)#([^\]|]+)(?:\|([^\]]+))?\]\]/g, (original, file, anchor, alias) => {
+      const resolved = destination(`${file}#${anchor}`, alias || anchor, true);
+      return resolved ? `[${alias || anchor}](${resolved})` : original;
+    });
+    line = line.replace(/(?<!!)\[\[([^\]#|]+)(?:\|([^\]]+))?\]\]/g, (original, file, alias) => {
+      const resolved = destination(file, alias, true);
+      return resolved ? `[${alias || file.split('/').pop()}](${resolved})` : original;
+    });
+    line = line.replace(/(<a\s+[^>]*href=["'])([^"']+)(["'])/gi, (original, before, target, after) => {
+      const resolved = destination(target);
+      return resolved ? before + resolved + after : original;
+    });
+    return line.replace(/\[\]\{#([\w-]+)\}/g, (original, anchor) => uniqueAnchors.has(anchor)
+      ? original + '`#box(width: 0pt)[#link("' + ruleTooltipTargetUri(anchor) + '")[#text(fill: rgb("00000000"))[.]]]`{=typst}' : original);
+  }).join('\n');
+}
+
+async function buildPdf(root = ROOT) {
   const { config, files } = resolveConfiguredBook(root);
   const events = resolveBookTree(path.resolve(root, config.entrypoint), VAULT, { pageBreakEvents: true });
+  const tooltipFiles = events.filter(file => typeof file === 'string').map(file => ({ path: file, content: fs.readFileSync(file, 'utf8') }));
+  const rules = resolveRuleTooltips(tooltipFiles);
+  const advantageFiles = tooltipFiles.map(file => ({ path: path.relative(VAULT, file.path).replace(/\\/g, '/'), content: file.content }));
+  const advantageRows = indexAdvantageRows(advantageFiles);
+  const uniqueAnchors = new Map();
+  for (const [key, text] of rules) {
+    const anchor = key.slice(key.lastIndexOf('#') + 1);
+    uniqueAnchors.set(anchor, uniqueAnchors.has(anchor) ? null : text);
+  }
+  for (const [anchor, text] of uniqueAnchors) if (!text) uniqueAnchors.delete(anchor);
+  for (const row of advantageRows) uniqueAnchors.set(row.anchor, row.text);
+  const diagnostics = [];
   if (!config.output) throw new Error("book.yaml is missing output.file.");
   const buildDirectory = path.join(root, "build");
   fs.mkdirSync(buildDirectory, { recursive: true });
@@ -501,9 +591,13 @@ function buildPdf(root = ROOT) {
       chapterBreakPending = true;
       continue;
     }
-    const extracted = extractPdfDesignSection(removeVaultOnlyBlocks(splitFrontmatter(fs.readFileSync(file, "utf8")).body));
+    let rawContent = fs.readFileSync(file, "utf8");
+    const relativePath = path.relative(VAULT, file).replace(/\\/g, '/');
+    for (const row of advantageRows) if (row.path === relativePath) rawContent = insertAdvantageAnchor(rawContent, row);
+    const extracted = extractPdfDesignSection(removeVaultOnlyBlocks(splitFrontmatter(rawContent).body));
     if (extracted.design) designSections.push(extracted.design);
-    const content = preserveIntentionalPdfSpacing(normalizeTableStarts(renderPdfPageBreaks(prepareHtmlTables(extracted.content)))
+    const tooltipContent = prepareTooltipContent(extracted.content, file, rules, uniqueAnchors, diagnostics, VAULT, advantageFiles);
+    const content = preserveIntentionalPdfSpacing(normalizeTableStarts(renderPdfPageBreaks(prepareHtmlTables(tooltipContent)))
       .replace(EMBED_RE, "")
       .replace(/<!--[\s\S]*?-->/g, "")
       .replace(/^\*\*Regelbuchnavigation:\*\*.*$/gm, "")
@@ -528,6 +622,13 @@ function buildPdf(root = ROOT) {
   const result = spawnSync("pandoc", [intermediate, "--from=markdown+raw_html", "--metadata-file", PDF_LAYOUT_METADATA, "--lua-filter", HTML_TABLE_FILTER, "--lua-filter", PDF_TYPOGRAPHY_FILTER, "--lua-filter", WEAPON_TABLE_FILTER, "--lua-filter", HEALTH_SEGMENT_FILTER, "--lua-filter", RULE_EXAMPLE_FILTER, "--output", output, "--toc", "--number-sections", "--top-level-division=chapter", `--pdf-engine=${config.pdfEngine}`, "--metadata", `title=${config.title}`, "--metadata", "lang=de-DE"], { cwd: root, encoding: "utf8" });
   if (result.error) throw new Error(`Could not run pandoc: ${result.error.message}`);
   if (result.status !== 0) throw new Error(result.stderr || "Pandoc PDF build failed.");
+  const { PDFDocument } = require('pdf-lib');
+  const { convertRuleTooltips } = require('./pdf-rule-tooltip-writer');
+  const document = await PDFDocument.load(fs.readFileSync(output));
+  const tooltipCount = convertRuleTooltips(document, uniqueAnchors);
+  fs.writeFileSync(output, await document.save());
+  fs.writeFileSync(path.join(buildDirectory, 'tooltip-report.json'), JSON.stringify({ tooltipCount, unresolved: diagnostics }, null, 2) + '\n');
+  console.log(`PDF: ${tooltipCount} Tooltip-Flächen, ${diagnostics.length} ungeklärte Regelverweise (build/tooltip-report.json).`);
   return { output, files };
 }
 
@@ -626,6 +727,15 @@ function selfTest() {
   assert.match(weaponFilter.stdout, /x: 1\.25in/);
   assert.match(weaponFilter.stdout, /\[A\],\s+#link\("b"\)\[B\]/);
   assert.match(weaponFilter.stdout, /#link\(<waffen-nach-talent>\)\[Tabellen\]/);
+  const weaponAnchors = spawnSync("pandoc", ["--from=markdown+raw_html", "--to=typst", "--lua-filter", WEAPON_TABLE_FILTER], {
+    input: '<a id="wf-leicht"></a>\n\n**Leicht:** Text.\n\n[Leicht](Waffen.md#wf-leicht) [Fehlt](Waffen.md#wf-fehlt) [Anders](Andere.md#wf-leicht)\n',
+    encoding: "utf8",
+  });
+  if (weaponAnchors.error || weaponAnchors.status !== 0) throw new Error(weaponAnchors.stderr || weaponAnchors.error?.message || "Weapon anchor filter test failed.");
+  assert.match(weaponAnchors.stdout, /<wf-leicht>/);
+  assert.match(weaponAnchors.stdout, /#link\(<wf-leicht>\)\[Leicht\]/);
+  assert.match(weaponAnchors.stdout, /#link\("Waffen\.md#wf-fehlt"\)\[Fehlt\]/);
+  assert.match(weaponAnchors.stdout, /#link\("Andere\.md#wf-leicht"\)\[Anders\]/);
   assert.strictEqual(normalizeTableStarts("Text\n| A | B |\n| --- | --- |\n| 1 | 2 |"), "Text\n\n| A | B |\n| --- | --- |\n| 1 | 2 |");
   const htmlTable = '<table>\n<thead><tr><th colspan="2">Position</th><th>Kämpfer</th></tr></thead>\n<tbody><tr><td rowspan="2">Hoch</td><td><strong>Mut</strong><br>Vier</td><td><a href="#probe">Probe</a></td></tr>\n<tr><td><a href="https://example.com">Extern</a></td><td><a href="ziel.md#abschnitt">Datei</a></td></tr></tbody>\n</table>';
   const preparedHtml = prepareHtmlTables(`Vorher\n\n${htmlTable}\n\nNachher`);
@@ -705,17 +815,39 @@ function selfTest() {
   assert.doesNotThrow(() => validateLinks(vault));
   fs.writeFileSync(htmlLinkFile, '<table>\n<tr><td><a href="missing.md">Fehlt</a></td></tr>\n</table>\n');
   assert.throws(() => validateLinks(vault), /HTML link missing\.md/);
+  const tooltipTarget = write('rules/waffen/Waffen.md', '<a id="wf-leicht"></a>\n\n**Leicht:** Text.\n');
+  const tooltipSource = write('rules/waffen/Tabelle.md', '[Leicht](Waffen.md#wf-leicht)\n');
+  const tooltipRules = resolveRuleTooltips([{ path: tooltipTarget, content: fs.readFileSync(tooltipTarget, 'utf8') }]);
+  const tooltipAnchors = new Map([['wf-leicht', 'Leicht: Text.']]);
+  const tooltipDiagnostics = [];
+  assert.match(prepareTooltipContent(fs.readFileSync(tooltipSource, 'utf8'), tooltipSource, tooltipRules, tooltipAnchors, tooltipDiagnostics, vault), /\[Leicht\]\(https:\/\/rule-tooltip\.invalid\/wf-leicht\)/);
+  assert.match(prepareTooltipContent(fs.readFileSync(tooltipTarget, 'utf8'), tooltipTarget, tooltipRules, tooltipAnchors, tooltipDiagnostics, vault), /\[\]\{#wf-leicht\}/);
+  assert.equal(tooltipDiagnostics.length, 0);
+  const wikiSource = write('rules/anders/Quelle.md', '');
+  assert.ok(prepareTooltipContent('[[Waffen#wf-leicht|Leicht]]', wikiSource, tooltipRules, tooltipAnchors, tooltipDiagnostics, vault).includes(ruleTooltipUri('wf-leicht')));
+  assert.match(prepareTooltipContent('[Unbekannt](Waffen.md#wf-unbekannt)', tooltipSource, tooltipRules, tooltipAnchors, tooltipDiagnostics, vault), /Waffen\.md#wf-unbekannt/);
+  assert.equal(tooltipDiagnostics.length, 1);
+  const advantageText = '<a id="kv-test"></a>\n\n### Vorteile\n\n| **Voraussetzung** | **Vorteil** |\n| --- | --- |\n| Mut 4 | **Gabe** Regeltext |\n';
+  const advantageFile = write('rules/07_vorteile/kampf_vorteile/KV_Test.md', advantageText);
+  const advantageSource = write('rules/07_vorteile/kampf_vorteile/Verweis.md', '[Gabe](KV_Test.md#kv-test)');
+  const advantageFiles = [{path: 'rules/07_vorteile/kampf_vorteile/KV_Test.md', content: advantageText}];
+  const rows = indexAdvantageRows(advantageFiles);
+  const rowAnchors = new Map(rows.map(row => [row.anchor, row.text]));
+  const linkedAdvantage = prepareTooltipContent('[Gabe](KV_Test.md#kv-test)', advantageSource, new Map(), rowAnchors, [], vault, advantageFiles);
+  assert.ok(linkedAdvantage.includes(ruleTooltipUri(rows[0].anchor)));
+  const anchoredAdvantage = prepareTooltipContent(insertAdvantageAnchor(fs.readFileSync(advantageFile, 'utf8'), rows[0]), advantageFile, new Map(), rowAnchors, [], vault, advantageFiles);
+  assert.ok(anchoredAdvantage.includes(ruleTooltipTargetUri(rows[0].anchor)));
   fs.rmSync(temporary, { recursive: true, force: true });
 }
 
-function main() {
+async function main() {
   const command = process.argv[2];
   try {
     if (command === "assign-ids") console.log(`Updated ${assignIds().length} rule notes.`);
     else if (command === "validate") console.log(`Validated ${validateMetadata()} IDs and ${validateLinks()} links.`);
     else if (command === "resolve-book") console.log(resolveConfiguredBook().files.map(file => path.relative(ROOT, file).replace(/\\/g, "/")).join("\n"));
     else if (command === "build-pdf") {
-      const result = buildPdf();
+      const result = await buildPdf();
       console.log(`Built ${path.relative(ROOT, result.output)} from ${result.files.length} Markdown files.`);
     } else if (command === "export-rag") console.log(`Exported ${exportRag()} citation records.`);
     else if (command === "self-test") { selfTest(); console.log("Rulebook tool tests passed."); }
@@ -728,4 +860,4 @@ function main() {
 
 if (require.main === module) main();
 
-module.exports = { assignIds, buildPdf, exportRag, normalizeTableStarts, prepareHtmlTables, resolveBookTree, validateLinks, validateMetadata };
+module.exports = { assignIds, buildPdf, exportRag, normalizeTableStarts, prepareHtmlTables, prepareTooltipContent, resolveBookTree, validateLinks, validateMetadata };

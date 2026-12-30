@@ -16,7 +16,14 @@
     "xml:anchors": "node scripts/xml-anchor-inventory.js",
     "xml:test": "node --test scripts/xml-database.test.js scripts/xml-rule-map.test.cjs scripts/xml-sync.test.js scripts/xml-workflow.test.js scripts/xml-sheet-weapons.test.js scripts/xml-weapon-values.test.js scripts/xml-weapon-replace.test.js scripts/xml-weapon-build.test.js"
   },
-  "keywords": ["docsify", "documentation", "ttrpg"],
+  "keywords": [
+    "docsify",
+    "documentation",
+    "ttrpg"
+  ],
   "author": "",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "pdf-lib": "1.17.1"
+  }
 }
