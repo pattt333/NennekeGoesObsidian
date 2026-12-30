@@ -7,4 +7,4 @@
 
 - [x] 2.1 Buchreihenfolge und PDF-Link gezielt testen; `npm run validate:links`, `npm run validate:orphans`, `npm run rulebook:test` und strenge OpenSpec-Validierung durchführen.
 - [x] 2.2 PDF-Anhang und Inhaltsverzeichnis anhand eines repräsentativen Builds prüfen; Docsify-Vorschau nur bei geänderter Docsify-Präsentation.
-- [ ] 2.3 Diff prüfen und nach bestandenen Prüfungen automatisch committen.
+- [x] 2.3 Diff prüfen und nach bestandenen Prüfungen automatisch committen.
