@@ -174,7 +174,7 @@ tags:
 
 | **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Doppelläufer** | 6 | 3W6+1 | 16 | 0/0 | 10 | [Ladezeit: 2KR](Waffen.md#wf-ladezeit), [Magazin(2 Kugeln)](Waffen.md#wf-magazin), [Leicht(2)](Waffen.md#wf-leicht), [Feuerwaffe](Waffen.md#wf-feuerwaffe), [Zweihändig](Waffen.md#wf-zweihandig) |
+| **Doppelläufer** | 10 | 3W6+1 | 16 | 0/0 | 10 | [Ladezeit: 1KR](Waffen.md#wf-ladezeit), [Magazin(2 Kugeln)](Waffen.md#wf-magazin), [Leicht(2)](Waffen.md#wf-leicht), [Feuerwaffe](Waffen.md#wf-feuerwaffe), [Zweihändig](Waffen.md#wf-zweihandig) |
 | **Dragoner-Karabiner** | 10 | 2W6+4 | 32 | 0/0 | 10 | [Ladezeit: 1KR](Waffen.md#wf-ladezeit), [Leicht(4)](Waffen.md#wf-leicht), [Feuerwaffe](Waffen.md#wf-feuerwaffe), [Zweihändig](Waffen.md#wf-zweihandig) |
 | **Feuerlanze (Fernkampf)** | 8 | 3W6+1 | 16 | 0/0 | 10 | [Ladezeit: 1KR](Waffen.md#wf-ladezeit), [Feuerwaffe](Waffen.md#wf-feuerwaffe), [Phalanx](Waffen.md#wf-phalanx), [Zweihändig](Waffen.md#wf-zweihandig) |
 | **Improvisiserte Feuerwaffe** | 0 | 3W6+0 | 16 | -4/0 | 10 | [Ladezeit: 1KR](Waffen.md#wf-ladezeit), [Improvisiert](Waffen.md#wf-improvisiert), [Feuerwaffe](Waffen.md#wf-feuerwaffe), [Zerbrechlich](Waffen.md#wf-zerbrechlich), [Zweihändig](Waffen.md#wf-zweihandig) |
