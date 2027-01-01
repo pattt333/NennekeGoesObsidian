@@ -65,8 +65,13 @@ function buildWeapons(entries, snapshot) {
     if (!ranged && !meleeSkills.has(skill) && !(skill === 'Derekunde' && previous?.fields.fk === '0'))
       throw new Error('Unklarer Kampfmodus: ' + name);
     const values = weaponValues(profile, {ranged});
-    if (values.issues.length || !['', 'x'].includes(profile.lz))
-      throw new Error('Ungültige Waffenwerte in Zeile ' + row + ': ' + values.issues.join(', '));
+    const reload = profile.lz.trim();
+    const rounds = /^([1-9]\d*)\s*KR$/iu.exec(reload);
+    if (values.issues.length || (reload !== '' && reload.toLowerCase() !== 'x' && !rounds))
+      throw new Error('Ungültige Waffenwerte in Zeile ' + row + ': ' +
+        [...values.issues, ...(reload !== '' && reload.toLowerCase() !== 'x' && !rounds ? ['Ladezeit nicht übertragbar: ' + reload] : [])].join(', '));
+    if (rounds && Number(rounds[1]) !== 1)
+      issues.push(name + ' (Sheet-Zeile ' + row + '): Ladezeit ' + reload + ' widerspricht der bestätigten Regel; XML-Vorschlag: Ladezeit (1KR)');
     const fields = {
       ...previous?.fields, name, ...values.fields, fertigkeit: skill,
       talent: previous?.fields.talent ?? talent, kampfstile: previous?.fields.kampfstile ?? '',
@@ -74,7 +79,17 @@ function buildWeapons(entries, snapshot) {
     };
     if (ranged) fields.lz = previous?.fields.lz ?? '0';
     const properties = profile.eigenschaften.split(/;(?![^()]*\))/u).map(value => value.trim()).filter(Boolean);
-    if (profile.lz === 'x' && !properties.includes('Ladezeit')) properties.push('Ladezeit');
+    if (reload) {
+      const reloadProperty = /^Ladezeit(?:\s*\(\s*([1-9]\d*)\s*KR\s*\))?$/iu;
+      for (let i = properties.length - 1; i >= 0; i--) {
+        const existingReload = reloadProperty.exec(properties[i]);
+        if (!existingReload) continue;
+        if (existingReload[1] && Number(existingReload[1]) !== 1)
+          issues.push(name + ' (Sheet-Zeile ' + row + '): Eigenschaft ' + properties[i] + ' widerspricht der bestätigten Regel; XML-Vorschlag: Ladezeit (1KR)');
+        properties.splice(i, 1);
+      }
+      properties.push('Ladezeit (1KR)');
+    }
     weapons.push({fields, text: properties.join(', '), profile, previous});
   }
   for (const weapon of weapons) {
