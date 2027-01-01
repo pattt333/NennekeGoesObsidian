@@ -69,11 +69,6 @@
       "property": "Waffengifte: Giftstufe +4, Dauer +1 Intervall"
     },
     {
-      "row": 70,
-      "name": "Unbewaffnet",
-      "property": "kein Malus als Nebenwaffe"
-    },
-    {
       "row": 74,
       "name": "Fledermaus",
       "property": "Umklammern(−4)"
@@ -177,16 +172,6 @@
       "row": 132,
       "name": "Jagdhund (Fernkampf)",
       "property": "Umklammern(-2)"
-    },
-    {
-      "row": 134,
-      "name": "Kriegshund",
-      "property": "kein Malus als Nebenwaffe"
-    },
-    {
-      "row": 135,
-      "name": "Kriegshund (Fernkampf)",
-      "property": "kein Malus als Nebenwaffe"
     },
     {
       "row": 137,
