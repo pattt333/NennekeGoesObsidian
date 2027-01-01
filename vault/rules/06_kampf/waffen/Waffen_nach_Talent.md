@@ -64,9 +64,9 @@ tags:
 | --- | --- | --- | --- | --- | --- | --- |
 | **Basiliskenzunge** | 8 | 2W6+0 | 0 | 0/0 | 7 |  |
 | **Bock** | 8 | 1W6+2 | 0 | 0/0 | 11 | [Parierwaffe](Waffen.md#wf-parierwaffe), [Schild](Waffen.md#wf-schild), [Stumpf](Waffen.md#wf-stumpf) |
-| **Borndorn** | 12 | 1W6+4 | 0 | 0/0 | 10 | [Leicht(0)](Waffen.md#wf-leicht), Fernkampfoption (Borndorn (Fernkampf)), [Messerstecherei](Waffen.md#wf-messerstecherei) |
+| **Borndorn** | 12 | 1W6+4 | 0 | 0/0 | 10 | [Leicht(0)](Waffen.md#wf-leicht), [Fernkampfoption (Borndorn (Fernkampf))](Waffen.md#wf-fernkampfoption), [Messerstecherei](Waffen.md#wf-messerstecherei) |
 | **Buckler** | 10 | 1W6+2 | 0 | 0/0 | 11 | [Leicht(2)](Waffen.md#wf-leicht), [Parierwaffe](Waffen.md#wf-parierwaffe), [Schild](Waffen.md#wf-schild), [Stumpf](Waffen.md#wf-stumpf) |
-| **Dolch** | 10 | 1W6+2 | 0 | 0/0 | 9 | Fernkampfoption (Dolch (Fernkampf)), [Messerstecherei](Waffen.md#wf-messerstecherei) |
+| **Dolch** | 10 | 1W6+2 | 0 | 0/0 | 9 | [Fernkampfoption (Dolch (Fernkampf))](Waffen.md#wf-fernkampfoption), [Messerstecherei](Waffen.md#wf-messerstecherei) |
 | **Drachenzahn** | 10 | 1W6+3 | 0 | 0/0 | 11 | [Leicht(1)](Waffen.md#wf-leicht), [Messerstecherei](Waffen.md#wf-messerstecherei) |
 | **Hakendolch** | 10 | 1W6+3 | 0 | 0/2 | 12 | Binden(-1), [Parierwaffe](Waffen.md#wf-parierwaffe), [Stumpf](Waffen.md#wf-stumpf) |
 | **Improvisierter Dolch** | 0 | 1W6+3 | 0 | -4/-4 | 7 | [Improvisiert](Waffen.md#wf-improvisiert), [Leicht(1)](Waffen.md#wf-leicht), [Messerstecherei](Waffen.md#wf-messerstecherei), [Zerbrechlich](Waffen.md#wf-zerbrechlich) |
@@ -89,13 +89,13 @@ tags:
 | **Morgenstern** | 10 | 3W6+0 | 1 | 0/-1 | 9 | [Kopflastig](Waffen.md#wf-kopflastig), [Schwer(2)](Waffen.md#wf-schwer), [Unberechenbar](Waffen.md#wf-unberechenbar) |
 | **Ochsenherde** | 13 | 5W6+0 | 1 | -2/-2 | 8 | [Einschüchternd(2)](Waffen.md#wf-einschuchternd), [Kopflastig](Waffen.md#wf-kopflastig), [Schwer(8)](Waffen.md#wf-schwer), [Unberechenbar](Waffen.md#wf-unberechenbar) |
 | **Ogerschelle** | 10 | 3W6+1 | 1 | 0/-1 | 8 | [Kopflastig](Waffen.md#wf-kopflastig), [Schwer(4)](Waffen.md#wf-schwer), [Unberechenbar](Waffen.md#wf-unberechenbar) |
-| **Palmviper** | 10 | 2W6+0 | 1 | 0/0 | 10 | Umklammern(-2), Fernkampfoption (Palmviper (Fernkampf)), [Unberechenbar](Waffen.md#wf-unberechenbar) |
+| **Palmviper** | 10 | 2W6+0 | 1 | 0/0 | 10 | Umklammern(-2), [Fernkampfoption (Palmviper (Fernkampf))](Waffen.md#wf-fernkampfoption), [Unberechenbar](Waffen.md#wf-unberechenbar) |
 | **Rabenschnabel** | 12 | 2W6+3 | 1 | 0/0 | 9 | [Rüstungsbrechend](Waffen.md#wf-rustungsbrechend) |
 | **Skraja** | 10 | 2W6+1 | 0 | 0/0 | 10 | [Rüstungsbrechend](Waffen.md#wf-rustungsbrechend) |
 | **Sonnenzepter** | 10 | 2W6+0 | 1 | 0/0 | 10 | [Kopflastig](Waffen.md#wf-kopflastig) |
 | **Streitaxt** | 10 | 2W6+1 | 1 | 0/0 | 8 | [Kopflastig](Waffen.md#wf-kopflastig), [Schwer(2)](Waffen.md#wf-schwer) |
 | **Streitkolben** | 10 | 2W6+0 | 1 | 0/0 | 8 | [Kopflastig](Waffen.md#wf-kopflastig), [Rüstungsbrechend](Waffen.md#wf-rustungsbrechend), [Schwer(2)](Waffen.md#wf-schwer), [Stumpf](Waffen.md#wf-stumpf) |
-| **Axtpistole** | 12 | 2W6+1 | 0 | 0/-2 | 10 | Fernkampfoption (Axtpistole (Fernkampf)), [Rüstungsbrechend](Waffen.md#wf-rustungsbrechend), [Messerstecherei](Waffen.md#wf-messerstecherei) |
+| **Axtpistole** | 12 | 2W6+1 | 0 | 0/-2 | 10 | [Fernkampfoption (Axtpistole (Fernkampf))](Waffen.md#wf-fernkampfoption), [Rüstungsbrechend](Waffen.md#wf-rustungsbrechend), [Messerstecherei](Waffen.md#wf-messerstecherei) |
 
 <a id="talent-8e2ec6e7ae0abf9c"></a>
 
@@ -126,7 +126,7 @@ tags:
 
 | **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Faustrohr** | 12 | 2W6+0 | 0 | 0/0 | 10 | Fernkampfoption (Faustrohr (Fernkampf)), [Messerstecherei](Waffen.md#wf-messerstecherei) |
+| **Faustrohr** | 12 | 2W6+0 | 0 | 0/0 | 10 | [Fernkampfoption (Faustrohr (Fernkampf))](Waffen.md#wf-fernkampfoption), [Messerstecherei](Waffen.md#wf-messerstecherei) |
 | **Kriegsfächer** | 13 | 1W6+2 | 0 | 0/1 | 7 | Waffengifte: Giftstufe +4, Dauer +1 Intervall, [Leicht(1)](Waffen.md#wf-leicht), [Parierwaffe](Waffen.md#wf-parierwaffe), [Stumpf](Waffen.md#wf-stumpf) |
 | **Panzerarm** | 10 | 1W6+3 | 0 | 0/3 | 12 | [Parierwaffe](Waffen.md#wf-parierwaffe), [Stumpf](Waffen.md#wf-stumpf) |
 | **Schlagring** | 10 | 1W6+2 | 0 | 0/0 | 9 | [Leicht(4)](Waffen.md#wf-leicht), [Stumpf](Waffen.md#wf-stumpf) |
@@ -221,11 +221,11 @@ tags:
 | **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Drachentöter** | 10 | 4W6+5 | 2 | -2/-4 | 8 | [Kopflastig](Waffen.md#wf-kopflastig), [Rüstungsbrechend](Waffen.md#wf-rustungsbrechend), [Schwer(12)](Waffen.md#wf-schwer), [Zweihändig](Waffen.md#wf-zweihandig) |
-| **Dschadra** | 12 | 2W6+3 | 2 | 0/-1 | 6 | Fernkampfoption (Dschadra (Fernkampf)) |
-| **Efferdbart** | 15 | 2W6+1 | 2 | 0/0 | 5 | Niederwerfen(0), Geweiht, Fernkampfoption (Efferdbart (Fernkampf)) |
-| **Feuerlanze** | 10 | 2W6+2 | 2 | 0/-1 | 10 | Fernkampfoption (Feuerlanze (Fernkampf)), [Phalanx](Waffen.md#wf-phalanx), [Zweihändig](Waffen.md#wf-zweihandig) |
+| **Dschadra** | 12 | 2W6+3 | 2 | 0/-1 | 6 | [Fernkampfoption (Dschadra (Fernkampf))](Waffen.md#wf-fernkampfoption) |
+| **Efferdbart** | 15 | 2W6+1 | 2 | 0/0 | 5 | Niederwerfen(0), Geweiht, [Fernkampfoption (Efferdbart (Fernkampf))](Waffen.md#wf-fernkampfoption) |
+| **Feuerlanze** | 10 | 2W6+2 | 2 | 0/-1 | 10 | [Fernkampfoption (Feuerlanze (Fernkampf))](Waffen.md#wf-fernkampfoption), [Phalanx](Waffen.md#wf-phalanx), [Zweihändig](Waffen.md#wf-zweihandig) |
 | **Hellebarde** | 10 | 2W6+1 | 2 | -1/0 | 7 | [Kopflastig](Waffen.md#wf-kopflastig), [Phalanx](Waffen.md#wf-phalanx), [Rüstungsbrechend](Waffen.md#wf-rustungsbrechend), [Zweihändig](Waffen.md#wf-zweihandig) |
-| **Holzspeer** | 2 | 2W6+-1 | 2 | -4/-2 | 5 | [Improvisiert](Waffen.md#wf-improvisiert), Fernkampfoption (Holzspeer (Fernkampf)), [Phalanx](Waffen.md#wf-phalanx), [Zerbrechlich](Waffen.md#wf-zerbrechlich) |
+| **Holzspeer** | 2 | 2W6+-1 | 2 | -4/-2 | 5 | [Improvisiert](Waffen.md#wf-improvisiert), [Fernkampfoption (Holzspeer (Fernkampf))](Waffen.md#wf-fernkampfoption), [Phalanx](Waffen.md#wf-phalanx), [Zerbrechlich](Waffen.md#wf-zerbrechlich) |
 | **Jagdspieß** | 10 | 3W6+0 | 2 | 0/-1 | 7 | [Wendig](Waffen.md#wf-wendig), [Zweihändig](Waffen.md#wf-zweihandig) |
 | **Kampfstab** | 10 | 1W6+1 | 2 | 2/2 | 4 | [Leicht(2)](Waffen.md#wf-leicht), [Stumpf](Waffen.md#wf-stumpf), [Wendig](Waffen.md#wf-wendig), [Zweihändig](Waffen.md#wf-zweihandig) |
 | **Korspieß** | 12 | 3W6+1 | 2 | 0/0 | 8 | [Kopflastig](Waffen.md#wf-kopflastig), [Schwer(2)](Waffen.md#wf-schwer), [Zweihändig](Waffen.md#wf-zweihandig) |
@@ -235,7 +235,7 @@ tags:
 | **Partisane** | 12 | 3W6+1 | 2 | -1/-1 | 7 | [Leicht(2)](Waffen.md#wf-leicht), [Phalanx](Waffen.md#wf-phalanx), [Zweihändig](Waffen.md#wf-zweihandig) |
 | **Pike** | 10 | 2W6+3 | 2 | -1/0 | 5 | Umklammern(−2), [Phalanx](Waffen.md#wf-phalanx), [Schwer(2)](Waffen.md#wf-schwer), [Zweihändig](Waffen.md#wf-zweihandig) |
 | **Schnitter** | 10 | 2W6+3 | 2 | 0/0 | 8 | [Wendig](Waffen.md#wf-wendig), [Zweihändig](Waffen.md#wf-zweihandig) |
-| **Speer** | 10 | 2W6+0 | 2 | -1/0 | 6 | Fernkampfoption (Speer (Fernkampf)), [Phalanx](Waffen.md#wf-phalanx) |
+| **Speer** | 10 | 2W6+0 | 2 | -1/0 | 6 | [Fernkampfoption (Speer (Fernkampf))](Waffen.md#wf-fernkampfoption), [Phalanx](Waffen.md#wf-phalanx) |
 | **Stoßspeer** | 12 | 3W6+3 | 2 | -1/-1 | 7 | [Phalanx](Waffen.md#wf-phalanx), [Zweihändig](Waffen.md#wf-zweihandig) |
 | **Sturmsense** | 8 | 2W6+2 | 2 | 0/0 | 6 | [Zweihändig](Waffen.md#wf-zweihandig) |
 | **Wurmspieß** | 12 | 3W6+2 | 2 | -1/-1 | 8 | [Phalanx](Waffen.md#wf-phalanx), [Rüstungsbrechend](Waffen.md#wf-rustungsbrechend), [Zweihändig](Waffen.md#wf-zweihandig) |
@@ -247,10 +247,10 @@ tags:
 
 | **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Jagdhund** | 12 | 2W6+0 | 0 | 0/0 | 6 | Umklammern(-2), Fernkampfoption (Jagdhund (Fernkampf)) |
+| **Jagdhund** | 12 | 2W6+0 | 0 | 0/0 | 6 | Umklammern(-2), [Fernkampfoption (Jagdhund (Fernkampf))](Waffen.md#wf-fernkampfoption) |
 | **Jagdhund (Fernkampf)** | 10 | 2W6+0 | 8 | 0/0 | 16 | Umklammern(-2) |
 | **Jagdvogel** | 7 | 2W6+0 | 16 | 0/0 | 14 | [Schwer(2)](Waffen.md#wf-schwer) |
-| **Kriegshund** | 14 | 3W6+1 | 1 | 0/-2 | 8 | kein Malus als Nebenwaffe, [Einschüchternd(4)](Waffen.md#wf-einschuchternd), Fernkampfoption (Kriegshund (Fernkampf)), [Schwer(2)](Waffen.md#wf-schwer), [Unberechenbar](Waffen.md#wf-unberechenbar) |
+| **Kriegshund** | 14 | 3W6+1 | 1 | 0/-2 | 8 | kein Malus als Nebenwaffe, [Einschüchternd(4)](Waffen.md#wf-einschuchternd), [Fernkampfoption (Kriegshund (Fernkampf))](Waffen.md#wf-fernkampfoption), [Schwer(2)](Waffen.md#wf-schwer), [Unberechenbar](Waffen.md#wf-unberechenbar) |
 | **Kriegshund (Fernkampf)** | 12 | 3W6+0 | 4 | 0/0 | 18 | kein Malus als Nebenwaffe, [Einschüchternd(4)](Waffen.md#wf-einschuchternd), [Rüstungsbrechend](Waffen.md#wf-rustungsbrechend), [Schwer(6)](Waffen.md#wf-schwer), [Unberechenbar](Waffen.md#wf-unberechenbar) |
 | **Kriegsvogel** | 12 | 3W6+1 | 32 | 0/0 | 14 | [Einschüchternd(2)](Waffen.md#wf-einschuchternd), [Unberechenbar](Waffen.md#wf-unberechenbar) |
 | **Wachhund** | 12 | 2W6+0 | 1 | -3/2 | 8 | [Einschüchternd(1)](Waffen.md#wf-einschuchternd), Schmerzend(1), [Wendig](Waffen.md#wf-wendig) |

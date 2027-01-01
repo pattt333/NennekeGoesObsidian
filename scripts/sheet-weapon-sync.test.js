@@ -39,6 +39,19 @@ test('Eigenschaften verlinken Parameter und Umlaute, unbekannte Namen bleiben er
   assert.equal(snapshot.weapons[0].eigenschaften, row[8].trim());
 });
 
+test('Fernkampfoptionen mit verschachteltem Waffennamen verlinken die Eigenschaft', () => {
+  const value = 'Fernkampfoption (Borndorn (Fernkampf))';
+  const row = ['Dolche', 'Borndorn', ...crew.slice(2, 8), value];
+  const { markdown, report, snapshot } = generate({ values: [[], header, row] });
+  assert.ok(markdown.includes('[Fernkampfoption (Borndorn (Fernkampf))](Waffen.md#wf-fernkampfoption)'));
+  assert.deepEqual(report.unknownProperties, []);
+  assert.equal(snapshot.weapons[0].eigenschaften, value);
+  for (const invalid of ['Fernkampfoption (Borndorn (Fernkampf)', 'Fernkampfoption (Borndorn) Rest', 'Fernkampfoption (Borndorn))']) {
+    const result = generate({ values: [[], header, ['Dolche', 'Test', ...crew.slice(2, 8), invalid]] });
+    assert.deepEqual(result.report.unknownProperties.map(item => item.property), [invalid]);
+  }
+});
+
 test('Mehrdeutige Definitionen und unvollständige Parameter bleiben unverlinkt', () => {
   const definitionsSource = [
     '<a id="wf-leicht"></a>\n\n**Leicht:** Text',
