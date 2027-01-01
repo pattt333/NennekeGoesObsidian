@@ -70,7 +70,7 @@ Bei manchen Waffen, wilden Tieren oder Monstrositäten haben schon gewöhnliche 
 
 <a id="wf-ladezeit"></a>
 
-**Ladezeit:** Die Waffe benötigt Zeit zum Laden. Waffen mit dieser Waffeneigenschaft verschieben dich immer in die nächste KR. Ausnahme ist der erste Schuss im Kampf, sofern die Waffe zu Kampfbeginn bereits im geladenen Zustand war.
+**Ladezeit:** Die Waffe benötigt Zeit zum Laden. Waffen mit dieser Waffeneigenschaft brauchen nach einem Schuss eine Aktion Bereit machen um nachgeladen zu werden. Ausnahme ist der erste Schuss im Kampf, sofern die Waffe zu Kampfbeginn bereits im geladenen Zustand war.
 
 <a id="wf-leicht"></a>
 
@@ -137,6 +137,14 @@ Die Waffe verursacht auch bei einer 2 einen Patzer.
 <a id="subsec-grossewaffen"></a>
 
 **Große Waffen:** Die Waffe kann auf normale Gegner keinen Schaden anrichten.
+
+<a id="wf-kein-malus-als-Nebenwaffe"></a>
+
+**Kein Malus als Nebenwaffe:** Die Waffe kann in der Nebenhand ohne die üblichen Abzüge geführt werden.
+
+<a id="wf-magazin"></a>
+
+**Magazin:** Die Waffe kann bis zur angegeben Zahl in Klammern die besondere Aktion Magazinschuss verwenden. Die Aktion ist eine komplexe Aktion, damit kann sie nicht mit anderen Aktionen kombiniert werden. Dafür benötigt dieser besondere Fernkampfangriff keine Konzentration und kann so nicht unterbrochen werden, wenn der Anwender Schaden nimmt. Die Aktion gibt außerdem +2 INI. Nach den angegeben Schüssen, muss die Waffe nachgeladen werden und muss mit einer Aktion Bereit machen wieder bereit gemacht werden, wie im Fall der Waffeneigenschaft Nachladen.
 
 <a id="subsec-tiere"></a>
 
