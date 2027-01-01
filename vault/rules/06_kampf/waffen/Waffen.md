@@ -136,15 +136,7 @@ Die Waffe verursacht auch bei einer 2 einen Patzer.
 
 <a id="subsec-grossewaffen"></a>
 
-### Große Waffen
-
-**Crew (Nahkampf):** Die Waffen können mit jedem beliebigen Nahkampftalent verwendet werden.
-
-**Crew (Fernkampf):** Die Waffen können mit jedem Schusswaffentalent und mit den Wurfwaffentalenten Wurfspeere und Schleudern verwendet werden.
-
-**Geschütze:** Die Waffen können mit verschiedenen Talenten eingesetzt werden. Diese sind jeweils in den Waffeneigenschaften angegeben.
-
-**Schiffsmagier:** Schiffsmagier exisitieren in der offensiven und der defensiven Form. Für beide Arten können alle passender Zauber als Probe verwendet verwenden. Als allgemeine Regel könnte man sagen, dass es pro Schiff nur eine Art Schiffsmagier geben sollte
+**Große Waffen:** Die Waffe kann auf normale Gegner keinen Schaden anrichten.
 
 <a id="subsec-tiere"></a>
 
