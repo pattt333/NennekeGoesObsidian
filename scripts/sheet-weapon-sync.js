@@ -29,7 +29,20 @@ function propertyDefinitions(source) {
 }
 
 function propertyKey(value) {
-  const match = /^([^():]+?)(?:\s*\([^()]*\)|\s*:\s*[^()]+)?\s*$/u.exec(value.trim());
+  const text = value.trim();
+  const open = text.indexOf('(');
+  if (open !== -1) {
+    const name = text.slice(0, open).trim();
+    if (!name || /[():]/u.test(name)) return null;
+    let depth = 0;
+    for (let i = open; i < text.length; i++) {
+      if (text[i] === '(') depth++;
+      else if (text[i] === ')' && --depth < 0) return null;
+      if (depth === 0 && text.slice(i + 1).trim()) return null;
+    }
+    return depth === 0 ? name.normalize('NFC').toLocaleLowerCase('de') : null;
+  }
+  const match = /^([^():]+?)(?:\s*:\s*[^()]+)?\s*$/u.exec(text);
   return match ? match[1].trim().normalize('NFC').toLocaleLowerCase('de') : null;
 }
 

@@ -44,24 +44,9 @@
       "property": "Niederwerfen(0)"
     },
     {
-      "row": 8,
-      "name": "Eisenwalder",
-      "property": "Magazin(10 Bolzen)"
-    },
-    {
       "row": 12,
       "name": "Blasrohr",
       "property": "Waffengifte: Giftstufe +4, Dauer +1 Intervall"
-    },
-    {
-      "row": 25,
-      "name": "Borndorn",
-      "property": "Fernkampfoption (Borndorn (Fernkampf))"
-    },
-    {
-      "row": 27,
-      "name": "Dolch",
-      "property": "Fernkampfoption (Dolch (Fernkampf))"
     },
     {
       "row": 29,
@@ -77,21 +62,6 @@
       "row": 43,
       "name": "Palmviper",
       "property": "Umklammern(-2)"
-    },
-    {
-      "row": 43,
-      "name": "Palmviper",
-      "property": "Fernkampfoption (Palmviper (Fernkampf))"
-    },
-    {
-      "row": 49,
-      "name": "Axtpistole",
-      "property": "Fernkampfoption (Axtpistole (Fernkampf))"
-    },
-    {
-      "row": 66,
-      "name": "Faustrohr",
-      "property": "Fernkampfoption (Faustrohr (Fernkampf))"
     },
     {
       "row": 67,
@@ -149,11 +119,6 @@
       "property": "Ausweiden(0)"
     },
     {
-      "row": 93,
-      "name": "Doppelläufer",
-      "property": "Magazin(2 Kugeln)"
-    },
-    {
       "row": 97,
       "name": "Jagdrohr",
       "property": "Scharfschuss (-4)"
@@ -189,11 +154,6 @@
       "property": "Volle Deckung statt halber Deckung"
     },
     {
-      "row": 112,
-      "name": "Dschadra",
-      "property": "Fernkampfoption (Dschadra (Fernkampf))"
-    },
-    {
       "row": 113,
       "name": "Efferdbart",
       "property": "Niederwerfen(0)"
@@ -204,39 +164,14 @@
       "property": "Geweiht"
     },
     {
-      "row": 113,
-      "name": "Efferdbart",
-      "property": "Fernkampfoption (Efferdbart (Fernkampf))"
-    },
-    {
-      "row": 114,
-      "name": "Feuerlanze",
-      "property": "Fernkampfoption (Feuerlanze (Fernkampf))"
-    },
-    {
-      "row": 116,
-      "name": "Holzspeer",
-      "property": "Fernkampfoption (Holzspeer (Fernkampf))"
-    },
-    {
       "row": 124,
       "name": "Pike",
       "property": "Umklammern(−2)"
     },
     {
-      "row": 126,
-      "name": "Speer",
-      "property": "Fernkampfoption (Speer (Fernkampf))"
-    },
-    {
       "row": 131,
       "name": "Jagdhund",
       "property": "Umklammern(-2)"
-    },
-    {
-      "row": 131,
-      "name": "Jagdhund",
-      "property": "Fernkampfoption (Jagdhund (Fernkampf))"
     },
     {
       "row": 132,
@@ -247,11 +182,6 @@
       "row": 134,
       "name": "Kriegshund",
       "property": "kein Malus als Nebenwaffe"
-    },
-    {
-      "row": 134,
-      "name": "Kriegshund",
-      "property": "Fernkampfoption (Kriegshund (Fernkampf))"
     },
     {
       "row": 135,
