@@ -11,177 +11,266 @@
     "Kurze Wurfwaffen",
     "Kurzfeuerwaffen",
     "Langfeuerwaffen",
-    "Lanzenreiten",
+    "Reiten",
     "Schilde",
     "Schleudern",
     "Stangenwaffen",
-    "Reiten",
     "Tierkunde",
     "Wurfspeere",
     "Zweihandhiebwaffen",
     "Zweihandklingenwaffen"
   ],
-  "weapons": 161,
+  "weapons": 159,
   "skipped": [],
   "unknownProperties": [
     {
       "row": 3,
-      "name": "Balestra",
-      "property": "Niederwerfen"
-    },
-    {
-      "row": 10,
       "name": "Arbalette",
-      "property": "Niederwerfen (-4)"
+      "property": "Niederwerfen(-4)"
     },
     {
-      "row": 13,
+      "row": 4,
       "name": "Arbalone",
       "property": "Niederwerfen(-8)"
     },
     {
-      "row": 13,
+      "row": 4,
       "name": "Arbalone",
       "property": "Stationär"
     },
     {
-      "row": 14,
+      "row": 5,
+      "name": "Balestra",
+      "property": "Niederwerfen(0)"
+    },
+    {
+      "row": 8,
+      "name": "Eisenwalder",
+      "property": "Magazin(10 Bolzen)"
+    },
+    {
+      "row": 12,
       "name": "Blasrohr",
-      "property": "Waffengifte: Giftstufe +4, Dauer +1 Intervall"
+      "property": "Waffengifte: Giftstufe +1, Dauer +1 Intervall"
     },
     {
-      "row": 28,
-      "name": "Mengbilar",
-      "property": "Waffengifte: Giftstufe +4, Dauer +1 Intervall"
+      "row": 25,
+      "name": "Borndorn",
+      "property": "Fernkampfoption (Borndorn (Fernkampf))"
     },
     {
-      "row": 32,
+      "row": 27,
+      "name": "Dolch",
+      "property": "Fernkampfoption (Dolch (Fernkampf))"
+    },
+    {
+      "row": 29,
       "name": "Hakendolch",
       "property": "Binden(-1)"
     },
     {
-      "row": 48,
+      "row": 33,
+      "name": "Mengbilar",
+      "property": "Waffengifte: Giftstufe +4, Dauer +1 Intervall"
+    },
+    {
+      "row": 43,
       "name": "Palmviper",
-      "property": "Umklammern(-4)"
+      "property": "Umklammern(-2)"
+    },
+    {
+      "row": 43,
+      "name": "Palmviper",
+      "property": "Fernkampfoption (Palmviper (Fernkampf))"
+    },
+    {
+      "row": 49,
+      "name": "Axtpistole",
+      "property": "Fernkampfoption (Axtpistole (Fernkampf))"
+    },
+    {
+      "row": 66,
+      "name": "Faustrohr",
+      "property": "Fernkampfoption (Faustrohr (Fernkampf))"
+    },
+    {
+      "row": 67,
+      "name": "Kriegsfächer",
+      "property": "Waffengifte: Giftstufe +4, Dauer +1 Intervall"
+    },
+    {
+      "row": 70,
+      "name": "Unbewaffnet",
+      "property": "kein Malus als Nebenwaffe"
+    },
+    {
+      "row": 74,
+      "name": "Fledermaus",
+      "property": "Umklammern(−4)"
     },
     {
       "row": 75,
-      "name": "Fledermaus",
-      "property": "Umklammern(−2, 12)"
-    },
-    {
-      "row": 76,
-      "name": "Lasso",
-      "property": "Umklammern(−2, 12)"
+      "name": "Granatapfel",
+      "property": "Hylailer Feuer"
     },
     {
       "row": 77,
-      "name": "Schweres Wurfnetz",
-      "property": "Umklammern −8, 16"
+      "name": "Kettenkugel",
+      "property": "Niederwerfen(0)"
     },
     {
       "row": 78,
-      "name": "Wurfnetz",
-      "property": "Umklammern −4, 16"
+      "name": "Lasso",
+      "property": "Umklammern(−4)"
     },
     {
-      "row": 81,
-      "name": "Kettenkugel",
-      "property": "Niederwerfen"
+      "row": 79,
+      "name": "Palmviper (Fernkampf)",
+      "property": "Umklammern(-2)"
+    },
+    {
+      "row": 80,
+      "name": "Peitsche",
+      "property": "Umklammern(−2)"
     },
     {
       "row": 82,
-      "name": "Peitsche",
-      "property": "Umklammern −4, 12"
+      "name": "Schweres Wurfnetz",
+      "property": "Umklammern(−12)"
     },
     {
-      "row": 89,
-      "name": "Palmviper (Kurze Wurfwaffen)",
-      "property": "Umklammern −4"
+      "row": 87,
+      "name": "Wurfnetz",
+      "property": "Umklammern(-6)"
     },
     {
-      "row": 94,
+      "row": 90,
       "name": "Drachenpistole",
-      "property": "Ausweiden"
+      "property": "Ausweiden(0)"
     },
     {
-      "row": 96,
+      "row": 93,
       "name": "Doppelläufer",
-      "property": "Ladezeit für Magazinwechsel/Magazin(2), Leicht(2) für 2 Schuss aus Magazin"
+      "property": "Magazin(2 Kugeln)"
     },
     {
-      "row": 99,
-      "name": "Musketon",
-      "property": "Gezielter Schuss"
-    },
-    {
-      "row": 100,
-      "name": "Musketonflinte",
-      "property": "Kegelförmiger Flächenangriff"
-    },
-    {
-      "row": 101,
+      "row": 97,
       "name": "Jagdrohr",
       "property": "Scharfschuss (-4)"
     },
     {
+      "row": 98,
+      "name": "Musketon",
+      "property": "Gezielter Schuss"
+    },
+    {
+      "row": 99,
+      "name": "Musketonflinte",
+      "property": "Kegelförmiger Flächenangriff"
+    },
+    {
+      "row": 100,
+      "name": "Kriegspferd",
+      "property": "Niederwerfen(0)"
+    },
+    {
+      "row": 101,
+      "name": "Reitpferd",
+      "property": "Niederwerfen(0)"
+    },
+    {
       "row": 102,
-      "name": "Kriegslanze",
-      "property": "Niederwerfen"
+      "name": "Reittier",
+      "property": "Niederwerfen(0)"
     },
     {
-      "row": 115,
+      "row": 107,
+      "name": "Turmschild",
+      "property": "Volle Deckung statt halber Deckung"
+    },
+    {
+      "row": 112,
+      "name": "Dschadra",
+      "property": "Fernkampfoption (Dschadra (Fernkampf))"
+    },
+    {
+      "row": 113,
       "name": "Efferdbart",
-      "property": "Niederwerfen"
+      "property": "Niederwerfen(0)"
     },
     {
-      "row": 115,
+      "row": 113,
       "name": "Efferdbart",
       "property": "Geweiht"
     },
     {
-      "row": 115,
+      "row": 113,
       "name": "Efferdbart",
-      "property": "Fernkampfoption: Efferdbart (Wurfwaffe)"
+      "property": "Fernkampfoption (Efferdbart (Fernkampf))"
     },
     {
-      "row": 120,
+      "row": 114,
+      "name": "Feuerlanze",
+      "property": "Fernkampfoption (Feuerlanze (Fernkampf))"
+    },
+    {
+      "row": 116,
+      "name": "Holzspeer",
+      "property": "Fernkampfoption (Holzspeer (Fernkampf))"
+    },
+    {
+      "row": 124,
       "name": "Pike",
-      "property": "Umklammern(4)"
+      "property": "Umklammern(−2)"
     },
     {
-      "row": 130,
-      "name": "Reitpferd",
-      "property": "Niederwerfen"
+      "row": 126,
+      "name": "Speer",
+      "property": "Fernkampfoption (Speer (Fernkampf))"
     },
     {
       "row": 131,
-      "name": "Reittier",
-      "property": "Niederwerfen"
+      "name": "Jagdhund",
+      "property": "Umklammern(-2)"
+    },
+    {
+      "row": 131,
+      "name": "Jagdhund",
+      "property": "Fernkampfoption (Jagdhund (Fernkampf))"
     },
     {
       "row": 132,
-      "name": "Jagdhund",
-      "property": "Umklammern()"
+      "name": "Jagdhund (Fernkampf)",
+      "property": "Umklammern(-2)"
     },
     {
-      "row": 135,
+      "row": 134,
       "name": "Kriegshund",
       "property": "kein Malus als Nebenwaffe"
     },
     {
-      "row": 138,
+      "row": 134,
+      "name": "Kriegshund",
+      "property": "Fernkampfoption (Kriegshund (Fernkampf))"
+    },
+    {
+      "row": 135,
+      "name": "Kriegshund (Fernkampf)",
+      "property": "kein Malus als Nebenwaffe"
+    },
+    {
+      "row": 137,
       "name": "Wachhund",
       "property": "Schmerzend(1)"
     },
     {
-      "row": 143,
-      "name": "Efferdbart (Wurfwaffe)",
-      "property": "Niederwerfen"
+      "row": 139,
+      "name": "Efferdbart (Fernkampf)",
+      "property": "Niederwerfen(0)"
     },
     {
-      "row": 143,
-      "name": "Efferdbart (Wurfwaffe)",
+      "row": 139,
+      "name": "Efferdbart (Fernkampf)",
       "property": "Geweiht"
     }
   ]
