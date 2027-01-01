@@ -130,7 +130,7 @@ tags:
 | **Kriegsfächer** | 13 | 1W6+2 | 0 | 0/1 | 7 | Waffengifte: Giftstufe +4, Dauer +1 Intervall, [Leicht(1)](Waffen.md#wf-leicht), [Parierwaffe](Waffen.md#wf-parierwaffe), [Stumpf](Waffen.md#wf-stumpf) |
 | **Panzerarm** | 10 | 1W6+3 | 0 | 0/3 | 12 | [Parierwaffe](Waffen.md#wf-parierwaffe), [Stumpf](Waffen.md#wf-stumpf) |
 | **Schlagring** | 10 | 1W6+2 | 0 | 0/0 | 9 | [Leicht(4)](Waffen.md#wf-leicht), [Stumpf](Waffen.md#wf-stumpf) |
-| **Unbewaffnet** | 2,5 | 1W6+0 | 0 | 0/0 | 10 | kein Malus als Nebenwaffe, [Stumpf](Waffen.md#wf-stumpf), [Zerbrechlich](Waffen.md#wf-zerbrechlich) |
+| **Unbewaffnet** | 2,5 | 1W6+0 | 0 | 0/0 | 10 | [kein Malus als Nebenwaffe](Waffen.md#wf-kein-malus-als-Nebenwaffe), [Stumpf](Waffen.md#wf-stumpf), [Zerbrechlich](Waffen.md#wf-zerbrechlich) |
 | **Veteranenhand** | 12 | 2W6+2 | 0 | 0/0 | 7 | [Messerstecherei](Waffen.md#wf-messerstecherei) |
 
 <a id="talent-05c44c807c2a2022"></a>
@@ -250,8 +250,8 @@ tags:
 | **Jagdhund** | 12 | 2W6+0 | 0 | 0/0 | 6 | Umklammern(-2), [Fernkampfoption (Jagdhund (Fernkampf))](Waffen.md#wf-fernkampfoption) |
 | **Jagdhund (Fernkampf)** | 10 | 2W6+0 | 8 | 0/0 | 16 | Umklammern(-2) |
 | **Jagdvogel** | 7 | 2W6+0 | 16 | 0/0 | 14 | [Schwer(2)](Waffen.md#wf-schwer) |
-| **Kriegshund** | 14 | 3W6+1 | 1 | 0/-2 | 8 | kein Malus als Nebenwaffe, [Einschüchternd(4)](Waffen.md#wf-einschuchternd), [Fernkampfoption (Kriegshund (Fernkampf))](Waffen.md#wf-fernkampfoption), [Schwer(2)](Waffen.md#wf-schwer), [Unberechenbar](Waffen.md#wf-unberechenbar) |
-| **Kriegshund (Fernkampf)** | 12 | 3W6+0 | 4 | 0/0 | 18 | kein Malus als Nebenwaffe, [Einschüchternd(4)](Waffen.md#wf-einschuchternd), [Rüstungsbrechend](Waffen.md#wf-rustungsbrechend), [Schwer(6)](Waffen.md#wf-schwer), [Unberechenbar](Waffen.md#wf-unberechenbar) |
+| **Kriegshund** | 14 | 3W6+1 | 1 | 0/-2 | 8 | [kein Malus als Nebenwaffe](Waffen.md#wf-kein-malus-als-Nebenwaffe), [Einschüchternd(4)](Waffen.md#wf-einschuchternd), [Fernkampfoption (Kriegshund (Fernkampf))](Waffen.md#wf-fernkampfoption), [Schwer(2)](Waffen.md#wf-schwer), [Unberechenbar](Waffen.md#wf-unberechenbar) |
+| **Kriegshund (Fernkampf)** | 12 | 3W6+0 | 4 | 0/0 | 18 | [kein Malus als Nebenwaffe](Waffen.md#wf-kein-malus-als-Nebenwaffe), [Einschüchternd(4)](Waffen.md#wf-einschuchternd), [Rüstungsbrechend](Waffen.md#wf-rustungsbrechend), [Schwer(6)](Waffen.md#wf-schwer), [Unberechenbar](Waffen.md#wf-unberechenbar) |
 | **Kriegsvogel** | 12 | 3W6+1 | 32 | 0/0 | 14 | [Einschüchternd(2)](Waffen.md#wf-einschuchternd), [Unberechenbar](Waffen.md#wf-unberechenbar) |
 | **Wachhund** | 12 | 2W6+0 | 1 | -3/2 | 8 | Umklammern(-3), [Einschüchternd(2)](Waffen.md#wf-einschuchternd), [Wendig](Waffen.md#wf-wendig) |
 
