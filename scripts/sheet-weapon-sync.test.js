@@ -52,6 +52,16 @@ test('Fernkampfoptionen mit verschachteltem Waffennamen verlinken die Eigenschaf
   }
 });
 
+test('Magazinkapazität bleibt sichtbar und verweist auf die Waffeneigenschaft', () => {
+  for (const value of ['Magazin(10 Bolzen)', 'Magazin(2 Kugeln)']) {
+    const row = ['Armbrüste', 'Test', ...crew.slice(2, 8), value];
+    const { markdown, report, snapshot } = generate({ values: [[], header, row] });
+    assert.ok(markdown.includes(`[${value}](Waffen.md#wf-magazin)`));
+    assert.deepEqual(report.unknownProperties, []);
+    assert.equal(snapshot.weapons[0].eigenschaften, value);
+  }
+});
+
 test('Mehrdeutige Definitionen und unvollständige Parameter bleiben unverlinkt', () => {
   const definitionsSource = [
     '<a id="wf-leicht"></a>\n\n**Leicht:** Text',

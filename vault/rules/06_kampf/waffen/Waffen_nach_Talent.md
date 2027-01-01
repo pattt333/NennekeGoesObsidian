@@ -19,7 +19,7 @@ tags:
 | **Balestra** | 12 | 3W6+0 | 32 | 0/0 | 4 | Niederwerfen(0), [Schwer(4)](Waffen.md#wf-schwer), [Zweihändig](Waffen.md#wf-zweihandig) |
 | **Balestrina** | 10 | 2W6+3 | 8 | 0/0 | 4 | [Schwer(2)](Waffen.md#wf-schwer) |
 | **Balläster** | 10 | 2W6+5 | 32 | 0/0 | 4 | [Schwer(2)](Waffen.md#wf-schwer), [Zweihändig](Waffen.md#wf-zweihandig) |
-| **Eisenwalder** | 10 | 2W6+3 | 8 | 0/0 | 4 | Magazin(10 Bolzen), [Schwer(8)](Waffen.md#wf-schwer), [Zweihändig](Waffen.md#wf-zweihandig) |
+| **Eisenwalder** | 10 | 2W6+3 | 8 | 0/0 | 4 | [Magazin(10 Bolzen)](Waffen.md#wf-magazin), [Schwer(8)](Waffen.md#wf-schwer), [Zweihändig](Waffen.md#wf-zweihandig) |
 | **Handarmbrust** | 10 | 2W6+2 | 8 | 0/0 | 10 |  |
 | **Leichte Armbrust** | 10 | 3W6+0 | 32 | 0/0 | 4 | [Zweihändig](Waffen.md#wf-zweihandig) |
 | **Windenarmbrust** | 12 | 4W6+2 | 64 | 4/0 | 4 | [Ladezeit: 1KR](Waffen.md#wf-ladezeit), [Schwer(8)](Waffen.md#wf-schwer), [Zweihändig](Waffen.md#wf-zweihandig) |
@@ -174,7 +174,7 @@ tags:
 
 | **Waffenname** | **K** | **TP** | **RW** | **WM** | **Härte** | **Eigenschaften** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Doppelläufer** | 6 | 3W6+1 | 16 | 0/0 | 10 | [Ladezeit: 2KR](Waffen.md#wf-ladezeit), Magazin(2 Kugeln), [Leicht(2)](Waffen.md#wf-leicht), [Feuerwaffe](Waffen.md#wf-feuerwaffe), [Zweihändig](Waffen.md#wf-zweihandig) |
+| **Doppelläufer** | 6 | 3W6+1 | 16 | 0/0 | 10 | [Ladezeit: 2KR](Waffen.md#wf-ladezeit), [Magazin(2 Kugeln)](Waffen.md#wf-magazin), [Leicht(2)](Waffen.md#wf-leicht), [Feuerwaffe](Waffen.md#wf-feuerwaffe), [Zweihändig](Waffen.md#wf-zweihandig) |
 | **Dragoner-Karabiner** | 10 | 2W6+4 | 32 | 0/0 | 10 | [Ladezeit: 1KR](Waffen.md#wf-ladezeit), [Leicht(4)](Waffen.md#wf-leicht), [Feuerwaffe](Waffen.md#wf-feuerwaffe), [Zweihändig](Waffen.md#wf-zweihandig) |
 | **Feuerlanze (Fernkampf)** | 8 | 3W6+1 | 16 | 0/0 | 10 | [Ladezeit: 1KR](Waffen.md#wf-ladezeit), [Feuerwaffe](Waffen.md#wf-feuerwaffe), [Phalanx](Waffen.md#wf-phalanx), [Zweihändig](Waffen.md#wf-zweihandig) |
 | **Improvisiserte Feuerwaffe** | 0 | 3W6+0 | 16 | -4/0 | 10 | [Ladezeit: 1KR](Waffen.md#wf-ladezeit), [Improvisiert](Waffen.md#wf-improvisiert), [Feuerwaffe](Waffen.md#wf-feuerwaffe), [Zerbrechlich](Waffen.md#wf-zerbrechlich), [Zweihändig](Waffen.md#wf-zweihandig) |

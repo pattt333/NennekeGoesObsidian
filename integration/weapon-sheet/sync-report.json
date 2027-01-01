@@ -44,11 +44,6 @@
       "property": "Niederwerfen(0)"
     },
     {
-      "row": 8,
-      "name": "Eisenwalder",
-      "property": "Magazin(10 Bolzen)"
-    },
-    {
       "row": 12,
       "name": "Blasrohr",
       "property": "Waffengifte: Giftstufe +4, Dauer +1 Intervall"
@@ -122,11 +117,6 @@
       "row": 90,
       "name": "Drachenpistole",
       "property": "Ausweiden(0)"
-    },
-    {
-      "row": 93,
-      "name": "Doppelläufer",
-      "property": "Magazin(2 Kugeln)"
     },
     {
       "row": 97,
